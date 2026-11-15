@@ -1,0 +1,13 @@
+schema = "continue.cartfile.v1"
+id = "org.continue.platform-media.hardware-covers"
+name = "Yinks 主机硬件封面"
+version = "0.1.0-preview.1"
+author = "Continue"
+publisher = "Continue"
+description = "Yinks 平台媒体本地候选"
+[artifact]
+format = "cart.zip.v1"
+[artifact.target]
+runtime = "continue"
+[include]
+paths = ["resource/"]

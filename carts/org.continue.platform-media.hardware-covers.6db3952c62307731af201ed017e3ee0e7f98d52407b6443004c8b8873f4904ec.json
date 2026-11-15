@@ -1,0 +1,87 @@
+{
+  "cart_id": "org.continue.platform-media.hardware-covers",
+  "default_locale": "zh-CN",
+  "description": "47 个平台的主机硬件封面，16:9；上传归属 yinks-001。",
+  "media": {
+    "cover": [
+      {
+        "byte_size": 12834,
+        "height": 300,
+        "sha256": "sha256:088bcbd6f0a79813ef88ba26b6e1a0dcb4c7e3ebee5d72fdcf6bebe026400664",
+        "url": "media/088bcbd6f0a79813ef88ba26b6e1a0dcb4c7e3ebee5d72fdcf6bebe026400664.webp",
+        "width": 600
+      }
+    ]
+  },
+  "name": {
+    "en": "Yinks Hardware Covers",
+    "zh-CN": "Yinks 主机硬件封面"
+  },
+  "publisher": "Continue",
+  "readme": {
+    "base_url": "https://github.com/continue-arcade/yinks-carts/",
+    "byte_size": 589,
+    "sha256": "sha256:17af85e338396d5c1e274a59f70045fced37a594c3f6e0909c2df19bc6611ef1",
+    "url": "registry-documents/17af85e338396d5c1e274a59f70045fced37a594c3f6e0909c2df19bc6611ef1.md"
+  },
+  "releases": [
+    {
+      "artifacts": [
+        {
+          "artifact_target": {
+            "runtime": "continue"
+          },
+          "author": "Continue",
+          "bundle_sha256": "sha256:5e27960f857a7033a755b75a3094d88de017c31d1d87326ffadc40cecc51da70",
+          "byte_size": 906712,
+          "cart_artifact": "artifact.5e27960f857a7033a755b75a3094d88de017c31d1d87326ffadc40cecc51da70",
+          "download": {
+            "kind": "http",
+            "url": "https://github.com/continue-arcade/yinks-carts/releases/download/media-v0.1.0-preview.1/hardware-covers-0.1.0-preview.1.cart"
+          },
+          "format": "cart.zip.v1",
+          "resources": [
+            {
+              "name": "Yinks 主机硬件封面",
+              "resource_id": "org.continue.theme.platform-covers.hardware",
+              "resource_path": "resource",
+              "resource_type": "theme",
+              "version": "0.1.0-preview.1"
+            }
+          ],
+          "signature": {
+            "status": "not_provided"
+          }
+        }
+      ],
+      "cart_release": "0.1.0-preview.1",
+      "prerelease": true,
+      "published_at": "2026-11-15T12:00:00Z",
+      "readme": {
+        "base_url": "https://github.com/continue-arcade/yinks-carts/",
+        "byte_size": 589,
+        "sha256": "sha256:17af85e338396d5c1e274a59f70045fced37a594c3f6e0909c2df19bc6611ef1",
+        "url": "registry-documents/17af85e338396d5c1e274a59f70045fced37a594c3f6e0909c2df19bc6611ef1.md"
+      },
+      "release_notes": null,
+      "updated_at": "2026-11-15T12:00:00Z"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/continue-arcade/yinks-carts"
+  },
+  "resource_types": [
+    "theme"
+  ],
+  "schema": "continue.cart-detail.v2",
+  "summary": {
+    "en": "47 platform cover images; independent media Theme pack.",
+    "zh-CN": "47 个平台的主机硬件封面，16:9；上传归属 yinks-001。"
+  },
+  "tags": [
+    "theme",
+    "platform",
+    "hardware-covers"
+  ],
+  "updated_at": "2026-11-15T12:00:00Z"
+}

@@ -1,0 +1,87 @@
+{
+  "cart_id": "org.continue.platform-media.logo-covers",
+  "default_locale": "zh-CN",
+  "description": "47 个平台的Logo封面，16:9；上传归属 yinks-001。",
+  "media": {
+    "cover": [
+      {
+        "byte_size": 14420,
+        "height": 300,
+        "sha256": "sha256:bbdc09c9032045e7582e728d5efc59c1638a6699da01f95be9bdad6b2f1cfb56",
+        "url": "media/bbdc09c9032045e7582e728d5efc59c1638a6699da01f95be9bdad6b2f1cfb56.webp",
+        "width": 600
+      }
+    ]
+  },
+  "name": {
+    "en": "Yinks Platform Logo Covers",
+    "zh-CN": "Yinks 主机 Logo 封面"
+  },
+  "publisher": "Continue",
+  "readme": {
+    "base_url": "https://github.com/continue-arcade/yinks-carts/",
+    "byte_size": 613,
+    "sha256": "sha256:e001a636438cf888a49676af597352544bcc2eaeb75957eb17233b4e358c4de8",
+    "url": "registry-documents/e001a636438cf888a49676af597352544bcc2eaeb75957eb17233b4e358c4de8.md"
+  },
+  "releases": [
+    {
+      "artifacts": [
+        {
+          "artifact_target": {
+            "runtime": "continue"
+          },
+          "author": "Continue",
+          "bundle_sha256": "sha256:777bedc17cd4b6b132722fa3abf11f1695a6602ea9a1f0d201511f03cfa74e24",
+          "byte_size": 404147,
+          "cart_artifact": "artifact.777bedc17cd4b6b132722fa3abf11f1695a6602ea9a1f0d201511f03cfa74e24",
+          "download": {
+            "kind": "http",
+            "url": "https://github.com/continue-arcade/yinks-carts/releases/download/media-v0.1.0-preview.1/logo-covers-0.1.0-preview.1.cart"
+          },
+          "format": "cart.zip.v1",
+          "resources": [
+            {
+              "name": "Yinks 主机 Logo 封面",
+              "resource_id": "org.continue.theme.platform-covers.logos",
+              "resource_path": "resource",
+              "resource_type": "theme",
+              "version": "0.1.0-preview.1"
+            }
+          ],
+          "signature": {
+            "status": "not_provided"
+          }
+        }
+      ],
+      "cart_release": "0.1.0-preview.1",
+      "prerelease": true,
+      "published_at": "2026-11-15T12:00:00Z",
+      "readme": {
+        "base_url": "https://github.com/continue-arcade/yinks-carts/",
+        "byte_size": 613,
+        "sha256": "sha256:e001a636438cf888a49676af597352544bcc2eaeb75957eb17233b4e358c4de8",
+        "url": "registry-documents/e001a636438cf888a49676af597352544bcc2eaeb75957eb17233b4e358c4de8.md"
+      },
+      "release_notes": null,
+      "updated_at": "2026-11-15T12:00:00Z"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/continue-arcade/yinks-carts"
+  },
+  "resource_types": [
+    "theme"
+  ],
+  "schema": "continue.cart-detail.v2",
+  "summary": {
+    "en": "47 platform cover images; independent media Theme pack.",
+    "zh-CN": "47 个平台的Logo封面，16:9；上传归属 yinks-001。"
+  },
+  "tags": [
+    "theme",
+    "platform",
+    "logo-covers"
+  ],
+  "updated_at": "2026-11-15T12:00:00Z"
+}

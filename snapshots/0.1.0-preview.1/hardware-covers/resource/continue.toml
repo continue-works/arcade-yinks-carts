@@ -1,0 +1,12 @@
+schema = "continue.resource.v1"
+type = "theme"
+id = "org.continue.theme.platform-covers.hardware"
+name = "Yinks 主机硬件封面"
+version = "0.1.0-preview.1"
+author = "Continue"
+license = "LicenseRef-Platform-Hardware-Covers"
+description = "Yinks 固定媒体快照生成；素材作者与来源见 CREDITS.md"
+[theme]
+slot_registry = "1.0.0"
+[theme.media]
+hardware-covers = "media.json"

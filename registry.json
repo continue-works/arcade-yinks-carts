@@ -1,0 +1,102 @@
+{
+  "carts": [
+    {
+      "cart_id": "org.continue.platform-media.hardware-covers",
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 2927,
+        "sha256": "sha256:6db3952c62307731af201ed017e3ee0e7f98d52407b6443004c8b8873f4904ec",
+        "url": "carts/org.continue.platform-media.hardware-covers.6db3952c62307731af201ed017e3ee0e7f98d52407b6443004c8b8873f4904ec.json"
+      },
+      "latest_version": "0.1.0-preview.1",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 12834,
+            "height": 300,
+            "sha256": "sha256:088bcbd6f0a79813ef88ba26b6e1a0dcb4c7e3ebee5d72fdcf6bebe026400664",
+            "url": "media/088bcbd6f0a79813ef88ba26b6e1a0dcb4c7e3ebee5d72fdcf6bebe026400664.webp",
+            "width": 600
+          }
+        ]
+      },
+      "name": {
+        "en": "Yinks Hardware Covers",
+        "zh-CN": "Yinks 主机硬件封面"
+      },
+      "prerelease": true,
+      "published_at": "2026-11-15T12:00:00Z",
+      "publisher": "Continue",
+      "resource_types": [
+        "theme"
+      ],
+      "summary": {
+        "en": "47 platform cover images; independent media Theme pack.",
+        "zh-CN": "47 个平台的主机硬件封面，16:9；上传归属 yinks-001。"
+      },
+      "tags": [
+        "theme",
+        "platform",
+        "hardware-covers"
+      ],
+      "updated_at": "2026-11-15T12:00:00Z"
+    },
+    {
+      "cart_id": "org.continue.platform-media.logo-covers",
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 2901,
+        "sha256": "sha256:138c822200bcb963e2c5cd646b7a4a3ea60a897507a1147588ea048de439392f",
+        "url": "carts/org.continue.platform-media.logo-covers.138c822200bcb963e2c5cd646b7a4a3ea60a897507a1147588ea048de439392f.json"
+      },
+      "latest_version": "0.1.0-preview.1",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 14420,
+            "height": 300,
+            "sha256": "sha256:bbdc09c9032045e7582e728d5efc59c1638a6699da01f95be9bdad6b2f1cfb56",
+            "url": "media/bbdc09c9032045e7582e728d5efc59c1638a6699da01f95be9bdad6b2f1cfb56.webp",
+            "width": 600
+          }
+        ]
+      },
+      "name": {
+        "en": "Yinks Platform Logo Covers",
+        "zh-CN": "Yinks 主机 Logo 封面"
+      },
+      "prerelease": true,
+      "published_at": "2026-11-15T12:00:00Z",
+      "publisher": "Continue",
+      "resource_types": [
+        "theme"
+      ],
+      "summary": {
+        "en": "47 platform cover images; independent media Theme pack.",
+        "zh-CN": "47 个平台的Logo封面，16:9；上传归属 yinks-001。"
+      },
+      "tags": [
+        "theme",
+        "platform",
+        "logo-covers"
+      ],
+      "updated_at": "2026-11-15T12:00:00Z"
+    }
+  ],
+  "curation": {
+    "featured": [
+      "org.continue.platform-media.hardware-covers",
+      "org.continue.platform-media.logo-covers"
+    ],
+    "order": [
+      "org.continue.platform-media.hardware-covers",
+      "org.continue.platform-media.logo-covers"
+    ]
+  },
+  "description": "Yinks 发布的 Continue Arcade 媒体与资料 Cart。内置来源不代表包已签名或已授予官方信任。",
+  "id": "org.continue.yinks",
+  "name": "Yinks",
+  "revision": "6bd5282e2936cadc67091d3d6d15b913a843a0077d3afc3a8c931e57326e301c",
+  "schema": "continue.cart-registry.v2",
+  "withdrawn_artifacts": []
+}
