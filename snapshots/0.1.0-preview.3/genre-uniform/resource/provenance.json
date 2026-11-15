@@ -1,0 +1,332 @@
+[
+  {
+    "target": "genre.action",
+    "file": "assets/00-action-00.webp",
+    "sha256": "c6b2ea96d2955835271985cb72439d21de25df1492aa81e06436232ae0a28922",
+    "source_file": "source-images/genre.action.png",
+    "source_sha256": "37dffe1dce19986998646c6e1182e6b011f6a3149515c6e03ca2713abcf68534",
+    "title_as_supplied": "动作 ACT",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/22.jpg",
+    "reference_sha256": "d24b21b575ec2c26c06f9d86ed73fe798d95b6bbf7c42ed5956ddb77791ac68a",
+    "generation_note": null
+  },
+  {
+    "target": "genre.adventure",
+    "file": "assets/00-adventure-01.webp",
+    "sha256": "acee2e1e6d5ddc936d06ed419cb10aa458d9507799e0fdcd221034824e4d12b7",
+    "source_file": "source-images/genre.adventure.png",
+    "source_sha256": "9df5bf8f124fac2f604cd2594a969ea044b81bdd0755bfcf6c71cf70e79abf18",
+    "title_as_supplied": "冒险 AVG",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/21.jpg",
+    "reference_sha256": "a58f73d3f71c131f5570034aa2144a163f69e7170244c083a9b68016ce9b339c",
+    "generation_note": null
+  },
+  {
+    "target": "genre.fighting",
+    "file": "assets/00-fighting-02.webp",
+    "sha256": "0dae00eed3c2169437f292562c9a37cf7be1f50e70c4beb46cd55bb92d9716ed",
+    "source_file": "source-images/genre.fighting.png",
+    "source_sha256": "608dcc9804de7f5145f99770bed28d9c45d8d7536251051c2029b57745e7a5ba",
+    "title_as_supplied": "格斗 FTG",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/25.jpg",
+    "reference_sha256": "090c8fbe29df6d9e838215607f69b48e5981b345675a735b76e3290587400e26",
+    "generation_note": null
+  },
+  {
+    "target": "genre.music",
+    "file": "assets/00-music-03.webp",
+    "sha256": "bb52df2b80f3f5c2755ea246083bbb5714681b2249d8cb87b3c2fa0fd9273805",
+    "source_file": "source-images/genre.music.png",
+    "source_sha256": "4114ee30e7f6fc967c05fe4dd4a66d005d3c7ee021e2c7c1cc49fc5246990e50",
+    "title_as_supplied": "音乐 MUG",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/33.jpg",
+    "reference_sha256": "7b215f7dc5395af2f350c306479fea4cf06fd838410e140d0f1a6aa47711739b",
+    "generation_note": "原参考只有节奏天国标题标识，派生为鼓与节拍概念插画，不标作官方游戏场景"
+  },
+  {
+    "target": "genre.party",
+    "file": "assets/00-party-04.webp",
+    "sha256": "a67c0736fba36fdb9b42c4ef5dd2233f632817f8083eaca36583f40648d1a15a",
+    "source_file": "source-images/genre.party.png",
+    "source_sha256": "ee5dda7b9e4414918f3643bf222e0f639aa1e544a5e93a7edce00217ef7ba78d",
+    "title_as_supplied": "派对与小游戏 ETC",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/28.jpg",
+    "reference_sha256": "fb01d8611d1ee1210e0bb207eb0ed9834c94d06d6edf5d68b79f2d3dbfe92183",
+    "generation_note": null
+  },
+  {
+    "target": "genre.platformer",
+    "file": "assets/00-platformer-05.webp",
+    "sha256": "1abe0e22bc57db77660495e7e4196e6e8f97bd1f9c210ec7136a971edeeb779f",
+    "source_file": "source-images/genre.platformer.png",
+    "source_sha256": "2b05a5a67160b24a526473c020360100ea6030772d1e4cb24ae51c26e48f468f",
+    "title_as_supplied": "平台跳跃",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/23.jpg",
+    "reference_sha256": "56fdbfa9dc256fcf82c91b7f663063459169e9de988d9e720b7852f628d341b4",
+    "generation_note": "原Mario/Yoshi题材生成被工具拦截，最终采用同类跳跃题材的原创绿色恐龙场景，不标作官方角色美术"
+  },
+  {
+    "target": "genre.puzzle",
+    "file": "assets/00-puzzle-06.webp",
+    "sha256": "2452eb251d82eb4bd0cdfdc8f9affc6fdeaadd9351b71f43b1c9bf298f5ce74a",
+    "source_file": "source-images/genre.puzzle.png",
+    "source_sha256": "d7957493c1b7204c454cc0739e16abedad2cb4896732471ae8b2d779e2d2359d",
+    "title_as_supplied": "益智 PUZ",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/29.jpg",
+    "reference_sha256": "b766f32a6ddd35eea938510043b9ecbdb91e03bb9516f5571f0bc882a86a6dd8",
+    "generation_note": null
+  },
+  {
+    "target": "genre.racing",
+    "file": "assets/00-racing-07.webp",
+    "sha256": "0d805e37c15e71c7d3038dd53c9988b5f51ee78dc81a6d447a66daa6ce0b6df0",
+    "source_file": "source-images/genre.racing.png",
+    "source_sha256": "2ea74475d873f79b9eb3a9a72f6ac511e1f97dcdfd4a8966823e4e0d4758f32a",
+    "title_as_supplied": "竞速 RAC",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/46.jpg",
+    "reference_sha256": "7c728bacb27f41b7bc58edb95f6ccd4fa23b7834dc6b17a0728c7fc7574d0436",
+    "generation_note": "原Mario Kart题材生成被工具拦截，采用同HTML候选池中的Ridge Racer赛车题材"
+  },
+  {
+    "target": "genre.rpg",
+    "file": "assets/00-rpg-08.webp",
+    "sha256": "f4c6c9827a553cac7d17616eb9ed92abfc3fc4ab54314d4cdddc9670eb85b71d",
+    "source_file": "source-images/genre.rpg.png",
+    "source_sha256": "2fb9954aea269f47546fdf86c77bae73d07e78e62a851065c49e472e88736f1a",
+    "title_as_supplied": "角色扮演 RPG",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/32.jpg",
+    "reference_sha256": "e5117a6dffad2fdb264a41f8c6bbbc4f360301c8d449c0ef2a214d01cf97dbdf",
+    "generation_note": null
+  },
+  {
+    "target": "genre.shooter",
+    "file": "assets/00-shooter-09.webp",
+    "sha256": "09ef965ba2cef4f199a5c39d2dd97b5f3b1a4d6c669e6a2ef7eac9c232fc786a",
+    "source_file": "source-images/genre.shooter.png",
+    "source_sha256": "d744b1f7c086f124c9e942188bc623dd91b4d4d9d846d34f9d774cde7b48cc2f",
+    "title_as_supplied": "射击 STG",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "steam-1942/header.jpg",
+    "reference_sha256": "b7bfe7a9b0be58245972d448f226a66c248ee9b04f2de5e377a3cf4633649941",
+    "generation_note": null
+  },
+  {
+    "target": "genre.simulation",
+    "file": "assets/00-simulation-10.webp",
+    "sha256": "a8d78d618bc4fde27eb95fcda0f3e733723710c1f70479915f2a8dd29967e337",
+    "source_file": "source-images/genre.simulation.png",
+    "source_sha256": "3d3f7d9d0ce3100eef7a8e9cc3369ccb49d2f27a53eb5454f3b813da03421bd3",
+    "title_as_supplied": "模拟与养成 SIM",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/27.jpg",
+    "reference_sha256": "196fd8b73bb998aebf102e090493b46cdb4eddb866b17ad459b34b0f373e9140",
+    "generation_note": null
+  },
+  {
+    "target": "genre.sports",
+    "file": "assets/00-sports-11.webp",
+    "sha256": "dd6daea537e014bce3554b024d488d69f96a2908ca1650a4bdf74ffdeb941b18",
+    "source_file": "source-images/genre.sports.png",
+    "source_sha256": "2dc53aa6b3a6967462d27f4c29add59740ce1fdf100006a86f688eedcf561f90",
+    "title_as_supplied": "体育 SPG",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/20.jpg",
+    "reference_sha256": "8ed5699766f23021dbde6951efc4e570a7a1039ae7feb3db50e09213345e136c",
+    "generation_note": null
+  },
+  {
+    "target": "genre.strategy",
+    "file": "assets/00-strategy-12.webp",
+    "sha256": "aa4f5d6518d56f21d6bec5eb2b1784d1f05f7da6dccd75fdd51266545f771652",
+    "source_file": "source-images/genre.strategy.png",
+    "source_sha256": "ace847d9b279503c51b9bba650eb9f62d77e295c6ed7a18f6351ae13cf488071",
+    "title_as_supplied": "策略 SLG",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/31.jpg",
+    "reference_sha256": "3227fd3ec255fad9ce37f7c9549af4044accbb390c37e18682b489e11763017d",
+    "generation_note": null
+  },
+  {
+    "target": "genre.table",
+    "file": "assets/00-table-13.webp",
+    "sha256": "e65a26f93df77d779b2751d938b6b9f235598c1c0341f7f11a85b96b547a266b",
+    "source_file": "source-images/genre.table.png",
+    "source_sha256": "b7612b06942333f113d864f09b5d4d811ade26b8f7ea7dbdb5a911b884d0f599",
+    "title_as_supplied": "棋牌 TAB",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/26.jpg",
+    "reference_sha256": "640d4e286c5bf4281f6a9df0a975226b97501c93b64a4ff75be8a35a2ad9a819",
+    "generation_note": null
+  },
+  {
+    "target": "genre.tactics",
+    "file": "assets/00-tactics-14.webp",
+    "sha256": "58b615ed7f09cd2afb4631f808232097d81e77b759f2609d81193717cb5994c4",
+    "source_file": "source-images/genre.tactics.png",
+    "source_sha256": "1e69779f902df6e210e181d1513a167ff33cfc0aa671eeec2e36c8cadbc3de4e",
+    "title_as_supplied": "战棋 SRPG",
+    "caption_as_supplied": "基于用户图集内容的统一手绘派生；非官方美术",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null,
+    "reference_file": "images/24.jpg",
+    "reference_sha256": "ebf621734bf44d1f0691abf1dd5b0e774f687c015913c717a340be576596e7ab",
+    "generation_note": null
+  }
+]

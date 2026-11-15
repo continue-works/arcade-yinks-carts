@@ -1,0 +1,12 @@
+schema = "continue.resource.v1"
+type = "theme"
+id = "org.continue.theme.genre-covers.curated-art"
+name = "Yinks 类型封面 · 图集原图"
+version = "0.1.0-preview.3"
+author = "Continue"
+license = "LicenseRef-Curated-Theme-Media"
+description = "来源、派生与缺项见随包记录"
+[theme]
+slot_registry = "1.0.0"
+[theme.media]
+genre-art = "media.json"

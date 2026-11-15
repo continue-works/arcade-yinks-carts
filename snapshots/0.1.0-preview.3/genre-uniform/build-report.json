@@ -1,0 +1,30 @@
+{
+  "asset_count": 15,
+  "bundle_bytes": 1076132,
+  "bundle_sha256": "9131bbad20ff3e4e9f7c7ebd58d55310b739fa9ded8bacb40f16c591b1e4b724",
+  "covered_targets": [
+    "genre:genre.action",
+    "genre:genre.adventure",
+    "genre:genre.fighting",
+    "genre:genre.music",
+    "genre:genre.party",
+    "genre:genre.platformer",
+    "genre:genre.puzzle",
+    "genre:genre.racing",
+    "genre:genre.rpg",
+    "genre:genre.shooter",
+    "genre:genre.simulation",
+    "genre:genre.sports",
+    "genre:genre.strategy",
+    "genre:genre.table",
+    "genre:genre.tactics"
+  ],
+  "input_sha256": "7e9db6595a7d5edb4f31d116fa7f009f9ca67c02e4d73df4b46f29ea05b822b9",
+  "product": "genre-uniform",
+  "state": "local_candidate",
+  "trust": "unsigned",
+  "uploader_ids": [
+    "account.yinks-001"
+  ],
+  "version": "0.1.0-preview.3"
+}

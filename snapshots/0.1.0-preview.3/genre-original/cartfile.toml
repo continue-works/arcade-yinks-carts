@@ -1,0 +1,13 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.genre-media.curated-art"
+name = "Yinks 类型封面 · 图集原图"
+version = "0.1.0-preview.3"
+author = "Continue"
+publisher = "Continue"
+description = "图集提取与派生媒体 Theme；不包含配色覆盖"
+[artifact]
+format = "cart.zip.v1"
+[artifact.target]
+runtime = "continue"
+[include]
+paths = ["resource/"]

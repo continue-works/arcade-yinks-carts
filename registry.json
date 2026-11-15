@@ -81,22 +81,151 @@
         "logo-covers"
       ],
       "updated_at": "2026-11-15T12:00:00Z"
+    },
+    {
+      "cart_id": "org.continue.platform-media.curated-photos",
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 2963,
+        "sha256": "sha256:9c22b2d7b361f4f3ae28916ffe9a8b5adb8d9cb5bb8b8d6b86acd407b2d0c897",
+        "url": "carts/org.continue.platform-media.curated-photos.9c22b2d7b361f4f3ae28916ffe9a8b5adb8d9cb5bb8b8d6b86acd407b2d0c897.json"
+      },
+      "latest_version": "0.1.0-preview.3",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 5946,
+            "height": 300,
+            "sha256": "sha256:d4d9b34396d0d42ac112ae6e0f61eb86a36c69f68db6bcf240aca3355c34f81d",
+            "url": "media/d4d9b34396d0d42ac112ae6e0f61eb86a36c69f68db6bcf240aca3355c34f81d.webp",
+            "width": 600
+          }
+        ]
+      },
+      "name": {
+        "en": "Yinks Curated Platform Covers",
+        "zh-CN": "Yinks 平台实拍封面 · HTML"
+      },
+      "prerelease": true,
+      "published_at": "2026-11-15T15:57:25Z",
+      "publisher": "Continue",
+      "resource_types": [
+        "theme"
+      ],
+      "summary": {
+        "en": "Independent 16:9 media Theme pack, uploaded by yinks-001.",
+        "zh-CN": "16 个平台的 16:9 封面，18 条候选；上传归属 yinks-001。"
+      },
+      "tags": [
+        "theme",
+        "platform",
+        "platform-curated"
+      ],
+      "updated_at": "2026-11-15T15:57:25Z"
+    },
+    {
+      "cart_id": "org.continue.genre-media.curated-art",
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 2948,
+        "sha256": "sha256:d8782c0062408ff6919410e09ca7441cff26111de6d458b76c503e575be47083",
+        "url": "carts/org.continue.genre-media.curated-art.d8782c0062408ff6919410e09ca7441cff26111de6d458b76c503e575be47083.json"
+      },
+      "latest_version": "0.1.0-preview.3",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 41820,
+            "height": 300,
+            "sha256": "sha256:339d5436078489bbb22e322fb26be57797b35f161095e0a841bf8f7570185e9e",
+            "url": "media/339d5436078489bbb22e322fb26be57797b35f161095e0a841bf8f7570185e9e.webp",
+            "width": 600
+          }
+        ]
+      },
+      "name": {
+        "en": "Yinks Original Genre Covers",
+        "zh-CN": "Yinks 类型封面 · 图集原图"
+      },
+      "prerelease": true,
+      "published_at": "2026-11-15T15:57:25Z",
+      "publisher": "Continue",
+      "resource_types": [
+        "theme"
+      ],
+      "summary": {
+        "en": "Independent 16:9 media Theme pack, uploaded by yinks-001.",
+        "zh-CN": "15 个类型的 16:9 封面，33 条候选；上传归属 yinks-001。"
+      },
+      "tags": [
+        "theme",
+        "genre",
+        "genre-original"
+      ],
+      "updated_at": "2026-11-15T15:57:25Z"
+    },
+    {
+      "cart_id": "org.continue.genre-media.uniform-art",
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 2949,
+        "sha256": "sha256:f993101f112126eb347816099c5390e0d5116658ac1fa7bb132e37d28498838b",
+        "url": "carts/org.continue.genre-media.uniform-art.f993101f112126eb347816099c5390e0d5116658ac1fa7bb132e37d28498838b.json"
+      },
+      "latest_version": "0.1.0-preview.3",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 56288,
+            "height": 300,
+            "sha256": "sha256:6fa6fc261f2dea456308c010a4421c781819c09536c7b659d24b10e4f00faa15",
+            "url": "media/6fa6fc261f2dea456308c010a4421c781819c09536c7b659d24b10e4f00faa15.webp",
+            "width": 600
+          }
+        ]
+      },
+      "name": {
+        "en": "Yinks Illustrated Genre Covers",
+        "zh-CN": "Yinks 类型封面 · 统一绘制"
+      },
+      "prerelease": true,
+      "published_at": "2026-11-15T15:57:25Z",
+      "publisher": "Continue",
+      "resource_types": [
+        "theme"
+      ],
+      "summary": {
+        "en": "Independent 16:9 media Theme pack, uploaded by yinks-001.",
+        "zh-CN": "15 个类型的 16:9 封面，15 条候选；上传归属 yinks-001。"
+      },
+      "tags": [
+        "theme",
+        "genre",
+        "genre-uniform"
+      ],
+      "updated_at": "2026-11-15T15:57:25Z"
     }
   ],
   "curation": {
     "featured": [
       "org.continue.platform-media.hardware-covers",
-      "org.continue.platform-media.logo-covers"
+      "org.continue.platform-media.logo-covers",
+      "org.continue.platform-media.curated-photos",
+      "org.continue.genre-media.curated-art",
+      "org.continue.genre-media.uniform-art"
     ],
     "order": [
       "org.continue.platform-media.hardware-covers",
-      "org.continue.platform-media.logo-covers"
+      "org.continue.platform-media.logo-covers",
+      "org.continue.platform-media.curated-photos",
+      "org.continue.genre-media.curated-art",
+      "org.continue.genre-media.uniform-art"
     ]
   },
   "description": "Yinks 发布的 Continue Arcade 媒体与资料 Cart。内置来源不代表包已签名或已授予官方信任。",
   "id": "org.continue.yinks",
   "name": "Yinks",
-  "revision": "6bd5282e2936cadc67091d3d6d15b913a843a0077d3afc3a8c931e57326e301c",
+  "revision": "19434ab90c0e21e4051825193a901a1bf3c9dc351dc8e117aceed1f730e6ede7",
   "schema": "continue.cart-registry.v2",
   "withdrawn_artifacts": []
 }

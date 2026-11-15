@@ -1,0 +1,13 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.platform-media.curated-photos"
+name = "Yinks 平台实拍封面 · HTML"
+version = "0.1.0-preview.3"
+author = "Continue"
+publisher = "Continue"
+description = "图集提取与派生媒体 Theme；不包含配色覆盖"
+[artifact]
+format = "cart.zip.v1"
+[artifact.target]
+runtime = "continue"
+[include]
+paths = ["resource/"]

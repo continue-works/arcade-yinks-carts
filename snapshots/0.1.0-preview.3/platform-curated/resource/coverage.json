@@ -1,0 +1,136 @@
+{
+  "schema": "continue.theme.media-coverage.v1",
+  "resource_id": "org.continue.theme.platform-covers.curated-photos",
+  "version": "0.1.0-preview.1",
+  "asset_count": 18,
+  "covered_count": 16,
+  "expected_count": 47,
+  "missing": [
+    {
+      "id": "platform.amiga",
+      "name": "Amiga"
+    },
+    {
+      "id": "platform.atari-2600",
+      "name": "雅达利 2600"
+    },
+    {
+      "id": "platform.atari-7800",
+      "name": "雅达利 7800"
+    },
+    {
+      "id": "platform.atari-jaguar",
+      "name": "Atari Jaguar"
+    },
+    {
+      "id": "platform.atari-lynx",
+      "name": "Atari Lynx"
+    },
+    {
+      "id": "platform.colecovision",
+      "name": "ColecoVision"
+    },
+    {
+      "id": "platform.commodore-64",
+      "name": "Commodore 64"
+    },
+    {
+      "id": "platform.cps2",
+      "name": "CP System II"
+    },
+    {
+      "id": "platform.dos",
+      "name": "MS-DOS"
+    },
+    {
+      "id": "platform.gamecube",
+      "name": "GameCube"
+    },
+    {
+      "id": "platform.intellivision",
+      "name": "Intellivision"
+    },
+    {
+      "id": "platform.msx",
+      "name": "MSX"
+    },
+    {
+      "id": "platform.neo-geo",
+      "name": "Neo Geo"
+    },
+    {
+      "id": "platform.neo-geo-pocket",
+      "name": "Neo Geo Pocket"
+    },
+    {
+      "id": "platform.nintendo-3ds",
+      "name": "任天堂 3DS"
+    },
+    {
+      "id": "platform.nintendo-switch",
+      "name": "Nintendo Switch"
+    },
+    {
+      "id": "platform.pc-98",
+      "name": "PC-98"
+    },
+    {
+      "id": "platform.pc-engine-cd",
+      "name": "PC Engine CD"
+    },
+    {
+      "id": "platform.playstation-2",
+      "name": "PlayStation 2"
+    },
+    {
+      "id": "platform.playstation-3",
+      "name": "PlayStation 3"
+    },
+    {
+      "id": "platform.ps-vita",
+      "name": "PS Vita"
+    },
+    {
+      "id": "platform.sega-32x",
+      "name": "SEGA 32X"
+    },
+    {
+      "id": "platform.sega-cd",
+      "name": "Mega-CD"
+    },
+    {
+      "id": "platform.sega-saturn",
+      "name": "世嘉土星"
+    },
+    {
+      "id": "platform.virtual-boy",
+      "name": "Virtual Boy"
+    },
+    {
+      "id": "platform.wii",
+      "name": "Wii"
+    },
+    {
+      "id": "platform.wii-u",
+      "name": "Wii U"
+    },
+    {
+      "id": "platform.wonderswan",
+      "name": "WonderSwan"
+    },
+    {
+      "id": "platform.x68000",
+      "name": "X68000"
+    },
+    {
+      "id": "platform.xbox",
+      "name": "Xbox"
+    },
+    {
+      "id": "platform.xbox-360",
+      "name": "Xbox 360"
+    }
+  ],
+  "source_html_sha256": "3412f438ab31942d245adaa041962403f0215d95bb54618663bc2e44eb6f57cc",
+  "publicly_published": false
+}

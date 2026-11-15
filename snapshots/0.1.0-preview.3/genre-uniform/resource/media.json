@@ -1,0 +1,141 @@
+{
+  "schema": "continue.theme.media.v1",
+  "name": "Yinks 类型封面 · 统一绘制",
+  "assets": [
+    {
+      "target": "genre:genre.action",
+      "role": "cover",
+      "file": "assets/00-action-00.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.adventure",
+      "role": "cover",
+      "file": "assets/00-adventure-01.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.fighting",
+      "role": "cover",
+      "file": "assets/00-fighting-02.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.music",
+      "role": "cover",
+      "file": "assets/00-music-03.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.party",
+      "role": "cover",
+      "file": "assets/00-party-04.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.platformer",
+      "role": "cover",
+      "file": "assets/00-platformer-05.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.puzzle",
+      "role": "cover",
+      "file": "assets/00-puzzle-06.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.racing",
+      "role": "cover",
+      "file": "assets/00-racing-07.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.rpg",
+      "role": "cover",
+      "file": "assets/00-rpg-08.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.shooter",
+      "role": "cover",
+      "file": "assets/00-shooter-09.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.simulation",
+      "role": "cover",
+      "file": "assets/00-simulation-10.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.sports",
+      "role": "cover",
+      "file": "assets/00-sports-11.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.strategy",
+      "role": "cover",
+      "file": "assets/00-strategy-12.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.table",
+      "role": "cover",
+      "file": "assets/00-table-13.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.tactics",
+      "role": "cover",
+      "file": "assets/00-tactics-14.webp",
+      "tags": [
+        "uniform-painting",
+        "primary"
+      ]
+    }
+  ]
+}

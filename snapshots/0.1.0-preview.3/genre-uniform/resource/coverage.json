@@ -1,0 +1,11 @@
+{
+  "schema": "continue.theme.media-coverage.v1",
+  "resource_id": "org.continue.theme.genre-covers.uniform-art",
+  "version": "0.1.0-preview.1",
+  "asset_count": 15,
+  "covered_count": 15,
+  "expected_count": 15,
+  "missing": [],
+  "source_html_sha256": "3412f438ab31942d245adaa041962403f0215d95bb54618663bc2e44eb6f57cc",
+  "publicly_published": false
+}

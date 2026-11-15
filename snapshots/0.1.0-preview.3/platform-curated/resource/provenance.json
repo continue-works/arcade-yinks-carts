@@ -1,0 +1,344 @@
+[
+  {
+    "target": "platform.nes",
+    "file": "assets/00-nes-00.webp",
+    "sha256": "3fbcb02b33a0764e18a20a34bb8ecbac191afd8608e3e7f1468e5afbbd06d0b3",
+    "source_file": "images/01.jpg",
+    "source_sha256": "24a69da28db6e4c33d06d56009a98cbf37bf4acfb01a45053c56ee96036f7a8c",
+    "title_as_supplied": "NES / Famicom",
+    "caption_as_supplied": "实拍 · Pexels 1637436 · 免费使用",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.famicom-disk-system",
+    "file": "assets/00-famicom-disk-system-01.webp",
+    "sha256": "e39b3b4534b03822f2ab3bc1a0d1b3f34aeb2107c988e4a114dac0beb2983180",
+    "source_file": "images/02.jpg",
+    "source_sha256": "ca12124df85f829ecca690d26df06cf45f50bed5278536332b3118d7f0deb564",
+    "title_as_supplied": "Famicom Disk System",
+    "caption_as_supplied": "真机 · Wikimedia Commons 公共领域（Evan-Amos）· 暖炭黑展厅合成",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.snes",
+    "file": "assets/00-snes-02.webp",
+    "sha256": "9ac8b63526a0bd8528caa33975a3b1511911b0cf3240f72bf34cf8ae9c1f6676",
+    "source_file": "images/03.jpg",
+    "source_sha256": "98f9a1dd82ae322d30c07305dd930fc824709bb99de04ebd31790112796984f7",
+    "title_as_supplied": "Super Nintendo",
+    "caption_as_supplied": "实拍 · Pexels 4503100 · 免费使用",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.game-boy",
+    "file": "assets/00-game-boy-03.webp",
+    "sha256": "db6a2db140641ace2de89d6791eaca0b44f296faaaabc6dc38aceac16cfe3bc6",
+    "source_file": "images/04.jpg",
+    "source_sha256": "ca9eb8fc67cbe04b0d5c6ffd8f061c26a8791cee7d0a1defc35fb35bfc4686d6",
+    "title_as_supplied": "Game Boy",
+    "caption_as_supplied": "实拍 · Pexels 19658253 · 免费使用",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.game-boy-color",
+    "file": "assets/00-game-boy-color-04.webp",
+    "sha256": "56855b880bf44c4de743fe53db715a97a01762e99067462d888b52d25e797c1f",
+    "source_file": "images/05.jpg",
+    "source_sha256": "c4c9e3d7442e0cc6a93ebdd7c9d4b9b4d7dd15670d89dc1478410ddb53870825",
+    "title_as_supplied": "Game Boy Color",
+    "caption_as_supplied": "实拍 · Pexels 2263822 · 免费使用",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.game-boy-advance",
+    "file": "assets/00-game-boy-advance-05.webp",
+    "sha256": "dae12e6fc5f6991d6808e15adf34fdebd7ee795df6f5d10e800cc0eb3badb1a3",
+    "source_file": "images/06.jpg",
+    "source_sha256": "24707f18042950acd3a6b4e520db7f3f31e8b5b92bcbe001ec4963392fb4b2f3",
+    "title_as_supplied": "Game Boy Advance",
+    "caption_as_supplied": "实拍 · Pexels 2708981 · 免费使用 · 竖版原图",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.62,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.nintendo-64",
+    "file": "assets/00-nintendo-64-06.webp",
+    "sha256": "c2e8e71cabd1d84829112464ef65dd3863ed3fb69d9cb6fa47e71b925c32f385",
+    "source_file": "images/07.jpg",
+    "source_sha256": "cd37f4458107400b252281e56a433b06c3a30a93d1b0d90b5eff4cd10e5c226b",
+    "title_as_supplied": "Nintendo 64",
+    "caption_as_supplied": "实拍 · Pexels 9281229 · 免费使用 · 竖版原图",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.78,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.nintendo-ds",
+    "file": "assets/00-nintendo-ds-07.webp",
+    "sha256": "0d881fd57902cfde5c01f281dacbbc1d687ef454147bdd56b23156e128d3319b",
+    "source_file": "images/08.jpg",
+    "source_sha256": "059fc499163e8bffe0b0a698b96e234a5f1cf1c7d7ee7d9b64db2cf46e656a20",
+    "title_as_supplied": "Nintendo DS",
+    "caption_as_supplied": "实拍 · Pexels 1462725 · 免费使用",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.sega-mega-drive",
+    "file": "assets/00-sega-mega-drive-08.webp",
+    "sha256": "50278ed65dc65745bb15b63bc9c3ebf8272b1d3afaa1e67b7c4fa41c86ed75d7",
+    "source_file": "images/09.jpg",
+    "source_sha256": "c37fbe2ccdc905aae10a4e4a466c053159e4b3f51d13f31d93940374af940d40",
+    "title_as_supplied": "Mega Drive",
+    "caption_as_supplied": "手柄特写 · Pexels 10389703 · 免费使用",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.sega-master-system",
+    "file": "assets/00-sega-master-system-09.webp",
+    "sha256": "7982401c1f567fb157bc77311b8bf225da9f04ce970f9ea7cbe7ea5da2272e02",
+    "source_file": "images/10.jpg",
+    "source_sha256": "23449940c03f2351c2e9d3a2bf097304747025cab04fa40399076a47a4fb9bcb",
+    "title_as_supplied": "Master System",
+    "caption_as_supplied": "真机 · Wikimedia Commons 公共领域（Evan-Amos）· 暖炭黑展厅合成",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.game-gear",
+    "file": "assets/00-game-gear-10.webp",
+    "sha256": "ad3337b258e0000755639b86a2a4a02854c3c76265bea3fa85639d242e7ce2fe",
+    "source_file": "images/11.jpg",
+    "source_sha256": "15eb5010ce894f466a73aae2fdb2b22946bd93db200bf1326a86dc28f9a36344",
+    "title_as_supplied": "Game Gear",
+    "caption_as_supplied": "真机 · Wikimedia Commons 公共领域（Evan-Amos）· 暖炭黑展厅合成",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.pc-engine",
+    "file": "assets/00-pc-engine-11.webp",
+    "sha256": "dee2c09d7a6338258f2aef2c2860a2f1c40c2f01a5f48a838989094208be5400",
+    "source_file": "images/12.jpg",
+    "source_sha256": "5407f82193cd233449f4a524df82c162ab6a4ee0bb8669a2c9978307a2b9c292",
+    "title_as_supplied": "PC Engine",
+    "caption_as_supplied": "真机 · Wikimedia Commons 公共领域（Evan-Amos）· 暖炭黑展厅合成",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.playstation",
+    "file": "assets/00-playstation-12.webp",
+    "sha256": "190a5456501e3aa03d20ac3e27410f704810f7817678ca55b8afbbb08c3aaac3",
+    "source_file": "images/13.jpg",
+    "source_sha256": "6163711054dfc295355789b6e057f856017d6d741a4ca165d9a17ca2a6ea7286",
+    "title_as_supplied": "PlayStation",
+    "caption_as_supplied": "实拍 · Pexels 4219883 · 免费使用",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.psp",
+    "file": "assets/00-psp-13.webp",
+    "sha256": "e405ecc24868423cf6331fc5e29b6a2d756a05e44c5a490bd8dad31c19d0ca7e",
+    "source_file": "images/14.jpg",
+    "source_sha256": "adc032530da28451f579057c8d80be4a198b20d32ca2d354b4c15e7ca5cb8a05",
+    "title_as_supplied": "PlayStation Portable",
+    "caption_as_supplied": "实拍 · Pexels 1435595 · 免费使用",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.arcade",
+    "file": "assets/00-arcade-14.webp",
+    "sha256": "0c2d563288e7a0a5b3e80a5090dcdd959116953388cfeacebb059120e24589e5",
+    "source_file": "images/15.jpg",
+    "source_sha256": "4827cd06bf5677530abac3e523ec83c3afc72d26b96b6c3555f6ef4dc0ae8274",
+    "title_as_supplied": "Arcade",
+    "caption_as_supplied": "实拍 · Pexels 5883539 · 免费使用",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.nes",
+    "file": "assets/10-nes-15.webp",
+    "sha256": "bcba669aaf7a0f875fb55886c431541c4fb8c854b190ebc1ef55510eda6582f6",
+    "source_file": "images/17.jpg",
+    "source_sha256": "8ec815015cec7c3eafe6a7209baf5bee0487aca84a99be30b786108ce2442649",
+    "title_as_supplied": "FDS 替代",
+    "caption_as_supplied": "FDS 替代：红白机平铺 · Pexels 9100862",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.dreamcast",
+    "file": "assets/10-dreamcast-16.webp",
+    "sha256": "e5ee6d422be2670783c9bac529a999a65dac5f63b40e388ebe081a423af6fde6",
+    "source_file": "images/18.jpg",
+    "source_sha256": "a4758788ddb8841ee1d18322de047e4d27b80972fa6f2d00636aec4f87675b71",
+    "title_as_supplied": "SMS 替代",
+    "caption_as_supplied": "SMS 替代：Dreamcast（非本机）· Pexels 28920053",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "platform.nintendo-ds",
+    "file": "assets/10-nintendo-ds-17.webp",
+    "sha256": "2e482abf239e61a581a9bd29c0512ab9a0b13564a3897fe0714e1238f3bcf8e8",
+    "source_file": "images/19.jpg",
+    "source_sha256": "07461d6a4876e0ed259160b6d4e30b82c5e8b709b1f7c7cca6335a8c3348605e",
+    "title_as_supplied": "NDS 备选",
+    "caption_as_supplied": "NDS 备选：单机版 · Pexels 1279174",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  }
+]

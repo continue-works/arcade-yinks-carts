@@ -1,0 +1,31 @@
+{
+  "asset_count": 18,
+  "bundle_bytes": 540411,
+  "bundle_sha256": "35a3de72442272ebf24dab933f8713d27dae43d3d9b26f38a9b9670f15447ccf",
+  "covered_targets": [
+    "platform:platform.arcade",
+    "platform:platform.dreamcast",
+    "platform:platform.famicom-disk-system",
+    "platform:platform.game-boy",
+    "platform:platform.game-boy-advance",
+    "platform:platform.game-boy-color",
+    "platform:platform.game-gear",
+    "platform:platform.nes",
+    "platform:platform.nintendo-64",
+    "platform:platform.nintendo-ds",
+    "platform:platform.pc-engine",
+    "platform:platform.playstation",
+    "platform:platform.psp",
+    "platform:platform.sega-master-system",
+    "platform:platform.sega-mega-drive",
+    "platform:platform.snes"
+  ],
+  "input_sha256": "655f7fd8d9f4ed342bd039330fd4a2d113767999c464a89444e333cded6c47e0",
+  "product": "platform-curated",
+  "state": "local_candidate",
+  "trust": "unsigned",
+  "uploader_ids": [
+    "account.yinks-001"
+  ],
+  "version": "0.1.0-preview.3"
+}

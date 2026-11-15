@@ -1,0 +1,168 @@
+{
+  "schema": "continue.theme.media.v1",
+  "name": "Yinks 平台实拍封面 · HTML",
+  "assets": [
+    {
+      "target": "platform:platform.nes",
+      "role": "cover",
+      "file": "assets/00-nes-00.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.famicom-disk-system",
+      "role": "cover",
+      "file": "assets/00-famicom-disk-system-01.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.snes",
+      "role": "cover",
+      "file": "assets/00-snes-02.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.game-boy",
+      "role": "cover",
+      "file": "assets/00-game-boy-03.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.game-boy-color",
+      "role": "cover",
+      "file": "assets/00-game-boy-color-04.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.game-boy-advance",
+      "role": "cover",
+      "file": "assets/00-game-boy-advance-05.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.nintendo-64",
+      "role": "cover",
+      "file": "assets/00-nintendo-64-06.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.nintendo-ds",
+      "role": "cover",
+      "file": "assets/00-nintendo-ds-07.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.sega-mega-drive",
+      "role": "cover",
+      "file": "assets/00-sega-mega-drive-08.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.sega-master-system",
+      "role": "cover",
+      "file": "assets/00-sega-master-system-09.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.game-gear",
+      "role": "cover",
+      "file": "assets/00-game-gear-10.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.pc-engine",
+      "role": "cover",
+      "file": "assets/00-pc-engine-11.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.playstation",
+      "role": "cover",
+      "file": "assets/00-playstation-12.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.psp",
+      "role": "cover",
+      "file": "assets/00-psp-13.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.arcade",
+      "role": "cover",
+      "file": "assets/00-arcade-14.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "platform:platform.nes",
+      "role": "cover",
+      "file": "assets/10-nes-15.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "platform:platform.dreamcast",
+      "role": "cover",
+      "file": "assets/10-dreamcast-16.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "platform:platform.nintendo-ds",
+      "role": "cover",
+      "file": "assets/10-nintendo-ds-17.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    }
+  ]
+}

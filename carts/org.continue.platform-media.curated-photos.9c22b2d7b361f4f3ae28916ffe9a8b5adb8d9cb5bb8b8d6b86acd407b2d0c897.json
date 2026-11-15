@@ -1,0 +1,87 @@
+{
+  "cart_id": "org.continue.platform-media.curated-photos",
+  "default_locale": "zh-CN",
+  "description": "16 个平台的 16:9 封面，18 条候选；上传归属 yinks-001。",
+  "media": {
+    "cover": [
+      {
+        "byte_size": 5946,
+        "height": 300,
+        "sha256": "sha256:d4d9b34396d0d42ac112ae6e0f61eb86a36c69f68db6bcf240aca3355c34f81d",
+        "url": "media/d4d9b34396d0d42ac112ae6e0f61eb86a36c69f68db6bcf240aca3355c34f81d.webp",
+        "width": 600
+      }
+    ]
+  },
+  "name": {
+    "en": "Yinks Curated Platform Covers",
+    "zh-CN": "Yinks 平台实拍封面 · HTML"
+  },
+  "publisher": "Continue",
+  "readme": {
+    "base_url": "https://github.com/continue-arcade/yinks-carts/",
+    "byte_size": 546,
+    "sha256": "sha256:0001ab24272303e9fb82b2e25055987694dd0b1ded885f34685d76bd786b43ac",
+    "url": "registry-documents/0001ab24272303e9fb82b2e25055987694dd0b1ded885f34685d76bd786b43ac.md"
+  },
+  "releases": [
+    {
+      "artifacts": [
+        {
+          "artifact_target": {
+            "runtime": "continue"
+          },
+          "author": "Continue",
+          "bundle_sha256": "sha256:35a3de72442272ebf24dab933f8713d27dae43d3d9b26f38a9b9670f15447ccf",
+          "byte_size": 540411,
+          "cart_artifact": "artifact.35a3de72442272ebf24dab933f8713d27dae43d3d9b26f38a9b9670f15447ccf",
+          "download": {
+            "kind": "http",
+            "url": "https://github.com/continue-arcade/yinks-carts/releases/download/media-v0.1.0-preview.3/platform-curated-0.1.0-preview.3.cart"
+          },
+          "format": "cart.zip.v1",
+          "resources": [
+            {
+              "name": "Yinks 平台实拍封面 · HTML",
+              "resource_id": "org.continue.theme.platform-covers.curated-photos",
+              "resource_path": "resource",
+              "resource_type": "theme",
+              "version": "0.1.0-preview.3"
+            }
+          ],
+          "signature": {
+            "status": "not_provided"
+          }
+        }
+      ],
+      "cart_release": "0.1.0-preview.3",
+      "prerelease": true,
+      "published_at": "2026-11-15T15:57:25Z",
+      "readme": {
+        "base_url": "https://github.com/continue-arcade/yinks-carts/",
+        "byte_size": 546,
+        "sha256": "sha256:0001ab24272303e9fb82b2e25055987694dd0b1ded885f34685d76bd786b43ac",
+        "url": "registry-documents/0001ab24272303e9fb82b2e25055987694dd0b1ded885f34685d76bd786b43ac.md"
+      },
+      "release_notes": null,
+      "updated_at": "2026-11-15T15:57:25Z"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/continue-arcade/yinks-carts"
+  },
+  "resource_types": [
+    "theme"
+  ],
+  "schema": "continue.cart-detail.v2",
+  "summary": {
+    "en": "Independent 16:9 media Theme pack, uploaded by yinks-001.",
+    "zh-CN": "16 个平台的 16:9 封面，18 条候选；上传归属 yinks-001。"
+  },
+  "tags": [
+    "theme",
+    "platform",
+    "platform-curated"
+  ],
+  "updated_at": "2026-11-15T15:57:25Z"
+}

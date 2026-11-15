@@ -1,0 +1,303 @@
+{
+  "schema": "continue.theme.media.v1",
+  "name": "Yinks 类型封面 · 图集原图",
+  "assets": [
+    {
+      "target": "genre:genre.sports",
+      "role": "cover",
+      "file": "assets/00-sports-00.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.adventure",
+      "role": "cover",
+      "file": "assets/00-adventure-01.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.action",
+      "role": "cover",
+      "file": "assets/00-action-02.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.platformer",
+      "role": "cover",
+      "file": "assets/00-platformer-03.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.tactics",
+      "role": "cover",
+      "file": "assets/00-tactics-04.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.fighting",
+      "role": "cover",
+      "file": "assets/00-fighting-05.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.table",
+      "role": "cover",
+      "file": "assets/00-table-06.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.simulation",
+      "role": "cover",
+      "file": "assets/00-simulation-07.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.party",
+      "role": "cover",
+      "file": "assets/00-party-08.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.puzzle",
+      "role": "cover",
+      "file": "assets/00-puzzle-09.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.racing",
+      "role": "cover",
+      "file": "assets/00-racing-10.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.strategy",
+      "role": "cover",
+      "file": "assets/00-strategy-11.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.rpg",
+      "role": "cover",
+      "file": "assets/00-rpg-12.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.music",
+      "role": "cover",
+      "file": "assets/00-music-13.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    },
+    {
+      "target": "genre:genre.sports",
+      "role": "cover",
+      "file": "assets/10-sports-14.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.party",
+      "role": "cover",
+      "file": "assets/10-party-15.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.sports",
+      "role": "cover",
+      "file": "assets/10-sports-16.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.party",
+      "role": "cover",
+      "file": "assets/10-party-17.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.adventure",
+      "role": "cover",
+      "file": "assets/10-adventure-18.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.adventure",
+      "role": "cover",
+      "file": "assets/10-adventure-19.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.action",
+      "role": "cover",
+      "file": "assets/10-action-20.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.platformer",
+      "role": "cover",
+      "file": "assets/10-platformer-21.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.action",
+      "role": "cover",
+      "file": "assets/10-action-22.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.platformer",
+      "role": "cover",
+      "file": "assets/10-platformer-23.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.platformer",
+      "role": "cover",
+      "file": "assets/10-platformer-24.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.rpg",
+      "role": "cover",
+      "file": "assets/10-rpg-25.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.rpg",
+      "role": "cover",
+      "file": "assets/10-rpg-26.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.rpg",
+      "role": "cover",
+      "file": "assets/10-rpg-27.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.tactics",
+      "role": "cover",
+      "file": "assets/10-tactics-28.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.simulation",
+      "role": "cover",
+      "file": "assets/10-simulation-29.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.racing",
+      "role": "cover",
+      "file": "assets/10-racing-30.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.rpg",
+      "role": "cover",
+      "file": "assets/10-rpg-31.webp",
+      "tags": [
+        "html-curated",
+        "alternate"
+      ]
+    },
+    {
+      "target": "genre:genre.shooter",
+      "role": "cover",
+      "file": "assets/00-shooter-32.webp",
+      "tags": [
+        "html-curated",
+        "primary"
+      ]
+    }
+  ]
+}

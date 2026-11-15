@@ -1,7 +1,3 @@
 # Yinks Cart 源
 
-Continue Arcade 的 Yinks 独立媒体与资料发布源。
-
-入口：[registry.json](registry.json)，Registry ID：`org.continue.yinks`。两组首发封面各覆盖 47 平台：主机硬件版、Logo 版。制品见 Releases，固定源树见 snapshots。
-
-包未签名，内置来源不等于官方信任；新 Theme 媒体运行时尚待实施，安装不自动应用。原作者、来源与许可随每包交付，Logo 不得出售，商标权不转移。
+入口：[registry.json](registry.json)。包含三套平台封面与两套类型封面，共五张独立媒体 Theme Cart。上传归属 yinks-001，图片与类型/平台的关联记录保存在 Yinks。配色与媒体独立选择，安装不自动应用。制品未签名；来源和许可事实随包保留。

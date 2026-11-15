@@ -1,0 +1,629 @@
+[
+  {
+    "target": "genre.sports",
+    "file": "assets/00-sports-00.webp",
+    "sha256": "550ff3770ba2ba8824db030f53a1ee3f9db85eab61b4ab3100757b0445e93bec",
+    "source_file": "images/20.jpg",
+    "source_sha256": "8ed5699766f23021dbde6951efc4e570a7a1039ae7feb3db50e09213345e136c",
+    "title_as_supplied": "体育 SPG",
+    "caption_as_supplied": "代表作 · 实况足球（ISS Pro Evolution · PS1）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.adventure",
+    "file": "assets/00-adventure-01.webp",
+    "sha256": "3661f58d21f8d723641fb4d547047e1093df4054cb92850c62514de204f7c508",
+    "source_file": "images/21.jpg",
+    "source_sha256": "a58f73d3f71c131f5570034aa2144a163f69e7170244c083a9b68016ce9b339c",
+    "title_as_supplied": "冒险 AVG",
+    "caption_as_supplied": "代表作 · 逆转裁判（NDS）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.action",
+    "file": "assets/00-action-02.webp",
+    "sha256": "5b823b2a758be3604e879642b4e705919d449a59b3352632f5c2b2cde29d3b17",
+    "source_file": "images/22.jpg",
+    "source_sha256": "d24b21b575ec2c26c06f9d86ed73fe798d95b6bbf7c42ed5956ddb77791ac68a",
+    "title_as_supplied": "动作 ACT",
+    "caption_as_supplied": "代表作 · 怪物猎人 P3（PSP）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.platformer",
+    "file": "assets/00-platformer-03.webp",
+    "sha256": "a3229ea6913c9032ec798d6baabaf168effc28297a8ccfd08b336f937bb534e9",
+    "source_file": "images/23.jpg",
+    "source_sha256": "56fdbfa9dc256fcf82c91b7f663063459169e9de988d9e720b7852f628d341b4",
+    "title_as_supplied": "平台跳跃",
+    "caption_as_supplied": "代表作 · 超级马里奥世界（SNES）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.tactics",
+    "file": "assets/00-tactics-04.webp",
+    "sha256": "7e5fd5e225e878b606dbeb199a78938ffbc2b356d2205c9cbb39f75345d531a8",
+    "source_file": "images/24.jpg",
+    "source_sha256": "ebf621734bf44d1f0691abf1dd5b0e774f687c015913c717a340be576596e7ab",
+    "title_as_supplied": "战棋 SRPG",
+    "caption_as_supplied": "代表作 · 火焰纹章 圣战系谱（SFC）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.fighting",
+    "file": "assets/00-fighting-05.webp",
+    "sha256": "6c63d6b11fd028b8f0f48fb0b3a9b29faeba96b5182f9289c5d8c4a1f811b115",
+    "source_file": "images/25.jpg",
+    "source_sha256": "090c8fbe29df6d9e838215607f69b48e5981b345675a735b76e3290587400e26",
+    "title_as_supplied": "格斗 FTG",
+    "caption_as_supplied": "代表作 · 超级街头霸王 II Turbo（CPS2）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.table",
+    "file": "assets/00-table-06.webp",
+    "sha256": "8ced24e4c1dcbe8b8f1ce8bed23b77d7b1670011588218aea83b09eec5c21a55",
+    "source_file": "images/26.jpg",
+    "source_sha256": "640d4e286c5bf4281f6a9df0a975226b97501c93b64a4ff75be8a35a2ad9a819",
+    "title_as_supplied": "棋牌 TAB",
+    "caption_as_supplied": "代表作 · 游戏王 WCT 2006（GBA）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.simulation",
+    "file": "assets/00-simulation-07.webp",
+    "sha256": "dcfdd9612bacf4a203521381ee6ccc97651dc3551400d6e9f6673970006713b3",
+    "source_file": "images/27.jpg",
+    "source_sha256": "196fd8b73bb998aebf102e090493b46cdb4eddb866b17ad459b34b0f373e9140",
+    "title_as_supplied": "模拟与养成 SIM",
+    "caption_as_supplied": "代表作 · 牧场物语 矿石镇（GBA）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.party",
+    "file": "assets/00-party-08.webp",
+    "sha256": "2cf4150ff027bd5d6d03013b10de790a7814c0e968e8c0af0d60b06f1325e003",
+    "source_file": "images/28.jpg",
+    "source_sha256": "fb01d8611d1ee1210e0bb207eb0ed9834c94d06d6edf5d68b79f2d3dbfe92183",
+    "title_as_supplied": "派对与小游戏 ETC",
+    "caption_as_supplied": "代表作 · 瓦里奥制造（GBA）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.puzzle",
+    "file": "assets/00-puzzle-09.webp",
+    "sha256": "f167681e3737acfb1a710f387d3f2cf9239389c103ef2e09427c18e0d0576b6f",
+    "source_file": "images/29.jpg",
+    "source_sha256": "b766f32a6ddd35eea938510043b9ecbdb91e03bb9516f5571f0bc882a86a6dd8",
+    "title_as_supplied": "益智 PUZ",
+    "caption_as_supplied": "代表作 · 俄罗斯方块 DX（GBC）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.racing",
+    "file": "assets/00-racing-10.webp",
+    "sha256": "39e89e1a9b4707c908a13619981faa871eb13e344f5c56b4d272aa527c4946b7",
+    "source_file": "images/30.jpg",
+    "source_sha256": "4a12503a26ac7589675115492ed4f0880467222af85969be20da81935eaef201",
+    "title_as_supplied": "竞速 RAC",
+    "caption_as_supplied": "代表作 · 超级马里奥赛车（SNES）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.strategy",
+    "file": "assets/00-strategy-11.webp",
+    "sha256": "3591b4f2ec772d836259ad74889838c9c1f31eb567ed73116638e99715271b5c",
+    "source_file": "images/31.jpg",
+    "source_sha256": "3227fd3ec255fad9ce37f7c9549af4044accbb390c37e18682b489e11763017d",
+    "title_as_supplied": "策略 SLG",
+    "caption_as_supplied": "代表作 · 三国志 III（SNES）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.rpg",
+    "file": "assets/00-rpg-12.webp",
+    "sha256": "9b4e59e92ceec04983319082e5450e1b268ee43c90d03842f1607e204bd12b77",
+    "source_file": "images/32.jpg",
+    "source_sha256": "e5117a6dffad2fdb264a41f8c6bbbc4f360301c8d449c0ef2a214d01cf97dbdf",
+    "title_as_supplied": "角色扮演 RPG",
+    "caption_as_supplied": "代表作 · 超时空之轮（SNES）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.music",
+    "file": "assets/00-music-13.webp",
+    "sha256": "5c37deb8cc3501ca45b5d5583d6f77b4eb0b62e13a222bcd5448d736eb51c54f",
+    "source_file": "images/33.jpg",
+    "source_sha256": "7b215f7dc5395af2f350c306479fea4cf06fd838410e140d0f1a6aa47711739b",
+    "title_as_supplied": "音乐 MUG",
+    "caption_as_supplied": "代表作 · 节奏天国（GBA）",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.sports",
+    "file": "assets/10-sports-14.webp",
+    "sha256": "87f6422df7e30a232cdc1d443a748784a02ecbd83a461d42443b6bc258f83cc2",
+    "source_file": "images/34.jpg",
+    "source_sha256": "9d047275bf50c1935a54a4dde83674df76dbf079ae499bfc25906a7f564bdb97",
+    "title_as_supplied": "热血新纪录",
+    "caption_as_supplied": "FC · 1990 · 可替 体育 / 派对",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.party",
+    "file": "assets/10-party-15.webp",
+    "sha256": "87f6422df7e30a232cdc1d443a748784a02ecbd83a461d42443b6bc258f83cc2",
+    "source_file": "images/34.jpg",
+    "source_sha256": "9d047275bf50c1935a54a4dde83674df76dbf079ae499bfc25906a7f564bdb97",
+    "title_as_supplied": "热血新纪录",
+    "caption_as_supplied": "FC · 1990 · 可替 体育 / 派对",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.sports",
+    "file": "assets/10-sports-16.webp",
+    "sha256": "ecf8bf8116a499621a23e702c9d75990e31accea9df1cee2fdf8ac2c5ccd241f",
+    "source_file": "images/35.jpg",
+    "source_sha256": "e6e399d13ba6ae5ec6fd963a5181fea55165047eb93b6f4142b26943bb7b2985",
+    "title_as_supplied": "马力欧与索尼克 北京奥运会",
+    "caption_as_supplied": "Wii · 2007 · 可替 体育 / 派对",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.party",
+    "file": "assets/10-party-17.webp",
+    "sha256": "ecf8bf8116a499621a23e702c9d75990e31accea9df1cee2fdf8ac2c5ccd241f",
+    "source_file": "images/35.jpg",
+    "source_sha256": "e6e399d13ba6ae5ec6fd963a5181fea55165047eb93b6f4142b26943bb7b2985",
+    "title_as_supplied": "马力欧与索尼克 北京奥运会",
+    "caption_as_supplied": "Wii · 2007 · 可替 体育 / 派对",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.adventure",
+    "file": "assets/10-adventure-18.webp",
+    "sha256": "c4d7ee812d3fc3c4520d8443a70ed78c1a12004d59724508b019c1a0dff72944",
+    "source_file": "images/36.jpg",
+    "source_sha256": "56ed714a7004fef663fb9a547210758835b002768cc2a9f30eb51b6ac60b30cd",
+    "title_as_supplied": "塞尔达传说 时之笛",
+    "caption_as_supplied": "N64 · 1998 · 可替 冒险",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.adventure",
+    "file": "assets/10-adventure-19.webp",
+    "sha256": "6fe24c38bba20186841bfbc8d888b3af8113e0e273017f92db9ad51d2146ee61",
+    "source_file": "images/37.jpg",
+    "source_sha256": "9a2b51447eeff5fb4dfa2f16a188c7c0f4e9622388e279f5b9d69ad85ec9bff4",
+    "title_as_supplied": "塞尔达传说 梦见岛",
+    "caption_as_supplied": "GB · 1993 · 可替 冒险",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.action",
+    "file": "assets/10-action-20.webp",
+    "sha256": "85274dfba19797eabde422ed9471b8aa2a1372819808f5eb80dae6052e7a349d",
+    "source_file": "images/38.jpg",
+    "source_sha256": "739536e017d3087c94cd7e19887f862a05ce4e52bff8c95060f21a9be7b2b9ae",
+    "title_as_supplied": "忍者龙剑传",
+    "caption_as_supplied": "FC · 1989 · 可替 动作 / 平台跳跃",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.platformer",
+    "file": "assets/10-platformer-21.webp",
+    "sha256": "85274dfba19797eabde422ed9471b8aa2a1372819808f5eb80dae6052e7a349d",
+    "source_file": "images/38.jpg",
+    "source_sha256": "739536e017d3087c94cd7e19887f862a05ce4e52bff8c95060f21a9be7b2b9ae",
+    "title_as_supplied": "忍者龙剑传",
+    "caption_as_supplied": "FC · 1989 · 可替 动作 / 平台跳跃",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.action",
+    "file": "assets/10-action-22.webp",
+    "sha256": "39c856eab4eea9ed0c4a2d575a7eb77d9de16367d07d7b7402646203cf2cc51f",
+    "source_file": "images/39.jpg",
+    "source_sha256": "5dddebbfb95a8984c5edad0c003225117dd7eaa72ab3f9d0eddda592872fd0c4",
+    "title_as_supplied": "恶魔城 月下夜想曲",
+    "caption_as_supplied": "PS1 · 1997 · 可替 动作 / 平台跳跃",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.platformer",
+    "file": "assets/10-platformer-23.webp",
+    "sha256": "39c856eab4eea9ed0c4a2d575a7eb77d9de16367d07d7b7402646203cf2cc51f",
+    "source_file": "images/39.jpg",
+    "source_sha256": "5dddebbfb95a8984c5edad0c003225117dd7eaa72ab3f9d0eddda592872fd0c4",
+    "title_as_supplied": "恶魔城 月下夜想曲",
+    "caption_as_supplied": "PS1 · 1997 · 可替 动作 / 平台跳跃",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.platformer",
+    "file": "assets/10-platformer-24.webp",
+    "sha256": "d75d703c624d70e6afa86c1d5f8d08fc61918d60f18ca03726e3972aa20fbba3",
+    "source_file": "images/40.jpg",
+    "source_sha256": "7cc0fde04c066f30a638a43f33fd87302ee0e35d8d1bfb4a1a88f1228eecc722",
+    "title_as_supplied": "星之卡比 超级之星",
+    "caption_as_supplied": "SNES · 1996 · 可替 平台跳跃",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.rpg",
+    "file": "assets/10-rpg-25.webp",
+    "sha256": "bcdbf95f294b8e95e59f2c6a252b1846e12152c33da7e6564aad1812900ac194",
+    "source_file": "images/41.jpg",
+    "source_sha256": "87a3a34cfa537463691141a7e214289a6e8f9b32d1696b01de315956a1297eab",
+    "title_as_supplied": "勇者斗恶龙 V",
+    "caption_as_supplied": "SFC · 1992 · 可替 RPG",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.rpg",
+    "file": "assets/10-rpg-26.webp",
+    "sha256": "1e947f3e14162919efbeb46a52b1767a5ead330c4ba95ff72411ac8ffe274752",
+    "source_file": "images/42.jpg",
+    "source_sha256": "7054cff48f09829a671f5100c693c7221f7d8b0d92da3c763372fb66fe437d05",
+    "title_as_supplied": "最终幻想 IX",
+    "caption_as_supplied": "PS1 · 2000 · 可替 RPG",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.rpg",
+    "file": "assets/10-rpg-27.webp",
+    "sha256": "c8b66fd74b1c72ef289bb5294f8b01d048ea4ccf483043a5a9aeaf806938b5fc",
+    "source_file": "images/43.jpg",
+    "source_sha256": "dade7d0cc7ac1a18ba480923877897d103aa36810d788e2419dacb1e633d40bf",
+    "title_as_supplied": "最终幻想 VI",
+    "caption_as_supplied": "SNES · 1994 · 可替 RPG",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.tactics",
+    "file": "assets/10-tactics-28.webp",
+    "sha256": "67a27bbed299abe619b15e2937e903cbf1d9cde3c7286e7697bd3b3ae4c2ba07",
+    "source_file": "images/44.jpg",
+    "source_sha256": "828aff07af1b1f375e4c2682dad73bc5532dad543efff3d59ad3c620d19823ca",
+    "title_as_supplied": "火焰纹章 封印之剑",
+    "caption_as_supplied": "GBA · 2002 · 可替 战棋",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.simulation",
+    "file": "assets/10-simulation-29.webp",
+    "sha256": "d2d998c3e8c90a609212d17e0fb709bd38ea1fb19a18db9b5aed8494359a6fe5",
+    "source_file": "images/45.jpg",
+    "source_sha256": "0b4fb633521c177da3d299623dad85f346fcf6913fb58cf41bcf614a0b5efc9f",
+    "title_as_supplied": "动物之森",
+    "caption_as_supplied": "NDS · 2006 · 可替 模拟与养成",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.racing",
+    "file": "assets/10-racing-30.webp",
+    "sha256": "5df0eb212946f9d330cd5dc7d70932bdfb2b623f00854de992501a68e9bfbe5f",
+    "source_file": "images/46.jpg",
+    "source_sha256": "7c728bacb27f41b7bc58edb95f6ccd4fa23b7834dc6b17a0728c7fc7574d0436",
+    "title_as_supplied": "山脊赛车",
+    "caption_as_supplied": "PS1 · 1995 · 可替 竞速",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.rpg",
+    "file": "assets/10-rpg-31.webp",
+    "sha256": "fce6aa7ac78b6a37eadf00115f830e545ba8c05b7b0bcf40d4bf0beb0f3ea85e",
+    "source_file": "images/47.jpg",
+    "source_sha256": "3b11dd013af265918a4d558a9f0c50009e7a46895abc7419ac504f3492a0f786",
+    "title_as_supplied": "黄金太阳",
+    "caption_as_supplied": "GBA · 2002 · 可替 RPG",
+    "source_url": null,
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  },
+  {
+    "target": "genre.shooter",
+    "file": "assets/00-shooter-32.webp",
+    "sha256": "a8ceba3203724da9ece8ea7f100d3463aed5ca9b811bdf27f020f3e402a5004c",
+    "source_file": "steam-1942/header.jpg",
+    "source_sha256": "b7bfe7a9b0be58245972d448f226a66c248ee9b04f2de5e377a3cf4633649941",
+    "title_as_supplied": "射击 STG",
+    "caption_as_supplied": "补充：CAPCOM 1942 官方 Steam 图",
+    "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1556702/header.jpg?t=1634751666",
+    "normalization": {
+      "size": [
+        640,
+        360
+      ],
+      "vertical_position": 0.5,
+      "html_brightness_baked": false
+    },
+    "canonical_game_identity": null
+  }
+]
