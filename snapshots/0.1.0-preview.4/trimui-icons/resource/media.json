@@ -1,0 +1,201 @@
+{
+  "assets": [
+    {
+      "file": "assets/b918fd3849047d677b7f3bc1d1aba2ad58abc77a5c7f11f80a70d9a593bc2c51.png",
+      "role": "icon",
+      "target": "platform:platform.amiga"
+    },
+    {
+      "file": "assets/edda0d3af60e88f9453d0dc601802d73c012ef0986fe6791e278b3ac02f9fe02.png",
+      "role": "icon",
+      "target": "platform:platform.atari-2600"
+    },
+    {
+      "file": "assets/d9cfa869cd34b1e6d791fc1b4528cf0ef889cf81343658e3224576ef34c10f7f.png",
+      "role": "icon",
+      "target": "platform:platform.atari-7800"
+    },
+    {
+      "file": "assets/f34c12dd56799dda3128ffa9e0c5d53b5be11fd5678630b3f8372aa04ee6281c.png",
+      "role": "icon",
+      "target": "platform:platform.atari-lynx"
+    },
+    {
+      "file": "assets/9abd5b0d2ef5d87387e0f17e1d877bc167d50540822616325680d2ca940235e7.png",
+      "role": "icon",
+      "target": "platform:platform.colecovision"
+    },
+    {
+      "file": "assets/3686f5e6deaa741f1acc4b7b58616ebe9c2129d01396b77420041e87d8df49a2.png",
+      "role": "icon",
+      "target": "platform:platform.commodore-64"
+    },
+    {
+      "file": "assets/71493000c4084b8e22b72ca174db194fdd3e7f6bae0fee58cdcf693ebaba13dd.png",
+      "role": "icon",
+      "target": "platform:platform.cps1"
+    },
+    {
+      "file": "assets/6a796f5e327554c35e9041f0d152072a6e6baa4e9f64554f645a396256a61921.png",
+      "role": "icon",
+      "target": "platform:platform.cps2"
+    },
+    {
+      "file": "assets/d46a35d52cc787010bda91639a70fa7a140c2363137699a4308851930afe1e5b.png",
+      "role": "icon",
+      "target": "platform:platform.cps3"
+    },
+    {
+      "file": "assets/64d4c43a70ef34851b9bb8e2e753e2268781f67f755327a208868adaa68057d6.png",
+      "role": "icon",
+      "target": "platform:platform.dos"
+    },
+    {
+      "file": "assets/6f6785ce812997347ded13fc34649ff075d61b2278b6064914eae1f12a32294f.png",
+      "role": "icon",
+      "target": "platform:platform.dreamcast"
+    },
+    {
+      "file": "assets/f4f96c948e83e6a6a50d0273dc9997890a7ca5d09dfce094316bdadb0c174766.png",
+      "role": "icon",
+      "target": "platform:platform.famicom-disk-system"
+    },
+    {
+      "file": "assets/1097a8afe3ec7bc5f966e8b9fda01e421d12cace8f5c00da02dae9d24af8e1e5.png",
+      "role": "icon",
+      "target": "platform:platform.game-boy"
+    },
+    {
+      "file": "assets/343809853da5d71e57bec8305cf59b9ad120e04c46fe4314ae1722bbcf0aa008.png",
+      "role": "icon",
+      "target": "platform:platform.game-boy-advance"
+    },
+    {
+      "file": "assets/6558487c8eaf5c95d69228f170a6786f742f537af3bf3cf17c66dedee20190b0.png",
+      "role": "icon",
+      "target": "platform:platform.game-boy-color"
+    },
+    {
+      "file": "assets/84485be243b73eddebad803de8e32092e08564a6e6a555fc8d409ebf5d9936c8.png",
+      "role": "icon",
+      "target": "platform:platform.game-gear"
+    },
+    {
+      "file": "assets/897ff13481b8d3b6df00da1b58fb1033105e79d9d348b8e8ea9956c9893a125b.png",
+      "role": "icon",
+      "target": "platform:platform.gamecube"
+    },
+    {
+      "file": "assets/faea9b9330cb7e01d241b7725309bc9e1bbbf115b05c1e0b780e283a2908e832.png",
+      "role": "icon",
+      "target": "platform:platform.igs-pgm"
+    },
+    {
+      "file": "assets/09ea810f294b275db2b466c968aebf1ed315081ee3a6a6f1962c3254179f2029.png",
+      "role": "icon",
+      "target": "platform:platform.intellivision"
+    },
+    {
+      "file": "assets/a85452df80033e05ea9923ecf3fce2c11ea1b7e06e02b7d2a5fd5a3f302e85bb.png",
+      "role": "icon",
+      "target": "platform:platform.msx"
+    },
+    {
+      "file": "assets/80c0d46022810fd09df7640e2db00468eecf7aedd423a48af74c23a21859d9d5.png",
+      "role": "icon",
+      "target": "platform:platform.neo-geo"
+    },
+    {
+      "file": "assets/897ff13481b8d3b6df00da1b58fb1033105e79d9d348b8e8ea9956c9893a125b.png",
+      "role": "icon",
+      "target": "platform:platform.neo-geo-pocket"
+    },
+    {
+      "file": "assets/2fa49927053511d20c0c1eac0671b3628d9251c61fcb17b2efa64051894f5c36.png",
+      "role": "icon",
+      "target": "platform:platform.nes"
+    },
+    {
+      "file": "assets/8c0df15f94662ebf13faada12b5c0b13a7774bb3f799d26b6d4344cda4b8b522.png",
+      "role": "icon",
+      "target": "platform:platform.nintendo-64"
+    },
+    {
+      "file": "assets/d723566b3df308899c81ed720baa3ef11a12d3ccea4f671536a36a4f5521ca04.png",
+      "role": "icon",
+      "target": "platform:platform.nintendo-ds"
+    },
+    {
+      "file": "assets/466a7dd93b6045f53d453cb9cbc991e8d3df6fcbfcaa138854825b826c37c8e9.png",
+      "role": "icon",
+      "target": "platform:platform.pc-98"
+    },
+    {
+      "file": "assets/fd9a14e40b4415d7722bc54e3f8012143164f57c1c395d05f66cd413eab62218.png",
+      "role": "icon",
+      "target": "platform:platform.pc-engine"
+    },
+    {
+      "file": "assets/3140261d0b474db31cf26b0117a693dce48e2cd4dc31e27b37378ee934756de2.png",
+      "role": "icon",
+      "target": "platform:platform.pc-engine-cd"
+    },
+    {
+      "file": "assets/da35f76df1f0f62189870fb0de08c0ad727187828f01340637e130759916e7e2.png",
+      "role": "icon",
+      "target": "platform:platform.playstation"
+    },
+    {
+      "file": "assets/7bd6dbba9ba0ea7f7066d88f69a8cc7dd5aa6678dd6f809e91b754c6f67fbc58.png",
+      "role": "icon",
+      "target": "platform:platform.psp"
+    },
+    {
+      "file": "assets/21373e3337500488efd485a17c23144b1db0143d71df99645c80dbb0bae0dfa9.png",
+      "role": "icon",
+      "target": "platform:platform.sega-32x"
+    },
+    {
+      "file": "assets/26e67c2c01faa8c2eaf155bba57fadff45a1d8427777692da6d4e91bc8abcf71.png",
+      "role": "icon",
+      "target": "platform:platform.sega-cd"
+    },
+    {
+      "file": "assets/0f56e928351ac4358f9db16c7c17a1099b1bd1415a47a663e1c5b01bcc729ebd.png",
+      "role": "icon",
+      "target": "platform:platform.sega-master-system"
+    },
+    {
+      "file": "assets/26e67c2c01faa8c2eaf155bba57fadff45a1d8427777692da6d4e91bc8abcf71.png",
+      "role": "icon",
+      "target": "platform:platform.sega-mega-drive"
+    },
+    {
+      "file": "assets/630c28cf2fee4c4c0cbd83e1d8ed63fa4e463a60d6cfa7edcd5aa98bb9e64f0b.png",
+      "role": "icon",
+      "target": "platform:platform.sega-saturn"
+    },
+    {
+      "file": "assets/6f3b891ee1e1232060c111c509e45302af968e2597d89a32bc52302d7a58bc6c.png",
+      "role": "icon",
+      "target": "platform:platform.snes"
+    },
+    {
+      "file": "assets/ff511545a81be8d3820717a81b971ba0513026adbd88fb91717a97e1fe536da6.png",
+      "role": "icon",
+      "target": "platform:platform.virtual-boy"
+    },
+    {
+      "file": "assets/3c89db00dae0286f1a42e6c9ef6b8c59b7cff9b7784ef8288f05f0afe7b663b6.png",
+      "role": "icon",
+      "target": "platform:platform.wonderswan"
+    },
+    {
+      "file": "assets/9991c7c39f4c0c7253724021a071da487b610a0609d804d4ce1f1212683445d6.png",
+      "role": "icon",
+      "target": "platform:platform.x68000"
+    }
+  ],
+  "name": "Yinks 平台图标 · TrimUI",
+  "schema": "continue.theme.media.v1"
+}

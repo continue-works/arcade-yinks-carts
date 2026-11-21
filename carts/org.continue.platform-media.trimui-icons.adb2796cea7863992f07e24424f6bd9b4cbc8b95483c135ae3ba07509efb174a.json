@@ -1,0 +1,87 @@
+{
+  "cart_id": "org.continue.platform-media.trimui-icons",
+  "default_locale": "zh-CN",
+  "description": "KyleBing 的 TrimUI 图标共 39 个正式平台，包含 CPS1、CPS2、CPS3、IGS PGM。",
+  "media": {
+    "cover": [
+      {
+        "byte_size": 4732,
+        "height": 300,
+        "sha256": "sha256:3bfdb5de2ca26263e841930c9a27d2114603d7bf521e97365423ddec457019d6",
+        "url": "media/3bfdb5de2ca26263e841930c9a27d2114603d7bf521e97365423ddec457019d6.webp",
+        "width": 600
+      }
+    ]
+  },
+  "name": {
+    "en": "Yinks TrimUI Platform Icons",
+    "zh-CN": "Yinks 平台图标 · TrimUI"
+  },
+  "publisher": "Continue",
+  "readme": {
+    "base_url": "https://github.com/continue-arcade/yinks-carts/",
+    "byte_size": 299,
+    "sha256": "sha256:832bd8ffa1a2985b4a873750e266060f60883ee15699ec6585b17467c4749535",
+    "url": "registry-documents/832bd8ffa1a2985b4a873750e266060f60883ee15699ec6585b17467c4749535.md"
+  },
+  "releases": [
+    {
+      "artifacts": [
+        {
+          "artifact_target": {
+            "runtime": "continue"
+          },
+          "author": "KyleBing",
+          "bundle_sha256": "sha256:1dac70edc9c4a29b4a4337991a305c2c3344a54aa21d4c5e325475cf161d6d8a",
+          "byte_size": 2346817,
+          "cart_artifact": "artifact.1dac70edc9c4a29b4a4337991a305c2c3344a54aa21d4c5e325475cf161d6d8a",
+          "download": {
+            "kind": "http",
+            "url": "https://github.com/continue-arcade/yinks-carts/releases/download/media-v0.1.0-preview.4/trimui-icons-0.1.0-preview.4.cart"
+          },
+          "format": "cart.zip.v1",
+          "resources": [
+            {
+              "name": "Yinks 平台图标 · TrimUI",
+              "resource_id": "org.continue.theme.platform-icons.trimui",
+              "resource_path": "resource",
+              "resource_type": "theme",
+              "version": "0.1.0-preview.4"
+            }
+          ],
+          "signature": {
+            "status": "not_provided"
+          }
+        }
+      ],
+      "cart_release": "0.1.0-preview.4",
+      "prerelease": true,
+      "published_at": "2026-11-21T14:22:20Z",
+      "readme": {
+        "base_url": "https://github.com/continue-arcade/yinks-carts/",
+        "byte_size": 299,
+        "sha256": "sha256:832bd8ffa1a2985b4a873750e266060f60883ee15699ec6585b17467c4749535",
+        "url": "registry-documents/832bd8ffa1a2985b4a873750e266060f60883ee15699ec6585b17467c4749535.md"
+      },
+      "release_notes": null,
+      "updated_at": "2026-11-21T14:22:20Z"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/continue-arcade/yinks-carts"
+  },
+  "resource_types": [
+    "theme"
+  ],
+  "schema": "continue.cart-detail.v2",
+  "summary": {
+    "en": "39 TrimUI platform icons by KyleBing.",
+    "zh-CN": "KyleBing 的 TrimUI 图标共 39 个正式平台，包含 CPS1、CPS2、CPS3、IGS PGM。"
+  },
+  "tags": [
+    "theme",
+    "platform",
+    "trimui-icons"
+  ],
+  "updated_at": "2026-11-21T14:22:20Z"
+}

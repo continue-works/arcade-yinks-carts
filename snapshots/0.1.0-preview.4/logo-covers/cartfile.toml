@@ -1,0 +1,13 @@
+schema = "continue.cartfile.v1"
+id = "org.continue.platform-media.logo-covers"
+name = "Yinks 主机 Logo 封面"
+version = "0.1.0-preview.4"
+author = "Continue"
+publisher = "Continue"
+description = "Yinks 平台媒体本地候选"
+[artifact]
+format = "cart.zip.v1"
+[artifact.target]
+runtime = "continue"
+[include]
+paths = ["resource/"]

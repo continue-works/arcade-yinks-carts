@@ -1,0 +1,13 @@
+schema = "continue.cartfile.v1"
+id = "org.continue.platform-media.trimui-icons"
+name = "Yinks 平台图标 · TrimUI"
+version = "0.1.0-preview.4"
+author = "KyleBing"
+publisher = "Continue"
+description = "KyleBing TrimUI 平台图标"
+[artifact]
+format = "cart.zip.v1"
+[artifact.target]
+runtime = "continue"
+[include]
+paths = ["resource/"]

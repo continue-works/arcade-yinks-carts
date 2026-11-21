@@ -1,0 +1,12 @@
+schema = "continue.resource.v1"
+type = "theme"
+id = "org.continue.theme.platform-icons.trimui"
+name = "Yinks 平台图标 · TrimUI"
+version = "0.1.0-preview.4"
+author = "KyleBing"
+license = "CC-BY-4.0"
+description = "KyleBing TrimUI 平台图标"
+[theme]
+slot_registry = "1.0.0"
+[theme.media]
+trimui-icons = "media.json"

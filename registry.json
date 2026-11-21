@@ -45,11 +45,11 @@
       "cart_id": "org.continue.platform-media.logo-covers",
       "default_locale": "zh-CN",
       "detail": {
-        "byte_size": 2901,
-        "sha256": "sha256:138c822200bcb963e2c5cd646b7a4a3ea60a897507a1147588ea048de439392f",
-        "url": "carts/org.continue.platform-media.logo-covers.138c822200bcb963e2c5cd646b7a4a3ea60a897507a1147588ea048de439392f.json"
+        "byte_size": 4590,
+        "sha256": "sha256:1f7755b6eafb5559f4dd1fe49c9935541fba5469c3426e2f0a182d8298bf1fac",
+        "url": "carts/org.continue.platform-media.logo-covers.1f7755b6eafb5559f4dd1fe49c9935541fba5469c3426e2f0a182d8298bf1fac.json"
       },
-      "latest_version": "0.1.0-preview.1",
+      "latest_version": "0.1.0-preview.4",
       "media": {
         "cover": [
           {
@@ -66,21 +66,21 @@
         "zh-CN": "Yinks 主机 Logo 封面"
       },
       "prerelease": true,
-      "published_at": "2026-11-15T12:00:00Z",
+      "published_at": "2026-11-21T14:22:20Z",
       "publisher": "Continue",
       "resource_types": [
         "theme"
       ],
       "summary": {
-        "en": "47 platform cover images; independent media Theme pack.",
-        "zh-CN": "47 个平台的Logo封面，16:9；上传归属 yinks-001。"
+        "en": "50 platform logo covers and 3 original arcade logos.",
+        "zh-CN": "保留 47 张历史 Logo 封面，增加 CPS1、CPS3、IGS PGM 的三张原始 Logo 和三张按原图居中排版的 16:9 封面。"
       },
       "tags": [
         "theme",
         "platform",
         "logo-covers"
       ],
-      "updated_at": "2026-11-15T12:00:00Z"
+      "updated_at": "2026-11-21T14:22:20Z"
     },
     {
       "cart_id": "org.continue.platform-media.curated-photos",
@@ -204,6 +204,47 @@
         "genre-uniform"
       ],
       "updated_at": "2026-11-15T15:57:25Z"
+    },
+    {
+      "cart_id": "org.continue.platform-media.trimui-icons",
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 2953,
+        "sha256": "sha256:adb2796cea7863992f07e24424f6bd9b4cbc8b95483c135ae3ba07509efb174a",
+        "url": "carts/org.continue.platform-media.trimui-icons.adb2796cea7863992f07e24424f6bd9b4cbc8b95483c135ae3ba07509efb174a.json"
+      },
+      "latest_version": "0.1.0-preview.4",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 4732,
+            "height": 300,
+            "sha256": "sha256:3bfdb5de2ca26263e841930c9a27d2114603d7bf521e97365423ddec457019d6",
+            "url": "media/3bfdb5de2ca26263e841930c9a27d2114603d7bf521e97365423ddec457019d6.webp",
+            "width": 600
+          }
+        ]
+      },
+      "name": {
+        "en": "Yinks TrimUI Platform Icons",
+        "zh-CN": "Yinks 平台图标 · TrimUI"
+      },
+      "prerelease": true,
+      "published_at": "2026-11-21T14:22:20Z",
+      "publisher": "Continue",
+      "resource_types": [
+        "theme"
+      ],
+      "summary": {
+        "en": "39 TrimUI platform icons by KyleBing.",
+        "zh-CN": "KyleBing 的 TrimUI 图标共 39 个正式平台，包含 CPS1、CPS2、CPS3、IGS PGM。"
+      },
+      "tags": [
+        "theme",
+        "platform",
+        "trimui-icons"
+      ],
+      "updated_at": "2026-11-21T14:22:20Z"
     }
   ],
   "curation": {
@@ -219,13 +260,14 @@
       "org.continue.platform-media.logo-covers",
       "org.continue.platform-media.curated-photos",
       "org.continue.genre-media.curated-art",
-      "org.continue.genre-media.uniform-art"
+      "org.continue.genre-media.uniform-art",
+      "org.continue.platform-media.trimui-icons"
     ]
   },
   "description": "Yinks 发布的 Continue Arcade 媒体与资料 Cart。内置来源不代表包已签名或已授予官方信任。",
   "id": "org.continue.yinks",
   "name": "Yinks",
-  "revision": "19434ab90c0e21e4051825193a901a1bf3c9dc351dc8e117aceed1f730e6ede7",
+  "revision": "12948c7ca2bd7f7884467985290fa63968292aba10bada065a8b1c8b21be03ee",
   "schema": "continue.cart-registry.v2",
   "withdrawn_artifacts": []
 }

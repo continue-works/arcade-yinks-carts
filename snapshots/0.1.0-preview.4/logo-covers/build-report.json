@@ -1,0 +1,12 @@
+{
+  "base_sha256": "777bedc17cd4b6b132722fa3abf11f1695a6602ea9a1f0d201511f03cfa74e24",
+  "bytes": 1918516,
+  "cart_id": "org.continue.platform-media.logo-covers",
+  "file": "logo-covers-0.1.0-preview.4.cart",
+  "resource_id": "org.continue.theme.platform-covers.logos",
+  "roles": {
+    "cover": 50,
+    "logo": 3
+  },
+  "sha256": "47ae10d34f356669b35ed6d8dfa25216afe0cf5c219b4dc3799e6450588c32d7"
+}

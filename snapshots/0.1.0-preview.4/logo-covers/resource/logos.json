@@ -1,0 +1,21 @@
+{
+  "assets": [
+    {
+      "file": "assets/c038d02331753f7fff454679b31779153ec0153187896ab19cab39b4fd5f9487.png",
+      "role": "logo",
+      "target": "platform:platform.cps1"
+    },
+    {
+      "file": "assets/4ecd6e6e24476e39548f8981cab7485352f24dc82a6b3042a40266cf9747244d.png",
+      "role": "logo",
+      "target": "platform:platform.cps3"
+    },
+    {
+      "file": "assets/5ec0dc7be876cd010a0de42adbf8b854704ed4bcde6723fcb2e3610e87e9a52a.png",
+      "role": "logo",
+      "target": "platform:platform.igs-pgm"
+    }
+  ],
+  "name": "Yinks 平台 Logo 原图",
+  "schema": "continue.theme.media.v1"
+}

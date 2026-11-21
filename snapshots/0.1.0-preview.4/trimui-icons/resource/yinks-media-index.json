@@ -1,0 +1,509 @@
+[
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/b918fd3849047d677b7f3bc1d1aba2ad58abc77a5c7f11f80a70d9a593bc2c51.png",
+    "media_id": "media.a262178d455b44ccfa2fad8e",
+    "role": "icon",
+    "sha256": "b918fd3849047d677b7f3bc1d1aba2ad58abc77a5c7f11f80a70d9a593bc2c51",
+    "source_name": "AMIGA.png",
+    "target": "platform:platform.amiga"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/edda0d3af60e88f9453d0dc601802d73c012ef0986fe6791e278b3ac02f9fe02.png",
+    "media_id": "media.38148dd185d9ad6319ddf8ac",
+    "role": "icon",
+    "sha256": "edda0d3af60e88f9453d0dc601802d73c012ef0986fe6791e278b3ac02f9fe02",
+    "source_name": "ATARI2600.png",
+    "target": "platform:platform.atari-2600"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/d9cfa869cd34b1e6d791fc1b4528cf0ef889cf81343658e3224576ef34c10f7f.png",
+    "media_id": "media.7b917491c051295ca1800f9e",
+    "role": "icon",
+    "sha256": "d9cfa869cd34b1e6d791fc1b4528cf0ef889cf81343658e3224576ef34c10f7f",
+    "source_name": "ATARI7800.png",
+    "target": "platform:platform.atari-7800"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/f34c12dd56799dda3128ffa9e0c5d53b5be11fd5678630b3f8372aa04ee6281c.png",
+    "media_id": "media.1d5af572e979ef622bdd0768",
+    "role": "icon",
+    "sha256": "f34c12dd56799dda3128ffa9e0c5d53b5be11fd5678630b3f8372aa04ee6281c",
+    "source_name": "LYNX.png",
+    "target": "platform:platform.atari-lynx"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/9abd5b0d2ef5d87387e0f17e1d877bc167d50540822616325680d2ca940235e7.png",
+    "media_id": "media.15d5bfd2ae7dcf9e2b2d65dd",
+    "role": "icon",
+    "sha256": "9abd5b0d2ef5d87387e0f17e1d877bc167d50540822616325680d2ca940235e7",
+    "source_name": "COLECO.png",
+    "target": "platform:platform.colecovision"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/3686f5e6deaa741f1acc4b7b58616ebe9c2129d01396b77420041e87d8df49a2.png",
+    "media_id": "media.c9989abdf6d7b37930b4fc43",
+    "role": "icon",
+    "sha256": "3686f5e6deaa741f1acc4b7b58616ebe9c2129d01396b77420041e87d8df49a2",
+    "source_name": "C64.png",
+    "target": "platform:platform.commodore-64"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/71493000c4084b8e22b72ca174db194fdd3e7f6bae0fee58cdcf693ebaba13dd.png",
+    "media_id": "media.406d5b9af388103027ca132e",
+    "role": "icon",
+    "sha256": "71493000c4084b8e22b72ca174db194fdd3e7f6bae0fee58cdcf693ebaba13dd",
+    "source_name": "CPS1.png",
+    "target": "platform:platform.cps1"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/6a796f5e327554c35e9041f0d152072a6e6baa4e9f64554f645a396256a61921.png",
+    "media_id": "media.18181c1c0174e0080f14f39b",
+    "role": "icon",
+    "sha256": "6a796f5e327554c35e9041f0d152072a6e6baa4e9f64554f645a396256a61921",
+    "source_name": "CPS2.png",
+    "target": "platform:platform.cps2"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/d46a35d52cc787010bda91639a70fa7a140c2363137699a4308851930afe1e5b.png",
+    "media_id": "media.c807caa36cbe67ccd20394fc",
+    "role": "icon",
+    "sha256": "d46a35d52cc787010bda91639a70fa7a140c2363137699a4308851930afe1e5b",
+    "source_name": "CPS3.png",
+    "target": "platform:platform.cps3"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/64d4c43a70ef34851b9bb8e2e753e2268781f67f755327a208868adaa68057d6.png",
+    "media_id": "media.cf332954874ea3cf3cd52737",
+    "role": "icon",
+    "sha256": "64d4c43a70ef34851b9bb8e2e753e2268781f67f755327a208868adaa68057d6",
+    "source_name": "DOS.png",
+    "target": "platform:platform.dos"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/6f6785ce812997347ded13fc34649ff075d61b2278b6064914eae1f12a32294f.png",
+    "media_id": "media.6b9261b98e967574185002c7",
+    "role": "icon",
+    "sha256": "6f6785ce812997347ded13fc34649ff075d61b2278b6064914eae1f12a32294f",
+    "source_name": "DC.png",
+    "target": "platform:platform.dreamcast"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/f4f96c948e83e6a6a50d0273dc9997890a7ca5d09dfce094316bdadb0c174766.png",
+    "media_id": "media.46fb35499f036e00baa56347",
+    "role": "icon",
+    "sha256": "f4f96c948e83e6a6a50d0273dc9997890a7ca5d09dfce094316bdadb0c174766",
+    "source_name": "FDS.png",
+    "target": "platform:platform.famicom-disk-system"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/1097a8afe3ec7bc5f966e8b9fda01e421d12cace8f5c00da02dae9d24af8e1e5.png",
+    "media_id": "media.ea8c242a3e0fe5545dd32bb6",
+    "role": "icon",
+    "sha256": "1097a8afe3ec7bc5f966e8b9fda01e421d12cace8f5c00da02dae9d24af8e1e5",
+    "source_name": "GB.png",
+    "target": "platform:platform.game-boy"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/343809853da5d71e57bec8305cf59b9ad120e04c46fe4314ae1722bbcf0aa008.png",
+    "media_id": "media.35a9fc55e62f8bc511e4fa66",
+    "role": "icon",
+    "sha256": "343809853da5d71e57bec8305cf59b9ad120e04c46fe4314ae1722bbcf0aa008",
+    "source_name": "GBA.png",
+    "target": "platform:platform.game-boy-advance"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/6558487c8eaf5c95d69228f170a6786f742f537af3bf3cf17c66dedee20190b0.png",
+    "media_id": "media.917271ebe3cb76c9e97b6796",
+    "role": "icon",
+    "sha256": "6558487c8eaf5c95d69228f170a6786f742f537af3bf3cf17c66dedee20190b0",
+    "source_name": "GBC.png",
+    "target": "platform:platform.game-boy-color"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/84485be243b73eddebad803de8e32092e08564a6e6a555fc8d409ebf5d9936c8.png",
+    "media_id": "media.6ad2d127a5a689fcba116841",
+    "role": "icon",
+    "sha256": "84485be243b73eddebad803de8e32092e08564a6e6a555fc8d409ebf5d9936c8",
+    "source_name": "GG.png",
+    "target": "platform:platform.game-gear"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/897ff13481b8d3b6df00da1b58fb1033105e79d9d348b8e8ea9956c9893a125b.png",
+    "media_id": "media.1f642d44e41bc7f355dd593c",
+    "role": "icon",
+    "sha256": "897ff13481b8d3b6df00da1b58fb1033105e79d9d348b8e8ea9956c9893a125b",
+    "source_name": "NGC.png",
+    "target": "platform:platform.gamecube"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/faea9b9330cb7e01d241b7725309bc9e1bbbf115b05c1e0b780e283a2908e832.png",
+    "media_id": "media.bc6df659260a10f80d14d3e3",
+    "role": "icon",
+    "sha256": "faea9b9330cb7e01d241b7725309bc9e1bbbf115b05c1e0b780e283a2908e832",
+    "source_name": "PGM.png",
+    "target": "platform:platform.igs-pgm"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/09ea810f294b275db2b466c968aebf1ed315081ee3a6a6f1962c3254179f2029.png",
+    "media_id": "media.3da1306a9fe5a2755d380ce3",
+    "role": "icon",
+    "sha256": "09ea810f294b275db2b466c968aebf1ed315081ee3a6a6f1962c3254179f2029",
+    "source_name": "INTELLIVISION.png",
+    "target": "platform:platform.intellivision"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/a85452df80033e05ea9923ecf3fce2c11ea1b7e06e02b7d2a5fd5a3f302e85bb.png",
+    "media_id": "media.afe19ad6f9dc12bddf67cc9e",
+    "role": "icon",
+    "sha256": "a85452df80033e05ea9923ecf3fce2c11ea1b7e06e02b7d2a5fd5a3f302e85bb",
+    "source_name": "MSX.png",
+    "target": "platform:platform.msx"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/80c0d46022810fd09df7640e2db00468eecf7aedd423a48af74c23a21859d9d5.png",
+    "media_id": "media.70238e5603b7ab3027452399",
+    "role": "icon",
+    "sha256": "80c0d46022810fd09df7640e2db00468eecf7aedd423a48af74c23a21859d9d5",
+    "source_name": "NEOGEO.png",
+    "target": "platform:platform.neo-geo"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/897ff13481b8d3b6df00da1b58fb1033105e79d9d348b8e8ea9956c9893a125b.png",
+    "media_id": "media.feb4a4ba70aca8dcdc1efea2",
+    "role": "icon",
+    "sha256": "897ff13481b8d3b6df00da1b58fb1033105e79d9d348b8e8ea9956c9893a125b",
+    "source_name": "NGP.png",
+    "target": "platform:platform.neo-geo-pocket"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/2fa49927053511d20c0c1eac0671b3628d9251c61fcb17b2efa64051894f5c36.png",
+    "media_id": "media.6d48ba955f8727b9061c1cc7",
+    "role": "icon",
+    "sha256": "2fa49927053511d20c0c1eac0671b3628d9251c61fcb17b2efa64051894f5c36",
+    "source_name": "FC.png",
+    "target": "platform:platform.nes"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/8c0df15f94662ebf13faada12b5c0b13a7774bb3f799d26b6d4344cda4b8b522.png",
+    "media_id": "media.b85fa84665738734101ad7b2",
+    "role": "icon",
+    "sha256": "8c0df15f94662ebf13faada12b5c0b13a7774bb3f799d26b6d4344cda4b8b522",
+    "source_name": "N64.png",
+    "target": "platform:platform.nintendo-64"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/d723566b3df308899c81ed720baa3ef11a12d3ccea4f671536a36a4f5521ca04.png",
+    "media_id": "media.49c59bb1c4e20221a03143cc",
+    "role": "icon",
+    "sha256": "d723566b3df308899c81ed720baa3ef11a12d3ccea4f671536a36a4f5521ca04",
+    "source_name": "NDS.png",
+    "target": "platform:platform.nintendo-ds"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/466a7dd93b6045f53d453cb9cbc991e8d3df6fcbfcaa138854825b826c37c8e9.png",
+    "media_id": "media.c9ebda2af840a117758aaa26",
+    "role": "icon",
+    "sha256": "466a7dd93b6045f53d453cb9cbc991e8d3df6fcbfcaa138854825b826c37c8e9",
+    "source_name": "PC98.png",
+    "target": "platform:platform.pc-98"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/fd9a14e40b4415d7722bc54e3f8012143164f57c1c395d05f66cd413eab62218.png",
+    "media_id": "media.e80d4c6a43d7f5e4a4564be9",
+    "role": "icon",
+    "sha256": "fd9a14e40b4415d7722bc54e3f8012143164f57c1c395d05f66cd413eab62218",
+    "source_name": "PCE.png",
+    "target": "platform:platform.pc-engine"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/3140261d0b474db31cf26b0117a693dce48e2cd4dc31e27b37378ee934756de2.png",
+    "media_id": "media.11445c2510e1366ee2b93320",
+    "role": "icon",
+    "sha256": "3140261d0b474db31cf26b0117a693dce48e2cd4dc31e27b37378ee934756de2",
+    "source_name": "PCECD.png",
+    "target": "platform:platform.pc-engine-cd"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/da35f76df1f0f62189870fb0de08c0ad727187828f01340637e130759916e7e2.png",
+    "media_id": "media.d167e5656ad73885f515c297",
+    "role": "icon",
+    "sha256": "da35f76df1f0f62189870fb0de08c0ad727187828f01340637e130759916e7e2",
+    "source_name": "PS.png",
+    "target": "platform:platform.playstation"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/7bd6dbba9ba0ea7f7066d88f69a8cc7dd5aa6678dd6f809e91b754c6f67fbc58.png",
+    "media_id": "media.163e6f221ee9a7d1a24c5b6f",
+    "role": "icon",
+    "sha256": "7bd6dbba9ba0ea7f7066d88f69a8cc7dd5aa6678dd6f809e91b754c6f67fbc58",
+    "source_name": "PSP.png",
+    "target": "platform:platform.psp"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/21373e3337500488efd485a17c23144b1db0143d71df99645c80dbb0bae0dfa9.png",
+    "media_id": "media.0e594992392b6391c6966470",
+    "role": "icon",
+    "sha256": "21373e3337500488efd485a17c23144b1db0143d71df99645c80dbb0bae0dfa9",
+    "source_name": "SEGA32X.png",
+    "target": "platform:platform.sega-32x"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/26e67c2c01faa8c2eaf155bba57fadff45a1d8427777692da6d4e91bc8abcf71.png",
+    "media_id": "media.96499fbf9cb868dd60575924",
+    "role": "icon",
+    "sha256": "26e67c2c01faa8c2eaf155bba57fadff45a1d8427777692da6d4e91bc8abcf71",
+    "source_name": "SEGACD.png",
+    "target": "platform:platform.sega-cd"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/0f56e928351ac4358f9db16c7c17a1099b1bd1415a47a663e1c5b01bcc729ebd.png",
+    "media_id": "media.404d5483cab76b82a60910a8",
+    "role": "icon",
+    "sha256": "0f56e928351ac4358f9db16c7c17a1099b1bd1415a47a663e1c5b01bcc729ebd",
+    "source_name": "MS.png",
+    "target": "platform:platform.sega-master-system"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/26e67c2c01faa8c2eaf155bba57fadff45a1d8427777692da6d4e91bc8abcf71.png",
+    "media_id": "media.6309e365049b8f47b563fcb9",
+    "role": "icon",
+    "sha256": "26e67c2c01faa8c2eaf155bba57fadff45a1d8427777692da6d4e91bc8abcf71",
+    "source_name": "MD.png",
+    "target": "platform:platform.sega-mega-drive"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/630c28cf2fee4c4c0cbd83e1d8ed63fa4e463a60d6cfa7edcd5aa98bb9e64f0b.png",
+    "media_id": "media.da550e66838a25dd1575f43f",
+    "role": "icon",
+    "sha256": "630c28cf2fee4c4c0cbd83e1d8ed63fa4e463a60d6cfa7edcd5aa98bb9e64f0b",
+    "source_name": "SATURN.png",
+    "target": "platform:platform.sega-saturn"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/6f3b891ee1e1232060c111c509e45302af968e2597d89a32bc52302d7a58bc6c.png",
+    "media_id": "media.bdaedc55c3778319d1b1878d",
+    "role": "icon",
+    "sha256": "6f3b891ee1e1232060c111c509e45302af968e2597d89a32bc52302d7a58bc6c",
+    "source_name": "SFC.png",
+    "target": "platform:platform.snes"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/ff511545a81be8d3820717a81b971ba0513026adbd88fb91717a97e1fe536da6.png",
+    "media_id": "media.79061deb1c3688afb67278b8",
+    "role": "icon",
+    "sha256": "ff511545a81be8d3820717a81b971ba0513026adbd88fb91717a97e1fe536da6",
+    "source_name": "VB.png",
+    "target": "platform:platform.virtual-boy"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/3c89db00dae0286f1a42e6c9ef6b8c59b7cff9b7784ef8288f05f0afe7b663b6.png",
+    "media_id": "media.a6bbf915e4758ce787498851",
+    "role": "icon",
+    "sha256": "3c89db00dae0286f1a42e6c9ef6b8c59b7cff9b7784ef8288f05f0afe7b663b6",
+    "source_name": "WS.png",
+    "target": "platform:platform.wonderswan"
+  },
+  {
+    "credit": {
+      "author": "KyleBing",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/KyleBing/retro-game-console-icons"
+    },
+    "file": "assets/9991c7c39f4c0c7253724021a071da487b610a0609d804d4ce1f1212683445d6.png",
+    "media_id": "media.d924a27c0788f73d4a305f32",
+    "role": "icon",
+    "sha256": "9991c7c39f4c0c7253724021a071da487b610a0609d804d4ce1f1212683445d6",
+    "source_name": "X68000.png",
+    "target": "platform:platform.x68000"
+  }
+]

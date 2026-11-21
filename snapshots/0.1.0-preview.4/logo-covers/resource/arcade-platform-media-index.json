@@ -1,0 +1,119 @@
+[
+  {
+    "credit": {
+      "author": "Dan Patrick",
+      "license": "logo 商标权属各公司；作者要求署名，禁止出售。",
+      "url": "https://raw.githubusercontent.com/PRO100BYTE/console-logos/main/Recommended%20Versions%20(Normal)%20(1%20Per%20Platform)%20v2.1/Light%20-%20Color/Arcade/Capcom%20Play%20System.png"
+    },
+    "file": "assets/c038d02331753f7fff454679b31779153ec0153187896ab19cab39b4fd5f9487.png",
+    "media_id": "media.5d9e76f8b90e1c06b5904d2c",
+    "role": "logo",
+    "sha256": "c038d02331753f7fff454679b31779153ec0153187896ab19cab39b4fd5f9487",
+    "source_name": "Capcom Play System.png",
+    "target": "platform:platform.cps1"
+  },
+  {
+    "composition": [
+      "-trim",
+      "+repage",
+      "-resize",
+      "448x180",
+      "-background",
+      "#f5f5f5",
+      "-alpha",
+      "remove",
+      "-alpha",
+      "off",
+      "-gravity",
+      "center",
+      "-extent",
+      "640x360",
+      "-strip",
+      "-quality",
+      "90"
+    ],
+    "derived_from_sha256": "c038d02331753f7fff454679b31779153ec0153187896ab19cab39b4fd5f9487",
+    "file": "assets/299a57a7d9e3a65c5dd83d4926a7cba8235ee86320751c207f784f8f897d279a.webp",
+    "role": "cover",
+    "sha256": "299a57a7d9e3a65c5dd83d4926a7cba8235ee86320751c207f784f8f897d279a",
+    "target": "platform:platform.cps1"
+  },
+  {
+    "credit": {
+      "author": "Dan Patrick",
+      "license": "logo 商标权属各公司；作者要求署名，禁止出售。",
+      "url": "https://raw.githubusercontent.com/PRO100BYTE/console-logos/main/Recommended%20Versions%20(Normal)%20(1%20Per%20Platform)%20v2.1/Light%20-%20Color/Arcade/Capcom%20Play%20System%20III.png"
+    },
+    "file": "assets/4ecd6e6e24476e39548f8981cab7485352f24dc82a6b3042a40266cf9747244d.png",
+    "media_id": "media.cbcc5ee2d13145bc9c7d2752",
+    "role": "logo",
+    "sha256": "4ecd6e6e24476e39548f8981cab7485352f24dc82a6b3042a40266cf9747244d",
+    "source_name": "Capcom Play System III.png",
+    "target": "platform:platform.cps3"
+  },
+  {
+    "composition": [
+      "-trim",
+      "+repage",
+      "-resize",
+      "448x180",
+      "-background",
+      "#f5f5f5",
+      "-alpha",
+      "remove",
+      "-alpha",
+      "off",
+      "-gravity",
+      "center",
+      "-extent",
+      "640x360",
+      "-strip",
+      "-quality",
+      "90"
+    ],
+    "derived_from_sha256": "4ecd6e6e24476e39548f8981cab7485352f24dc82a6b3042a40266cf9747244d",
+    "file": "assets/dade71bdcc8161b652b04fd23043bcb8c7a4a4e4a0c71b99dd6ab1c757d9c5cb.webp",
+    "role": "cover",
+    "sha256": "dade71bdcc8161b652b04fd23043bcb8c7a4a4e4a0c71b99dd6ab1c757d9c5cb",
+    "target": "platform:platform.cps3"
+  },
+  {
+    "credit": {
+      "author": "Dan Patrick",
+      "license": "logo 商标权属各公司；作者要求署名，禁止出售。",
+      "url": "https://raw.githubusercontent.com/PRO100BYTE/console-logos/main/Recommended%20Versions%20(Normal)%20(1%20Per%20Platform)%20v2.1/Light%20-%20Color/Arcade/PolyGame%20Master.png"
+    },
+    "file": "assets/5ec0dc7be876cd010a0de42adbf8b854704ed4bcde6723fcb2e3610e87e9a52a.png",
+    "media_id": "media.418cc818614892685793d673",
+    "role": "logo",
+    "sha256": "5ec0dc7be876cd010a0de42adbf8b854704ed4bcde6723fcb2e3610e87e9a52a",
+    "source_name": "PolyGame Master.png",
+    "target": "platform:platform.igs-pgm"
+  },
+  {
+    "composition": [
+      "-trim",
+      "+repage",
+      "-resize",
+      "448x180",
+      "-background",
+      "#f5f5f5",
+      "-alpha",
+      "remove",
+      "-alpha",
+      "off",
+      "-gravity",
+      "center",
+      "-extent",
+      "640x360",
+      "-strip",
+      "-quality",
+      "90"
+    ],
+    "derived_from_sha256": "5ec0dc7be876cd010a0de42adbf8b854704ed4bcde6723fcb2e3610e87e9a52a",
+    "file": "assets/df18250a00d105fc0a0b6825900b90543ba671a5ade567ea7985153a2262bae3.webp",
+    "role": "cover",
+    "sha256": "df18250a00d105fc0a0b6825900b90543ba671a5ade567ea7985153a2262bae3",
+    "target": "platform:platform.igs-pgm"
+  }
+]
