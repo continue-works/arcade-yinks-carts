@@ -245,6 +245,780 @@
         "trimui-icons"
       ],
       "updated_at": "2026-11-21T14:22:20Z"
+    },
+    {
+      "author": "Continue",
+      "cart_id": "org.continue.plugin.yinks",
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 11993,
+        "sha256": "sha256:519813f8a1c8375cd98ec1781970d552f0572e6c779ecf0d33fad9200a0cc85f",
+        "url": "carts/org.continue.plugin.yinks.519813f8a1c8375cd98ec1781970d552f0572e6c779ecf0d33fad9200a0cc85f.json"
+      },
+      "latest_version": "0.3.2",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 31140,
+            "height": 150,
+            "sha256": "sha256:5361ab6ce4791a791fd87568a84ab6267bb66b968e8d177380236d1a0c2e2139",
+            "url": "media/5361ab6ce4791a791fd87568a84ab6267bb66b968e8d177380236d1a0c2e2139.webp",
+            "width": 300
+          },
+          {
+            "byte_size": 92238,
+            "height": 300,
+            "sha256": "sha256:5157d34a324ca169bdce68a06b089d7f162f10729d10df581a6c21cb1a528c5a",
+            "url": "media/5157d34a324ca169bdce68a06b089d7f162f10729d10df581a6c21cb1a528c5a.webp",
+            "width": 600
+          },
+          {
+            "byte_size": 248982,
+            "height": 600,
+            "sha256": "sha256:f76682d241404262c91ab0d52d597ec190c129eab980f16d31ffb59c530a5598",
+            "url": "media/f76682d241404262c91ab0d52d597ec190c129eab980f16d31ffb59c530a5598.webp",
+            "width": 1200
+          }
+        ],
+        "icon": [
+          {
+            "byte_size": 5902,
+            "height": 64,
+            "sha256": "sha256:5893b7efb2c8d3cb161eb1f1651bc4cc00ce2302f87267fbf5d796b206c2ef7a",
+            "url": "media/5893b7efb2c8d3cb161eb1f1651bc4cc00ce2302f87267fbf5d796b206c2ef7a.webp",
+            "width": 64
+          },
+          {
+            "byte_size": 15614,
+            "height": 128,
+            "sha256": "sha256:7de578f2917ca8cfbd38ef2966afedd8deb3919ddab63d90ac747f26af2f0656",
+            "url": "media/7de578f2917ca8cfbd38ef2966afedd8deb3919ddab63d90ac747f26af2f0656.webp",
+            "width": 128
+          }
+        ],
+        "screenshots": [
+          [
+            {
+              "byte_size": 10152,
+              "height": 214,
+              "sha256": "sha256:32bbc4dc68bf5ef0151693d95eb0787a1fc76f3ac0abe644b7bf1f13902b3966",
+              "url": "media/32bbc4dc68bf5ef0151693d95eb0787a1fc76f3ac0abe644b7bf1f13902b3966.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 60850,
+              "height": 1000,
+              "sha256": "sha256:ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd",
+              "url": "media/ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd.webp",
+              "width": 1400
+            }
+          ],
+          [
+            {
+              "byte_size": 26728,
+              "height": 214,
+              "sha256": "sha256:ed9aacfdb3910fbd9fddccf4c98a113521d7e725092026706536962003e94728",
+              "url": "media/ed9aacfdb3910fbd9fddccf4c98a113521d7e725092026706536962003e94728.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 262048,
+              "height": 1000,
+              "sha256": "sha256:984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8",
+              "url": "media/984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8.webp",
+              "width": 1400
+            }
+          ],
+          [
+            {
+              "byte_size": 13048,
+              "height": 214,
+              "sha256": "sha256:1a5573deb5cf24988e3dbdbe6e2792befaf3db7695fbc4aad075b4c059b30ec0",
+              "url": "media/1a5573deb5cf24988e3dbdbe6e2792befaf3db7695fbc4aad075b4c059b30ec0.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 72034,
+              "height": 1000,
+              "sha256": "sha256:36b5dcfe8770d953be33136ffb65c399e68c2439cdb438ed56d4db9b4e044233",
+              "url": "media/36b5dcfe8770d953be33136ffb65c399e68c2439cdb438ed56d4db9b4e044233.webp",
+              "width": 1400
+            }
+          ]
+        ]
+      },
+      "name": {
+        "en": "Game Metadata Matcher",
+        "zh-CN": "游戏资料匹配"
+      },
+      "prerelease": false,
+      "presentation": {
+        "inscription": "love-by-author",
+        "label": "assets/label.webp",
+        "shell": "#D95F58",
+        "shell_model": "CONTINUE-CART-002",
+        "shell_resource": "org.continue.content.cart-shells"
+      },
+      "published_at": "2026-11-28T00:46:11.85021Z",
+      "publisher": "Yinks",
+      "resource_types": [
+        "plugin"
+      ],
+      "summary": {
+        "en": "Find game metadata and artwork by ROM fingerprint and multilingual title.",
+        "zh-CN": "为游戏匹配名称、简介、封面和截图，支持按文件指纹及多语言名称查找资料。"
+      },
+      "tags": [
+        "scraper",
+        "metadata",
+        "game-library"
+      ],
+      "updated_at": "2026-11-28T00:46:39.015068Z"
+    },
+    {
+      "author": "Continue",
+      "cart_id": "org.continue.plugin.pegasus-local",
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 11940,
+        "sha256": "sha256:864f2fdc5385dcec53c576e05a8d958237d8cbfbb0eafdd719588966ddd1b8d1",
+        "url": "carts/org.continue.plugin.pegasus-local.864f2fdc5385dcec53c576e05a8d958237d8cbfbb0eafdd719588966ddd1b8d1.json"
+      },
+      "latest_version": "0.1.1",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 6218,
+            "height": 150,
+            "sha256": "sha256:9639aadb4f758018e1d9a6743b990a6c3b0d4e23367e6d0491cfe41fb8bd16e6",
+            "url": "media/9639aadb4f758018e1d9a6743b990a6c3b0d4e23367e6d0491cfe41fb8bd16e6.webp",
+            "width": 300
+          },
+          {
+            "byte_size": 17014,
+            "height": 300,
+            "sha256": "sha256:a337418219b5fb585295a726e908690ecf15fc83ac68c06589c701f4150dad7c",
+            "url": "media/a337418219b5fb585295a726e908690ecf15fc83ac68c06589c701f4150dad7c.webp",
+            "width": 600
+          },
+          {
+            "byte_size": 37978,
+            "height": 600,
+            "sha256": "sha256:0e7baa1b9389956373e335d8731f43eafb4393b48bd88d82a6ace5d809209f5b",
+            "url": "media/0e7baa1b9389956373e335d8731f43eafb4393b48bd88d82a6ace5d809209f5b.webp",
+            "width": 1200
+          }
+        ],
+        "icon": [
+          {
+            "byte_size": 5902,
+            "height": 64,
+            "sha256": "sha256:5893b7efb2c8d3cb161eb1f1651bc4cc00ce2302f87267fbf5d796b206c2ef7a",
+            "url": "media/5893b7efb2c8d3cb161eb1f1651bc4cc00ce2302f87267fbf5d796b206c2ef7a.webp",
+            "width": 64
+          },
+          {
+            "byte_size": 15614,
+            "height": 128,
+            "sha256": "sha256:7de578f2917ca8cfbd38ef2966afedd8deb3919ddab63d90ac747f26af2f0656",
+            "url": "media/7de578f2917ca8cfbd38ef2966afedd8deb3919ddab63d90ac747f26af2f0656.webp",
+            "width": 128
+          }
+        ],
+        "screenshots": [
+          [
+            {
+              "byte_size": 10152,
+              "height": 214,
+              "sha256": "sha256:32bbc4dc68bf5ef0151693d95eb0787a1fc76f3ac0abe644b7bf1f13902b3966",
+              "url": "media/32bbc4dc68bf5ef0151693d95eb0787a1fc76f3ac0abe644b7bf1f13902b3966.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 60850,
+              "height": 1000,
+              "sha256": "sha256:ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd",
+              "url": "media/ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd.webp",
+              "width": 1400
+            }
+          ],
+          [
+            {
+              "byte_size": 26728,
+              "height": 214,
+              "sha256": "sha256:ed9aacfdb3910fbd9fddccf4c98a113521d7e725092026706536962003e94728",
+              "url": "media/ed9aacfdb3910fbd9fddccf4c98a113521d7e725092026706536962003e94728.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 262048,
+              "height": 1000,
+              "sha256": "sha256:984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8",
+              "url": "media/984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8.webp",
+              "width": 1400
+            }
+          ],
+          [
+            {
+              "byte_size": 13048,
+              "height": 214,
+              "sha256": "sha256:1a5573deb5cf24988e3dbdbe6e2792befaf3db7695fbc4aad075b4c059b30ec0",
+              "url": "media/1a5573deb5cf24988e3dbdbe6e2792befaf3db7695fbc4aad075b4c059b30ec0.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 72034,
+              "height": 1000,
+              "sha256": "sha256:36b5dcfe8770d953be33136ffb65c399e68c2439cdb438ed56d4db9b4e044233",
+              "url": "media/36b5dcfe8770d953be33136ffb65c399e68c2439cdb438ed56d4db9b4e044233.webp",
+              "width": 1400
+            }
+          ]
+        ]
+      },
+      "name": {
+        "en": "Pegasus Local Metadata",
+        "zh-CN": "天马本地资料"
+      },
+      "prerelease": false,
+      "presentation": {
+        "inscription": "love-by-author",
+        "label": "assets/label.webp",
+        "shell": "#397A70",
+        "shell_model": "CONTINUE-CART-002",
+        "shell_resource": "org.continue.content.cart-shells"
+      },
+      "published_at": "2026-11-28T00:46:18.185312Z",
+      "publisher": "Yinks",
+      "resource_types": [
+        "plugin"
+      ],
+      "summary": {
+        "en": "Read metadata, artwork and videos from authorized Pegasus and Tianma G folders.",
+        "zh-CN": "为游戏库读取天马 G 与 Pegasus 本地资料、图片和视频，仅访问授权目录。"
+      },
+      "tags": [
+        "scraper",
+        "metadata",
+        "game-library"
+      ],
+      "updated_at": "2026-11-28T00:46:39.047711Z"
+    },
+    {
+      "author": "Continue",
+      "cart_id": "org.continue.plugin.steamgriddb",
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 11962,
+        "sha256": "sha256:33a22cbb6d4cc36470a2e28dbac404c0991e856c0a01c1bee36f0c4df6d3e3ab",
+        "url": "carts/org.continue.plugin.steamgriddb.33a22cbb6d4cc36470a2e28dbac404c0991e856c0a01c1bee36f0c4df6d3e3ab.json"
+      },
+      "latest_version": "0.1.2",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 4002,
+            "height": 150,
+            "sha256": "sha256:e23303b9700a49f2fd35c8972097fb8730b73c37b62a961a56a751880da4b995",
+            "url": "media/e23303b9700a49f2fd35c8972097fb8730b73c37b62a961a56a751880da4b995.webp",
+            "width": 300
+          },
+          {
+            "byte_size": 10610,
+            "height": 300,
+            "sha256": "sha256:a1dbdc2dada19d6d28496295b7518bc04d0676b36924ff6c7b726a853cca96ba",
+            "url": "media/a1dbdc2dada19d6d28496295b7518bc04d0676b36924ff6c7b726a853cca96ba.webp",
+            "width": 600
+          },
+          {
+            "byte_size": 23170,
+            "height": 600,
+            "sha256": "sha256:787d678eceb13778b20e226a19107225c009eeb25a0212e78eb56032dd9988ee",
+            "url": "media/787d678eceb13778b20e226a19107225c009eeb25a0212e78eb56032dd9988ee.webp",
+            "width": 1200
+          }
+        ],
+        "icon": [
+          {
+            "byte_size": 5902,
+            "height": 64,
+            "sha256": "sha256:5893b7efb2c8d3cb161eb1f1651bc4cc00ce2302f87267fbf5d796b206c2ef7a",
+            "url": "media/5893b7efb2c8d3cb161eb1f1651bc4cc00ce2302f87267fbf5d796b206c2ef7a.webp",
+            "width": 64
+          },
+          {
+            "byte_size": 15614,
+            "height": 128,
+            "sha256": "sha256:7de578f2917ca8cfbd38ef2966afedd8deb3919ddab63d90ac747f26af2f0656",
+            "url": "media/7de578f2917ca8cfbd38ef2966afedd8deb3919ddab63d90ac747f26af2f0656.webp",
+            "width": 128
+          }
+        ],
+        "screenshots": [
+          [
+            {
+              "byte_size": 10152,
+              "height": 214,
+              "sha256": "sha256:32bbc4dc68bf5ef0151693d95eb0787a1fc76f3ac0abe644b7bf1f13902b3966",
+              "url": "media/32bbc4dc68bf5ef0151693d95eb0787a1fc76f3ac0abe644b7bf1f13902b3966.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 60850,
+              "height": 1000,
+              "sha256": "sha256:ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd",
+              "url": "media/ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd.webp",
+              "width": 1400
+            }
+          ],
+          [
+            {
+              "byte_size": 26728,
+              "height": 214,
+              "sha256": "sha256:ed9aacfdb3910fbd9fddccf4c98a113521d7e725092026706536962003e94728",
+              "url": "media/ed9aacfdb3910fbd9fddccf4c98a113521d7e725092026706536962003e94728.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 262048,
+              "height": 1000,
+              "sha256": "sha256:984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8",
+              "url": "media/984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8.webp",
+              "width": 1400
+            }
+          ],
+          [
+            {
+              "byte_size": 13048,
+              "height": 214,
+              "sha256": "sha256:1a5573deb5cf24988e3dbdbe6e2792befaf3db7695fbc4aad075b4c059b30ec0",
+              "url": "media/1a5573deb5cf24988e3dbdbe6e2792befaf3db7695fbc4aad075b4c059b30ec0.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 72034,
+              "height": 1000,
+              "sha256": "sha256:36b5dcfe8770d953be33136ffb65c399e68c2439cdb438ed56d4db9b4e044233",
+              "url": "media/36b5dcfe8770d953be33136ffb65c399e68c2439cdb438ed56d4db9b4e044233.webp",
+              "width": 1400
+            }
+          ]
+        ]
+      },
+      "name": {
+        "en": "SteamGridDB",
+        "zh-CN": "SteamGridDB"
+      },
+      "prerelease": false,
+      "presentation": {
+        "inscription": "love-by-author",
+        "label": "assets/label.webp",
+        "shell": "#397A70",
+        "shell_model": "CONTINUE-CART-002",
+        "shell_resource": "org.continue.content.cart-shells"
+      },
+      "published_at": "2026-11-28T00:46:23.391711Z",
+      "publisher": "Yinks",
+      "resource_types": [
+        "plugin"
+      ],
+      "summary": {
+        "en": "Find community covers, heroes and logos by game name or ID.",
+        "zh-CN": "为游戏库挑选 SteamGridDB 社区封面、横幅与透明 Logo，支持按游戏名称和编号抓取。"
+      },
+      "tags": [
+        "scraper",
+        "metadata",
+        "game-library"
+      ],
+      "updated_at": "2026-11-28T00:46:39.075207Z"
+    },
+    {
+      "author": "Continue",
+      "cart_id": "org.continue.plugin.gamedb",
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 11778,
+        "sha256": "sha256:5f43e4ac93f458abd334b528276f501d7d3abcaf3783fb687674a281c7830cc1",
+        "url": "carts/org.continue.plugin.gamedb.5f43e4ac93f458abd334b528276f501d7d3abcaf3783fb687674a281c7830cc1.json"
+      },
+      "latest_version": "0.1.1",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 3316,
+            "height": 150,
+            "sha256": "sha256:5f0f4c81a6a2889642db5adcfbb79a47ff8714cc45018142679e1657fc9ad054",
+            "url": "media/5f0f4c81a6a2889642db5adcfbb79a47ff8714cc45018142679e1657fc9ad054.webp",
+            "width": 300
+          },
+          {
+            "byte_size": 8750,
+            "height": 300,
+            "sha256": "sha256:473c3bcbd9d4fbece5e3d8b0453a8cdcd65d59fc7e02c1a03a9c9832596c2c84",
+            "url": "media/473c3bcbd9d4fbece5e3d8b0453a8cdcd65d59fc7e02c1a03a9c9832596c2c84.webp",
+            "width": 600
+          },
+          {
+            "byte_size": 18750,
+            "height": 600,
+            "sha256": "sha256:d9fb58ac7d7febf5888b135ee2d29ff3e7ba94f3260845ac89d195c51776934d",
+            "url": "media/d9fb58ac7d7febf5888b135ee2d29ff3e7ba94f3260845ac89d195c51776934d.webp",
+            "width": 1200
+          }
+        ],
+        "icon": [
+          {
+            "byte_size": 5902,
+            "height": 64,
+            "sha256": "sha256:5893b7efb2c8d3cb161eb1f1651bc4cc00ce2302f87267fbf5d796b206c2ef7a",
+            "url": "media/5893b7efb2c8d3cb161eb1f1651bc4cc00ce2302f87267fbf5d796b206c2ef7a.webp",
+            "width": 64
+          },
+          {
+            "byte_size": 15614,
+            "height": 128,
+            "sha256": "sha256:7de578f2917ca8cfbd38ef2966afedd8deb3919ddab63d90ac747f26af2f0656",
+            "url": "media/7de578f2917ca8cfbd38ef2966afedd8deb3919ddab63d90ac747f26af2f0656.webp",
+            "width": 128
+          }
+        ],
+        "screenshots": [
+          [
+            {
+              "byte_size": 10152,
+              "height": 214,
+              "sha256": "sha256:32bbc4dc68bf5ef0151693d95eb0787a1fc76f3ac0abe644b7bf1f13902b3966",
+              "url": "media/32bbc4dc68bf5ef0151693d95eb0787a1fc76f3ac0abe644b7bf1f13902b3966.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 60850,
+              "height": 1000,
+              "sha256": "sha256:ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd",
+              "url": "media/ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd.webp",
+              "width": 1400
+            }
+          ],
+          [
+            {
+              "byte_size": 26728,
+              "height": 214,
+              "sha256": "sha256:ed9aacfdb3910fbd9fddccf4c98a113521d7e725092026706536962003e94728",
+              "url": "media/ed9aacfdb3910fbd9fddccf4c98a113521d7e725092026706536962003e94728.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 262048,
+              "height": 1000,
+              "sha256": "sha256:984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8",
+              "url": "media/984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8.webp",
+              "width": 1400
+            }
+          ],
+          [
+            {
+              "byte_size": 13048,
+              "height": 214,
+              "sha256": "sha256:1a5573deb5cf24988e3dbdbe6e2792befaf3db7695fbc4aad075b4c059b30ec0",
+              "url": "media/1a5573deb5cf24988e3dbdbe6e2792befaf3db7695fbc4aad075b4c059b30ec0.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 72034,
+              "height": 1000,
+              "sha256": "sha256:36b5dcfe8770d953be33136ffb65c399e68c2439cdb438ed56d4db9b4e044233",
+              "url": "media/36b5dcfe8770d953be33136ffb65c399e68c2439cdb438ed56d4db9b4e044233.webp",
+              "width": 1400
+            }
+          ]
+        ]
+      },
+      "name": {
+        "en": "GameDB Metadata",
+        "zh-CN": "GameDB 资料抓取"
+      },
+      "prerelease": false,
+      "presentation": {
+        "inscription": "love-by-author",
+        "label": "assets/label.webp",
+        "shell": "#397A70",
+        "shell_model": "CONTINUE-CART-002",
+        "shell_resource": "org.continue.content.cart-shells"
+      },
+      "published_at": "2026-11-28T00:46:28.644179Z",
+      "publisher": "Yinks",
+      "resource_types": [
+        "plugin"
+      ],
+      "summary": {
+        "en": "Find game metadata, covers and screenshots without an API key.",
+        "zh-CN": "为游戏库补全 GameDB 游戏资料、封面和截图，无需配置 API Key。"
+      },
+      "tags": [
+        "scraper",
+        "metadata",
+        "game-library"
+      ],
+      "updated_at": "2026-11-28T00:46:39.101117Z"
+    },
+    {
+      "author": "Continue",
+      "cart_id": "org.continue.plugin.igdb",
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 11842,
+        "sha256": "sha256:6d0f355b01c99d67b4132688278781a8e9d706965e9abd06b92832b711a8fd04",
+        "url": "carts/org.continue.plugin.igdb.6d0f355b01c99d67b4132688278781a8e9d706965e9abd06b92832b711a8fd04.json"
+      },
+      "latest_version": "0.2.1",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 2696,
+            "height": 150,
+            "sha256": "sha256:445f4efe06b468b6e4b6e023ecd08c5be9b49e5a417f9ea19a9841a82e0066f2",
+            "url": "media/445f4efe06b468b6e4b6e023ecd08c5be9b49e5a417f9ea19a9841a82e0066f2.webp",
+            "width": 300
+          },
+          {
+            "byte_size": 7004,
+            "height": 300,
+            "sha256": "sha256:16868b4220d194873a65f3bbd771830550b11bf30637455a23354f060024d6fb",
+            "url": "media/16868b4220d194873a65f3bbd771830550b11bf30637455a23354f060024d6fb.webp",
+            "width": 600
+          },
+          {
+            "byte_size": 14626,
+            "height": 600,
+            "sha256": "sha256:0273c4f9c001b550031f491759ee770ec8773a95df464e209753bf0082bf47f0",
+            "url": "media/0273c4f9c001b550031f491759ee770ec8773a95df464e209753bf0082bf47f0.webp",
+            "width": 1200
+          }
+        ],
+        "icon": [
+          {
+            "byte_size": 5902,
+            "height": 64,
+            "sha256": "sha256:5893b7efb2c8d3cb161eb1f1651bc4cc00ce2302f87267fbf5d796b206c2ef7a",
+            "url": "media/5893b7efb2c8d3cb161eb1f1651bc4cc00ce2302f87267fbf5d796b206c2ef7a.webp",
+            "width": 64
+          },
+          {
+            "byte_size": 15614,
+            "height": 128,
+            "sha256": "sha256:7de578f2917ca8cfbd38ef2966afedd8deb3919ddab63d90ac747f26af2f0656",
+            "url": "media/7de578f2917ca8cfbd38ef2966afedd8deb3919ddab63d90ac747f26af2f0656.webp",
+            "width": 128
+          }
+        ],
+        "screenshots": [
+          [
+            {
+              "byte_size": 10152,
+              "height": 214,
+              "sha256": "sha256:32bbc4dc68bf5ef0151693d95eb0787a1fc76f3ac0abe644b7bf1f13902b3966",
+              "url": "media/32bbc4dc68bf5ef0151693d95eb0787a1fc76f3ac0abe644b7bf1f13902b3966.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 60850,
+              "height": 1000,
+              "sha256": "sha256:ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd",
+              "url": "media/ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd.webp",
+              "width": 1400
+            }
+          ],
+          [
+            {
+              "byte_size": 26728,
+              "height": 214,
+              "sha256": "sha256:ed9aacfdb3910fbd9fddccf4c98a113521d7e725092026706536962003e94728",
+              "url": "media/ed9aacfdb3910fbd9fddccf4c98a113521d7e725092026706536962003e94728.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 262048,
+              "height": 1000,
+              "sha256": "sha256:984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8",
+              "url": "media/984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8.webp",
+              "width": 1400
+            }
+          ],
+          [
+            {
+              "byte_size": 13048,
+              "height": 214,
+              "sha256": "sha256:1a5573deb5cf24988e3dbdbe6e2792befaf3db7695fbc4aad075b4c059b30ec0",
+              "url": "media/1a5573deb5cf24988e3dbdbe6e2792befaf3db7695fbc4aad075b4c059b30ec0.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 72034,
+              "height": 1000,
+              "sha256": "sha256:36b5dcfe8770d953be33136ffb65c399e68c2439cdb438ed56d4db9b4e044233",
+              "url": "media/36b5dcfe8770d953be33136ffb65c399e68c2439cdb438ed56d4db9b4e044233.webp",
+              "width": 1400
+            }
+          ]
+        ]
+      },
+      "name": {
+        "en": "IGDB Metadata",
+        "zh-CN": "IGDB 资料抓取"
+      },
+      "prerelease": false,
+      "presentation": {
+        "inscription": "love-by-author",
+        "label": "assets/label.webp",
+        "shell": "#397A70",
+        "shell_model": "CONTINUE-CART-002",
+        "shell_resource": "org.continue.content.cart-shells"
+      },
+      "published_at": "2026-11-28T00:46:33.321514Z",
+      "publisher": "Yinks",
+      "resource_types": [
+        "plugin"
+      ],
+      "summary": {
+        "en": "Find game metadata and artwork using your own Twitch application credentials.",
+        "zh-CN": "为游戏库补全 IGDB 游戏资料、封面与截图，使用自己的 Twitch 应用凭据。"
+      },
+      "tags": [
+        "scraper",
+        "metadata",
+        "game-library"
+      ],
+      "updated_at": "2026-11-28T00:46:39.127659Z"
+    },
+    {
+      "author": "Continue",
+      "cart_id": "org.continue.plugin.screenscraper",
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 11996,
+        "sha256": "sha256:341a2e257e18eac07fca5e7eca1b30294db03279ca85ef48fee489e01a9066cd",
+        "url": "carts/org.continue.plugin.screenscraper.341a2e257e18eac07fca5e7eca1b30294db03279ca85ef48fee489e01a9066cd.json"
+      },
+      "latest_version": "0.1.2",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 4114,
+            "height": 150,
+            "sha256": "sha256:8e9abac515abc8bed77ffa3e22b7e4ba42d3f78978726402c02f9e86419b68bf",
+            "url": "media/8e9abac515abc8bed77ffa3e22b7e4ba42d3f78978726402c02f9e86419b68bf.webp",
+            "width": 300
+          },
+          {
+            "byte_size": 11240,
+            "height": 300,
+            "sha256": "sha256:7e8dc7f9f170eabed29dbd56bd0720d3f7c0c60bbcd937dfeabfc479ae852514",
+            "url": "media/7e8dc7f9f170eabed29dbd56bd0720d3f7c0c60bbcd937dfeabfc479ae852514.webp",
+            "width": 600
+          },
+          {
+            "byte_size": 25296,
+            "height": 600,
+            "sha256": "sha256:16746c66a8f54c5b9993d4025ab35b1c1c632f56deb07f01aa8a1eee1762a1df",
+            "url": "media/16746c66a8f54c5b9993d4025ab35b1c1c632f56deb07f01aa8a1eee1762a1df.webp",
+            "width": 1200
+          }
+        ],
+        "icon": [
+          {
+            "byte_size": 5902,
+            "height": 64,
+            "sha256": "sha256:5893b7efb2c8d3cb161eb1f1651bc4cc00ce2302f87267fbf5d796b206c2ef7a",
+            "url": "media/5893b7efb2c8d3cb161eb1f1651bc4cc00ce2302f87267fbf5d796b206c2ef7a.webp",
+            "width": 64
+          },
+          {
+            "byte_size": 15614,
+            "height": 128,
+            "sha256": "sha256:7de578f2917ca8cfbd38ef2966afedd8deb3919ddab63d90ac747f26af2f0656",
+            "url": "media/7de578f2917ca8cfbd38ef2966afedd8deb3919ddab63d90ac747f26af2f0656.webp",
+            "width": 128
+          }
+        ],
+        "screenshots": [
+          [
+            {
+              "byte_size": 10152,
+              "height": 214,
+              "sha256": "sha256:32bbc4dc68bf5ef0151693d95eb0787a1fc76f3ac0abe644b7bf1f13902b3966",
+              "url": "media/32bbc4dc68bf5ef0151693d95eb0787a1fc76f3ac0abe644b7bf1f13902b3966.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 60850,
+              "height": 1000,
+              "sha256": "sha256:ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd",
+              "url": "media/ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd.webp",
+              "width": 1400
+            }
+          ],
+          [
+            {
+              "byte_size": 26728,
+              "height": 214,
+              "sha256": "sha256:ed9aacfdb3910fbd9fddccf4c98a113521d7e725092026706536962003e94728",
+              "url": "media/ed9aacfdb3910fbd9fddccf4c98a113521d7e725092026706536962003e94728.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 262048,
+              "height": 1000,
+              "sha256": "sha256:984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8",
+              "url": "media/984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8.webp",
+              "width": 1400
+            }
+          ],
+          [
+            {
+              "byte_size": 13048,
+              "height": 214,
+              "sha256": "sha256:1a5573deb5cf24988e3dbdbe6e2792befaf3db7695fbc4aad075b4c059b30ec0",
+              "url": "media/1a5573deb5cf24988e3dbdbe6e2792befaf3db7695fbc4aad075b4c059b30ec0.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 72034,
+              "height": 1000,
+              "sha256": "sha256:36b5dcfe8770d953be33136ffb65c399e68c2439cdb438ed56d4db9b4e044233",
+              "url": "media/36b5dcfe8770d953be33136ffb65c399e68c2439cdb438ed56d4db9b4e044233.webp",
+              "width": 1400
+            }
+          ]
+        ]
+      },
+      "name": {
+        "en": "ScreenScraper",
+        "zh-CN": "ScreenScraper"
+      },
+      "prerelease": false,
+      "presentation": {
+        "inscription": "love-by-author",
+        "label": "assets/label.webp",
+        "shell": "#397A70",
+        "shell_model": "CONTINUE-CART-002",
+        "shell_resource": "org.continue.content.cart-shells"
+      },
+      "published_at": "2026-11-28T00:46:38.21605Z",
+      "publisher": "Yinks",
+      "resource_types": [
+        "plugin"
+      ],
+      "summary": {
+        "en": "Find game metadata and artwork by name, ID or ROM fingerprint.",
+        "zh-CN": "为游戏库补全 ScreenScraper 游戏资料、封面与截图，支持名称、编号和 ROM 指纹查询。"
+      },
+      "tags": [
+        "scraper",
+        "metadata",
+        "game-library"
+      ],
+      "updated_at": "2026-11-28T00:46:39.153461Z"
     }
   ],
   "curation": {
@@ -267,7 +1041,7 @@
   "description": "Yinks 发布的 Continue Arcade 媒体与资料 Cart。内置来源不代表包已签名或已授予官方信任。",
   "id": "org.continue.yinks",
   "name": "Yinks",
-  "revision": "12948c7ca2bd7f7884467985290fa63968292aba10bada065a8b1c8b21be03ee",
   "schema": "continue.cart-registry.v2",
-  "withdrawn_artifacts": []
+  "withdrawn_artifacts": [],
+  "revision": "5335df25ca0adf793c19c9a514bd0d38e10e54e48c5c94181ce6ac375409e45e"
 }
