@@ -1043,5 +1043,16 @@
   "name": "Yinks",
   "schema": "continue.cart-registry.v2",
   "withdrawn_artifacts": [],
-  "revision": "5335df25ca0adf793c19c9a514bd0d38e10e54e48c5c94181ce6ac375409e45e"
+  "media": {
+    "icon": [
+      {
+        "url": "media/1a4b46d073061cfe633da8e56c24347f640593dae54c5ac528f25fc11d45c1ee.webp",
+        "sha256": "sha256:1a4b46d073061cfe633da8e56c24347f640593dae54c5ac528f25fc11d45c1ee",
+        "byte_size": 8068,
+        "width": 256,
+        "height": 256
+      }
+    ]
+  },
+  "revision": "3c599b7670222711cbceae6c5f7faade9623b0ef5c536bf473283a490de5cc9f"
 }
