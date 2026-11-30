@@ -1019,6 +1019,129 @@
         "game-library"
       ],
       "updated_at": "2026-11-28T00:46:39.153461Z"
+    },
+    {
+      "author": "Continue",
+      "cart_id": "org.continue.system.recognition",
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 31327,
+        "sha256": "sha256:3ce85d1f9f605d0be5e13006648fe9bd87e69762a9c541a09ab3f176fe31a9cc",
+        "url": "carts/org.continue.system.recognition.3ce85d1f9f605d0be5e13006648fe9bd87e69762a9c541a09ab3f176fe31a9cc.json"
+      },
+      "latest_version": "0.2.2",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 10552,
+            "height": 150,
+            "sha256": "sha256:df43bec591c64a7d2e75816aa5d312a48b54bd0f309fc8497e1b59f4c65cdb53",
+            "url": "media/df43bec591c64a7d2e75816aa5d312a48b54bd0f309fc8497e1b59f4c65cdb53.webp",
+            "width": 300
+          },
+          {
+            "byte_size": 27440,
+            "height": 300,
+            "sha256": "sha256:fcecd95972df09dfd2d5d1fe74f7d076d3e53244d84258e963bfab46372f32f7",
+            "url": "media/fcecd95972df09dfd2d5d1fe74f7d076d3e53244d84258e963bfab46372f32f7.webp",
+            "width": 600
+          },
+          {
+            "byte_size": 70310,
+            "height": 600,
+            "sha256": "sha256:19090d06f2cc6ebbab03a16e519049fc5f30eb4c96d45129eacf5a4e716681f9",
+            "url": "media/19090d06f2cc6ebbab03a16e519049fc5f30eb4c96d45129eacf5a4e716681f9.webp",
+            "width": 1200
+          }
+        ],
+        "icon": [
+          {
+            "byte_size": 2974,
+            "height": 64,
+            "sha256": "sha256:d04d4676c1ef9dd0fe5c94773441501b576895a422fea20641927fab959d3205",
+            "url": "media/d04d4676c1ef9dd0fe5c94773441501b576895a422fea20641927fab959d3205.webp",
+            "width": 64
+          },
+          {
+            "byte_size": 5370,
+            "height": 128,
+            "sha256": "sha256:c856321efe5c2b151e21373e01776906b2a51350e7c8af9c835b35be4299ae2c",
+            "url": "media/c856321efe5c2b151e21373e01776906b2a51350e7c8af9c835b35be4299ae2c.webp",
+            "width": 128
+          }
+        ],
+        "screenshots": [
+          [
+            {
+              "byte_size": 14420,
+              "height": 169,
+              "sha256": "sha256:a29a30d44561e5f17d3565fbd2ba1fa1a78871eab1e68f44bcafa733f78bbea3",
+              "url": "media/a29a30d44561e5f17d3565fbd2ba1fa1a78871eab1e68f44bcafa733f78bbea3.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 74438,
+              "height": 900,
+              "sha256": "sha256:5e8846933622e8c90bcbb9732bf4d2a55d9897be6c5d8bdf32e73df7040612ec",
+              "url": "media/5e8846933622e8c90bcbb9732bf4d2a55d9897be6c5d8bdf32e73df7040612ec.webp",
+              "width": 1600
+            }
+          ],
+          [
+            {
+              "byte_size": 22202,
+              "height": 169,
+              "sha256": "sha256:8a5115fb1e8799c27d546f874fb323f9d466ae03071af813ca6a51a6c413097f",
+              "url": "media/8a5115fb1e8799c27d546f874fb323f9d466ae03071af813ca6a51a6c413097f.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 153138,
+              "height": 900,
+              "sha256": "sha256:ee5e823cf86a277e19fa086ac8672b2ac6474c5fcaa2259b007d8166f3251e96",
+              "url": "media/ee5e823cf86a277e19fa086ac8672b2ac6474c5fcaa2259b007d8166f3251e96.webp",
+              "width": 1600
+            }
+          ],
+          [
+            {
+              "byte_size": 5494,
+              "height": 169,
+              "sha256": "sha256:14afbd7c60a3e75e7a18a5845728506bb2925c72ad9a2e68b9e1e7d2bfc8f75e",
+              "url": "media/14afbd7c60a3e75e7a18a5845728506bb2925c72ad9a2e68b9e1e7d2bfc8f75e.webp",
+              "width": 300
+            },
+            {
+              "byte_size": 34164,
+              "height": 900,
+              "sha256": "sha256:5a4f92f65e84c3cc15111de3025813877db53f73aec0e609a7a0c3d04e86198e",
+              "url": "media/5a4f92f65e84c3cc15111de3025813877db53f73aec0e609a7a0c3d04e86198e.webp",
+              "width": 1600
+            }
+          ]
+        ]
+      },
+      "name": {
+        "en": "Offline Recognition Data",
+        "zh-CN": "离线识别数据"
+      },
+      "prerelease": false,
+      "presentation": {},
+      "published_at": "2026-11-30T07:33:56.298042Z",
+      "publisher": "Yinks",
+      "resource_types": [
+        "system"
+      ],
+      "summary": {
+        "en": "Identify games from known file fingerprints, identifiers, and names while importing offline.",
+        "zh-CN": "导入游戏时，即使没有网络，Continue 也能根据收录的文件指纹、编号和名称识别游戏。"
+      },
+      "tags": [
+        "offline",
+        "recognition",
+        "catalog"
+      ],
+      "updated_at": "2026-11-30T07:33:58.829707Z"
     }
   ],
   "curation": {
@@ -1046,13 +1169,13 @@
   "media": {
     "icon": [
       {
-        "url": "media/1a4b46d073061cfe633da8e56c24347f640593dae54c5ac528f25fc11d45c1ee.webp",
-        "sha256": "sha256:1a4b46d073061cfe633da8e56c24347f640593dae54c5ac528f25fc11d45c1ee",
         "byte_size": 8068,
-        "width": 256,
-        "height": 256
+        "height": 256,
+        "sha256": "sha256:1a4b46d073061cfe633da8e56c24347f640593dae54c5ac528f25fc11d45c1ee",
+        "url": "media/1a4b46d073061cfe633da8e56c24347f640593dae54c5ac528f25fc11d45c1ee.webp",
+        "width": 256
       }
     ]
   },
-  "revision": "3c599b7670222711cbceae6c5f7faade9623b0ef5c536bf473283a490de5cc9f"
+  "revision": "6cbffdd13437f4ef135dee3260f7af378d2610c3d6da86a4e781bb8ca09ba43a"
 }
