@@ -1025,11 +1025,11 @@
       "cart_id": "org.continue.system.recognition",
       "default_locale": "zh-CN",
       "detail": {
-        "url": "carts/org.continue.system.recognition.6bdfe5e22a0171ca2e29222387095e8bb73f454c3a4c2338df59ab00b856c169.json",
-        "sha256": "sha256:6bdfe5e22a0171ca2e29222387095e8bb73f454c3a4c2338df59ab00b856c169",
-        "byte_size": 38358
+        "url": "carts/org.continue.system.recognition.3df21775ba51796128d99022a21ccbe3ea5c8aec2212478899d4ddbbb3760332.json",
+        "sha256": "sha256:3df21775ba51796128d99022a21ccbe3ea5c8aec2212478899d4ddbbb3760332",
+        "byte_size": 45389
       },
-      "latest_version": "0.2.3",
+      "latest_version": "0.2.4",
       "media": {
         "cover": [
           {
@@ -1127,7 +1127,7 @@
       },
       "prerelease": false,
       "presentation": {},
-      "published_at": "2026-12-02T20:02:59.022766Z",
+      "published_at": "2026-12-03T06:44:15.438036Z",
       "publisher": "Yinks",
       "resource_types": [
         "system"
@@ -1177,5 +1177,5 @@
       }
     ]
   },
-  "revision": "e930797465a74dc3ce18455c5db44b831fd32afcdb9d229c02b60dd6ea3f31d7"
+  "revision": "810baa69c41deb5ebedecb80f848aeacbb51d9501423ff3a6185d80620c1acb2"
 }
