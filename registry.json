@@ -333,34 +333,35 @@
     {
       "author": "Continue",
       "cart_id": "org.continue.plugin.yinks",
+      "collection": null,
       "default_locale": "zh-CN",
       "detail": {
-        "byte_size": 11993,
-        "sha256": "sha256:519813f8a1c8375cd98ec1781970d552f0572e6c779ecf0d33fad9200a0cc85f",
-        "url": "carts/org.continue.plugin.yinks.519813f8a1c8375cd98ec1781970d552f0572e6c779ecf0d33fad9200a0cc85f.json"
+        "url": "carts/org.continue.plugin.yinks.b7ba56a04e072ea044a9c8fadcf335517d11fd2adfa05814bffc329fa21e53ab.json",
+        "sha256": "sha256:b7ba56a04e072ea044a9c8fadcf335517d11fd2adfa05814bffc329fa21e53ab",
+        "byte_size": 19982
       },
-      "latest_version": "0.3.2",
+      "latest_version": "0.3.3",
       "media": {
         "cover": [
           {
-            "byte_size": 31140,
+            "byte_size": 31094,
             "height": 150,
-            "sha256": "sha256:5361ab6ce4791a791fd87568a84ab6267bb66b968e8d177380236d1a0c2e2139",
-            "url": "media/5361ab6ce4791a791fd87568a84ab6267bb66b968e8d177380236d1a0c2e2139.webp",
+            "sha256": "sha256:39ee32577dc0277d11c64bfbce321a83896f7ead597c0d33c87685c9d9f3ebb4",
+            "url": "media/39ee32577dc0277d11c64bfbce321a83896f7ead597c0d33c87685c9d9f3ebb4.webp",
             "width": 300
           },
           {
-            "byte_size": 92238,
+            "byte_size": 86132,
             "height": 300,
-            "sha256": "sha256:5157d34a324ca169bdce68a06b089d7f162f10729d10df581a6c21cb1a528c5a",
-            "url": "media/5157d34a324ca169bdce68a06b089d7f162f10729d10df581a6c21cb1a528c5a.webp",
+            "sha256": "sha256:2754493c39a7da74a435af5f82ba7183a66b1c4e20202cad5555df14d01b821b",
+            "url": "media/2754493c39a7da74a435af5f82ba7183a66b1c4e20202cad5555df14d01b821b.webp",
             "width": 600
           },
           {
-            "byte_size": 248982,
+            "byte_size": 225712,
             "height": 600,
-            "sha256": "sha256:f76682d241404262c91ab0d52d597ec190c129eab980f16d31ffb59c530a5598",
-            "url": "media/f76682d241404262c91ab0d52d597ec190c129eab980f16d31ffb59c530a5598.webp",
+            "sha256": "sha256:9115c6d4f0ee0e3cf81048b03a9e4b029c640bdbe42fe91229387632affaab1d",
+            "url": "media/9115c6d4f0ee0e3cf81048b03a9e4b029c640bdbe42fe91229387632affaab1d.webp",
             "width": 1200
           }
         ],
@@ -392,8 +393,8 @@
             {
               "byte_size": 60850,
               "height": 1000,
-              "sha256": "sha256:ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd",
-              "url": "media/ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd.webp",
+              "sha256": "sha256:276a3f7143c00fc3437000447dbecc64fe4cf3d401632e7aafc020f5af0a4cb9",
+              "url": "media/276a3f7143c00fc3437000447dbecc64fe4cf3d401632e7aafc020f5af0a4cb9.webp",
               "width": 1400
             }
           ],
@@ -408,8 +409,8 @@
             {
               "byte_size": 262048,
               "height": 1000,
-              "sha256": "sha256:984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8",
-              "url": "media/984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8.webp",
+              "sha256": "sha256:b3f6e507ef409c0bb1b35bc3475c74e312b864a86a806e86a5af50fb07775051",
+              "url": "media/b3f6e507ef409c0bb1b35bc3475c74e312b864a86a806e86a5af50fb07775051.webp",
               "width": 1400
             }
           ],
@@ -443,7 +444,7 @@
         "shell_model": "CONTINUE-CART-002",
         "shell_resource": "org.continue.content.cart-shells"
       },
-      "published_at": "2026-11-28T00:46:11.85021Z",
+      "published_at": "2026-12-14T07:41:56.215333Z",
       "publisher": "Yinks",
       "resource_types": [
         "plugin"
@@ -457,39 +458,40 @@
         "metadata",
         "game-library"
       ],
-      "updated_at": "2026-11-28T00:46:39.015068Z"
+      "updated_at": "2026-12-14T07:44:57.449775Z"
     },
     {
       "author": "Continue",
       "cart_id": "org.continue.plugin.pegasus-local",
+      "collection": null,
       "default_locale": "zh-CN",
       "detail": {
-        "byte_size": 11940,
-        "sha256": "sha256:864f2fdc5385dcec53c576e05a8d958237d8cbfbb0eafdd719588966ddd1b8d1",
-        "url": "carts/org.continue.plugin.pegasus-local.864f2fdc5385dcec53c576e05a8d958237d8cbfbb0eafdd719588966ddd1b8d1.json"
+        "url": "carts/org.continue.plugin.pegasus-local.8b286430264247e021fd633a291f242f12010d0f2a1e10ecd6ac67d6e3e614c8.json",
+        "sha256": "sha256:8b286430264247e021fd633a291f242f12010d0f2a1e10ecd6ac67d6e3e614c8",
+        "byte_size": 19885
       },
-      "latest_version": "0.1.1",
+      "latest_version": "0.1.2",
       "media": {
         "cover": [
           {
-            "byte_size": 6218,
+            "byte_size": 30238,
             "height": 150,
-            "sha256": "sha256:9639aadb4f758018e1d9a6743b990a6c3b0d4e23367e6d0491cfe41fb8bd16e6",
-            "url": "media/9639aadb4f758018e1d9a6743b990a6c3b0d4e23367e6d0491cfe41fb8bd16e6.webp",
+            "sha256": "sha256:2590060076f15f46f79396ef286727a271ae0e8bc7671d9440236033d0ca1fe0",
+            "url": "media/2590060076f15f46f79396ef286727a271ae0e8bc7671d9440236033d0ca1fe0.webp",
             "width": 300
           },
           {
-            "byte_size": 17014,
+            "byte_size": 78126,
             "height": 300,
-            "sha256": "sha256:a337418219b5fb585295a726e908690ecf15fc83ac68c06589c701f4150dad7c",
-            "url": "media/a337418219b5fb585295a726e908690ecf15fc83ac68c06589c701f4150dad7c.webp",
+            "sha256": "sha256:7b2a2a6c202b2f2e0e86bef24bebbdb466882eb83883353694ca3b4d3e4b383b",
+            "url": "media/7b2a2a6c202b2f2e0e86bef24bebbdb466882eb83883353694ca3b4d3e4b383b.webp",
             "width": 600
           },
           {
-            "byte_size": 37978,
+            "byte_size": 176706,
             "height": 600,
-            "sha256": "sha256:0e7baa1b9389956373e335d8731f43eafb4393b48bd88d82a6ace5d809209f5b",
-            "url": "media/0e7baa1b9389956373e335d8731f43eafb4393b48bd88d82a6ace5d809209f5b.webp",
+            "sha256": "sha256:3326df1a520c814168c80abe3f84709137edf5c8b738efec6ac555cbb5f28873",
+            "url": "media/3326df1a520c814168c80abe3f84709137edf5c8b738efec6ac555cbb5f28873.webp",
             "width": 1200
           }
         ],
@@ -521,8 +523,8 @@
             {
               "byte_size": 60850,
               "height": 1000,
-              "sha256": "sha256:ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd",
-              "url": "media/ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd.webp",
+              "sha256": "sha256:276a3f7143c00fc3437000447dbecc64fe4cf3d401632e7aafc020f5af0a4cb9",
+              "url": "media/276a3f7143c00fc3437000447dbecc64fe4cf3d401632e7aafc020f5af0a4cb9.webp",
               "width": 1400
             }
           ],
@@ -537,8 +539,8 @@
             {
               "byte_size": 262048,
               "height": 1000,
-              "sha256": "sha256:984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8",
-              "url": "media/984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8.webp",
+              "sha256": "sha256:b3f6e507ef409c0bb1b35bc3475c74e312b864a86a806e86a5af50fb07775051",
+              "url": "media/b3f6e507ef409c0bb1b35bc3475c74e312b864a86a806e86a5af50fb07775051.webp",
               "width": 1400
             }
           ],
@@ -572,7 +574,7 @@
         "shell_model": "CONTINUE-CART-002",
         "shell_resource": "org.continue.content.cart-shells"
       },
-      "published_at": "2026-11-28T00:46:18.185312Z",
+      "published_at": "2026-12-14T07:42:30.468632Z",
       "publisher": "Yinks",
       "resource_types": [
         "plugin"
@@ -586,39 +588,40 @@
         "metadata",
         "game-library"
       ],
-      "updated_at": "2026-11-28T00:46:39.047711Z"
+      "updated_at": "2026-12-14T07:44:57.480352Z"
     },
     {
       "author": "Continue",
       "cart_id": "org.continue.plugin.steamgriddb",
+      "collection": null,
       "default_locale": "zh-CN",
       "detail": {
-        "byte_size": 11962,
-        "sha256": "sha256:33a22cbb6d4cc36470a2e28dbac404c0991e856c0a01c1bee36f0c4df6d3e3ab",
-        "url": "carts/org.continue.plugin.steamgriddb.33a22cbb6d4cc36470a2e28dbac404c0991e856c0a01c1bee36f0c4df6d3e3ab.json"
+        "url": "carts/org.continue.plugin.steamgriddb.6340e911219cd393a9843b0b6ee8f56031770c257dc40a52e773dee1467e178b.json",
+        "sha256": "sha256:6340e911219cd393a9843b0b6ee8f56031770c257dc40a52e773dee1467e178b",
+        "byte_size": 19956
       },
-      "latest_version": "0.1.2",
+      "latest_version": "0.1.3",
       "media": {
         "cover": [
           {
-            "byte_size": 4002,
+            "byte_size": 37680,
             "height": 150,
-            "sha256": "sha256:e23303b9700a49f2fd35c8972097fb8730b73c37b62a961a56a751880da4b995",
-            "url": "media/e23303b9700a49f2fd35c8972097fb8730b73c37b62a961a56a751880da4b995.webp",
+            "sha256": "sha256:8a5fe7ace03e192a8410e0aec9d8705a80e3156cb2cb12c8cd6d639257f2e9b7",
+            "url": "media/8a5fe7ace03e192a8410e0aec9d8705a80e3156cb2cb12c8cd6d639257f2e9b7.webp",
             "width": 300
           },
           {
-            "byte_size": 10610,
+            "byte_size": 103528,
             "height": 300,
-            "sha256": "sha256:a1dbdc2dada19d6d28496295b7518bc04d0676b36924ff6c7b726a853cca96ba",
-            "url": "media/a1dbdc2dada19d6d28496295b7518bc04d0676b36924ff6c7b726a853cca96ba.webp",
+            "sha256": "sha256:d5521ad271a6b0371709756b5b210ebc402954e70d47e6e38a308fe6e38e7008",
+            "url": "media/d5521ad271a6b0371709756b5b210ebc402954e70d47e6e38a308fe6e38e7008.webp",
             "width": 600
           },
           {
-            "byte_size": 23170,
+            "byte_size": 262432,
             "height": 600,
-            "sha256": "sha256:787d678eceb13778b20e226a19107225c009eeb25a0212e78eb56032dd9988ee",
-            "url": "media/787d678eceb13778b20e226a19107225c009eeb25a0212e78eb56032dd9988ee.webp",
+            "sha256": "sha256:da7833e7143d976ac405ed9206ca9fd205eefc55f45777fced3e490d7b43d0f5",
+            "url": "media/da7833e7143d976ac405ed9206ca9fd205eefc55f45777fced3e490d7b43d0f5.webp",
             "width": 1200
           }
         ],
@@ -650,8 +653,8 @@
             {
               "byte_size": 60850,
               "height": 1000,
-              "sha256": "sha256:ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd",
-              "url": "media/ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd.webp",
+              "sha256": "sha256:276a3f7143c00fc3437000447dbecc64fe4cf3d401632e7aafc020f5af0a4cb9",
+              "url": "media/276a3f7143c00fc3437000447dbecc64fe4cf3d401632e7aafc020f5af0a4cb9.webp",
               "width": 1400
             }
           ],
@@ -666,8 +669,8 @@
             {
               "byte_size": 262048,
               "height": 1000,
-              "sha256": "sha256:984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8",
-              "url": "media/984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8.webp",
+              "sha256": "sha256:b3f6e507ef409c0bb1b35bc3475c74e312b864a86a806e86a5af50fb07775051",
+              "url": "media/b3f6e507ef409c0bb1b35bc3475c74e312b864a86a806e86a5af50fb07775051.webp",
               "width": 1400
             }
           ],
@@ -701,7 +704,7 @@
         "shell_model": "CONTINUE-CART-002",
         "shell_resource": "org.continue.content.cart-shells"
       },
-      "published_at": "2026-11-28T00:46:23.391711Z",
+      "published_at": "2026-12-14T07:43:04.830951Z",
       "publisher": "Yinks",
       "resource_types": [
         "plugin"
@@ -715,39 +718,40 @@
         "metadata",
         "game-library"
       ],
-      "updated_at": "2026-11-28T00:46:39.075207Z"
+      "updated_at": "2026-12-14T07:44:57.506486Z"
     },
     {
       "author": "Continue",
       "cart_id": "org.continue.plugin.gamedb",
+      "collection": null,
       "default_locale": "zh-CN",
       "detail": {
-        "byte_size": 11778,
-        "sha256": "sha256:5f43e4ac93f458abd334b528276f501d7d3abcaf3783fb687674a281c7830cc1",
-        "url": "carts/org.continue.plugin.gamedb.5f43e4ac93f458abd334b528276f501d7d3abcaf3783fb687674a281c7830cc1.json"
+        "url": "carts/org.continue.plugin.gamedb.9c5c49da60de4456aaed1a74b822be2d4da35f55ff71e1a5f9a2795956a9b8cc.json",
+        "sha256": "sha256:9c5c49da60de4456aaed1a74b822be2d4da35f55ff71e1a5f9a2795956a9b8cc",
+        "byte_size": 19634
       },
-      "latest_version": "0.1.1",
+      "latest_version": "0.1.2",
       "media": {
         "cover": [
           {
-            "byte_size": 3316,
+            "byte_size": 38204,
             "height": 150,
-            "sha256": "sha256:5f0f4c81a6a2889642db5adcfbb79a47ff8714cc45018142679e1657fc9ad054",
-            "url": "media/5f0f4c81a6a2889642db5adcfbb79a47ff8714cc45018142679e1657fc9ad054.webp",
+            "sha256": "sha256:38c8f9bb0c0841a550a0203bbef372de40e43d12435633b3bacc94a9697148b6",
+            "url": "media/38c8f9bb0c0841a550a0203bbef372de40e43d12435633b3bacc94a9697148b6.webp",
             "width": 300
           },
           {
-            "byte_size": 8750,
+            "byte_size": 103606,
             "height": 300,
-            "sha256": "sha256:473c3bcbd9d4fbece5e3d8b0453a8cdcd65d59fc7e02c1a03a9c9832596c2c84",
-            "url": "media/473c3bcbd9d4fbece5e3d8b0453a8cdcd65d59fc7e02c1a03a9c9832596c2c84.webp",
+            "sha256": "sha256:2c99072924b52cd31061af5604198575056467e5ab08089d5bef129f92e371f6",
+            "url": "media/2c99072924b52cd31061af5604198575056467e5ab08089d5bef129f92e371f6.webp",
             "width": 600
           },
           {
-            "byte_size": 18750,
+            "byte_size": 259844,
             "height": 600,
-            "sha256": "sha256:d9fb58ac7d7febf5888b135ee2d29ff3e7ba94f3260845ac89d195c51776934d",
-            "url": "media/d9fb58ac7d7febf5888b135ee2d29ff3e7ba94f3260845ac89d195c51776934d.webp",
+            "sha256": "sha256:8cc1744e556ce099376117c4bafdddc6ede52695db458e6bc472346c61798b5a",
+            "url": "media/8cc1744e556ce099376117c4bafdddc6ede52695db458e6bc472346c61798b5a.webp",
             "width": 1200
           }
         ],
@@ -779,8 +783,8 @@
             {
               "byte_size": 60850,
               "height": 1000,
-              "sha256": "sha256:ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd",
-              "url": "media/ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd.webp",
+              "sha256": "sha256:276a3f7143c00fc3437000447dbecc64fe4cf3d401632e7aafc020f5af0a4cb9",
+              "url": "media/276a3f7143c00fc3437000447dbecc64fe4cf3d401632e7aafc020f5af0a4cb9.webp",
               "width": 1400
             }
           ],
@@ -795,8 +799,8 @@
             {
               "byte_size": 262048,
               "height": 1000,
-              "sha256": "sha256:984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8",
-              "url": "media/984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8.webp",
+              "sha256": "sha256:b3f6e507ef409c0bb1b35bc3475c74e312b864a86a806e86a5af50fb07775051",
+              "url": "media/b3f6e507ef409c0bb1b35bc3475c74e312b864a86a806e86a5af50fb07775051.webp",
               "width": 1400
             }
           ],
@@ -830,7 +834,7 @@
         "shell_model": "CONTINUE-CART-002",
         "shell_resource": "org.continue.content.cart-shells"
       },
-      "published_at": "2026-11-28T00:46:28.644179Z",
+      "published_at": "2026-12-14T07:43:35.284826Z",
       "publisher": "Yinks",
       "resource_types": [
         "plugin"
@@ -844,39 +848,40 @@
         "metadata",
         "game-library"
       ],
-      "updated_at": "2026-11-28T00:46:39.101117Z"
+      "updated_at": "2026-12-14T07:44:57.531197Z"
     },
     {
       "author": "Continue",
       "cart_id": "org.continue.plugin.igdb",
+      "collection": null,
       "default_locale": "zh-CN",
       "detail": {
-        "byte_size": 11842,
-        "sha256": "sha256:6d0f355b01c99d67b4132688278781a8e9d706965e9abd06b92832b711a8fd04",
-        "url": "carts/org.continue.plugin.igdb.6d0f355b01c99d67b4132688278781a8e9d706965e9abd06b92832b711a8fd04.json"
+        "url": "carts/org.continue.plugin.igdb.02743905137a0008ef6b478d5c1f47596214cbda3456c8ec5f5a629bf690577a.json",
+        "sha256": "sha256:02743905137a0008ef6b478d5c1f47596214cbda3456c8ec5f5a629bf690577a",
+        "byte_size": 19721
       },
-      "latest_version": "0.2.1",
+      "latest_version": "0.2.2",
       "media": {
         "cover": [
           {
-            "byte_size": 2696,
+            "byte_size": 24780,
             "height": 150,
-            "sha256": "sha256:445f4efe06b468b6e4b6e023ecd08c5be9b49e5a417f9ea19a9841a82e0066f2",
-            "url": "media/445f4efe06b468b6e4b6e023ecd08c5be9b49e5a417f9ea19a9841a82e0066f2.webp",
+            "sha256": "sha256:3ceca56a1a780f9b6ef242571956fe48330bbc8d35bd994b423bedc9454611f3",
+            "url": "media/3ceca56a1a780f9b6ef242571956fe48330bbc8d35bd994b423bedc9454611f3.webp",
             "width": 300
           },
           {
-            "byte_size": 7004,
+            "byte_size": 62338,
             "height": 300,
-            "sha256": "sha256:16868b4220d194873a65f3bbd771830550b11bf30637455a23354f060024d6fb",
-            "url": "media/16868b4220d194873a65f3bbd771830550b11bf30637455a23354f060024d6fb.webp",
+            "sha256": "sha256:9158073c750e9f721d2a3f8ccd02e885c7e8d1df6d2b94131b46f69ed07f5e9c",
+            "url": "media/9158073c750e9f721d2a3f8ccd02e885c7e8d1df6d2b94131b46f69ed07f5e9c.webp",
             "width": 600
           },
           {
-            "byte_size": 14626,
+            "byte_size": 133096,
             "height": 600,
-            "sha256": "sha256:0273c4f9c001b550031f491759ee770ec8773a95df464e209753bf0082bf47f0",
-            "url": "media/0273c4f9c001b550031f491759ee770ec8773a95df464e209753bf0082bf47f0.webp",
+            "sha256": "sha256:c1366f0f3ab52389555695b23e1bbb027db7365e6a28b2072982d0015ddfceca",
+            "url": "media/c1366f0f3ab52389555695b23e1bbb027db7365e6a28b2072982d0015ddfceca.webp",
             "width": 1200
           }
         ],
@@ -908,8 +913,8 @@
             {
               "byte_size": 60850,
               "height": 1000,
-              "sha256": "sha256:ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd",
-              "url": "media/ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd.webp",
+              "sha256": "sha256:276a3f7143c00fc3437000447dbecc64fe4cf3d401632e7aafc020f5af0a4cb9",
+              "url": "media/276a3f7143c00fc3437000447dbecc64fe4cf3d401632e7aafc020f5af0a4cb9.webp",
               "width": 1400
             }
           ],
@@ -924,8 +929,8 @@
             {
               "byte_size": 262048,
               "height": 1000,
-              "sha256": "sha256:984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8",
-              "url": "media/984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8.webp",
+              "sha256": "sha256:b3f6e507ef409c0bb1b35bc3475c74e312b864a86a806e86a5af50fb07775051",
+              "url": "media/b3f6e507ef409c0bb1b35bc3475c74e312b864a86a806e86a5af50fb07775051.webp",
               "width": 1400
             }
           ],
@@ -959,7 +964,7 @@
         "shell_model": "CONTINUE-CART-002",
         "shell_resource": "org.continue.content.cart-shells"
       },
-      "published_at": "2026-11-28T00:46:33.321514Z",
+      "published_at": "2026-12-14T07:44:00.712795Z",
       "publisher": "Yinks",
       "resource_types": [
         "plugin"
@@ -973,39 +978,40 @@
         "metadata",
         "game-library"
       ],
-      "updated_at": "2026-11-28T00:46:39.127659Z"
+      "updated_at": "2026-12-14T07:44:57.555276Z"
     },
     {
       "author": "Continue",
       "cart_id": "org.continue.plugin.screenscraper",
+      "collection": null,
       "default_locale": "zh-CN",
       "detail": {
-        "byte_size": 11996,
-        "sha256": "sha256:341a2e257e18eac07fca5e7eca1b30294db03279ca85ef48fee489e01a9066cd",
-        "url": "carts/org.continue.plugin.screenscraper.341a2e257e18eac07fca5e7eca1b30294db03279ca85ef48fee489e01a9066cd.json"
+        "url": "carts/org.continue.plugin.screenscraper.a8a51c62f734c897237d65856ac4163e6e13547677ab2428121b050c81d0d6b5.json",
+        "sha256": "sha256:a8a51c62f734c897237d65856ac4163e6e13547677ab2428121b050c81d0d6b5",
+        "byte_size": 20008
       },
-      "latest_version": "0.1.2",
+      "latest_version": "0.1.3",
       "media": {
         "cover": [
           {
-            "byte_size": 4114,
+            "byte_size": 38438,
             "height": 150,
-            "sha256": "sha256:8e9abac515abc8bed77ffa3e22b7e4ba42d3f78978726402c02f9e86419b68bf",
-            "url": "media/8e9abac515abc8bed77ffa3e22b7e4ba42d3f78978726402c02f9e86419b68bf.webp",
+            "sha256": "sha256:1ca60001ff2d1323d7c6f7c2c87604c73dc681516b9f701ae5b9ec525ebb71c7",
+            "url": "media/1ca60001ff2d1323d7c6f7c2c87604c73dc681516b9f701ae5b9ec525ebb71c7.webp",
             "width": 300
           },
           {
-            "byte_size": 11240,
+            "byte_size": 103698,
             "height": 300,
-            "sha256": "sha256:7e8dc7f9f170eabed29dbd56bd0720d3f7c0c60bbcd937dfeabfc479ae852514",
-            "url": "media/7e8dc7f9f170eabed29dbd56bd0720d3f7c0c60bbcd937dfeabfc479ae852514.webp",
+            "sha256": "sha256:58a7c0d2cbfdae46e3aaebc543cfedd4471c935a4dc3c81f522e4dcaf882d4b9",
+            "url": "media/58a7c0d2cbfdae46e3aaebc543cfedd4471c935a4dc3c81f522e4dcaf882d4b9.webp",
             "width": 600
           },
           {
-            "byte_size": 25296,
+            "byte_size": 227524,
             "height": 600,
-            "sha256": "sha256:16746c66a8f54c5b9993d4025ab35b1c1c632f56deb07f01aa8a1eee1762a1df",
-            "url": "media/16746c66a8f54c5b9993d4025ab35b1c1c632f56deb07f01aa8a1eee1762a1df.webp",
+            "sha256": "sha256:a4b4e6310c097d3185028a94129ba360b6c5da47e0ec291c54e76f2ea256fde3",
+            "url": "media/a4b4e6310c097d3185028a94129ba360b6c5da47e0ec291c54e76f2ea256fde3.webp",
             "width": 1200
           }
         ],
@@ -1037,8 +1043,8 @@
             {
               "byte_size": 60850,
               "height": 1000,
-              "sha256": "sha256:ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd",
-              "url": "media/ae8cb31411df67564da5f90ad629ad13596e8051e18ebfebf66ac96a0ae31edd.webp",
+              "sha256": "sha256:276a3f7143c00fc3437000447dbecc64fe4cf3d401632e7aafc020f5af0a4cb9",
+              "url": "media/276a3f7143c00fc3437000447dbecc64fe4cf3d401632e7aafc020f5af0a4cb9.webp",
               "width": 1400
             }
           ],
@@ -1053,8 +1059,8 @@
             {
               "byte_size": 262048,
               "height": 1000,
-              "sha256": "sha256:984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8",
-              "url": "media/984f674905db79874c53b0986a7e83f8dc7aa8532c3265f9636afc04109b95d8.webp",
+              "sha256": "sha256:b3f6e507ef409c0bb1b35bc3475c74e312b864a86a806e86a5af50fb07775051",
+              "url": "media/b3f6e507ef409c0bb1b35bc3475c74e312b864a86a806e86a5af50fb07775051.webp",
               "width": 1400
             }
           ],
@@ -1088,7 +1094,7 @@
         "shell_model": "CONTINUE-CART-002",
         "shell_resource": "org.continue.content.cart-shells"
       },
-      "published_at": "2026-11-28T00:46:38.21605Z",
+      "published_at": "2026-12-14T07:44:36.490134Z",
       "publisher": "Yinks",
       "resource_types": [
         "plugin"
@@ -1102,7 +1108,7 @@
         "metadata",
         "game-library"
       ],
-      "updated_at": "2026-11-28T00:46:39.153461Z"
+      "updated_at": "2026-12-14T07:44:57.579369Z"
     },
     {
       "author": "Continue",
@@ -1261,5 +1267,5 @@
       }
     ]
   },
-  "revision": "d91994085ef1cb698c3c9c4fd1f5efb9d8fb5c88d5acd2a3887ca4c09e0ff02c"
+  "revision": "f24f6a3dca274c6719199d7929a23dc5870df106396b328265ed076d93824337"
 }
