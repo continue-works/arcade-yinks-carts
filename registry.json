@@ -1,45 +1,69 @@
 {
   "carts": [
     {
+      "author": "Continue",
       "cart_id": "org.continue.platform-media.hardware-covers",
+      "collection": null,
       "default_locale": "zh-CN",
       "detail": {
-        "byte_size": 2927,
-        "sha256": "sha256:6db3952c62307731af201ed017e3ee0e7f98d52407b6443004c8b8873f4904ec",
-        "url": "carts/org.continue.platform-media.hardware-covers.6db3952c62307731af201ed017e3ee0e7f98d52407b6443004c8b8873f4904ec.json"
+        "url": "carts/org.continue.platform-media.hardware-covers.d9fe1a2c24abbfdcdf032dde53ea5d666630afe5dae650e6ce53c8c543523aba.json",
+        "sha256": "sha256:d9fe1a2c24abbfdcdf032dde53ea5d666630afe5dae650e6ce53c8c543523aba",
+        "byte_size": 7927
       },
-      "latest_version": "0.1.0-preview.1",
+      "latest_version": "0.1.0-preview.2",
       "media": {
         "cover": [
           {
-            "byte_size": 12834,
+            "byte_size": 32086,
+            "height": 150,
+            "sha256": "sha256:283b11fe19077d602c219be3c94403d4e8db059d2db6e74a4d5981e019676a6e",
+            "url": "media/283b11fe19077d602c219be3c94403d4e8db059d2db6e74a4d5981e019676a6e.webp",
+            "width": 300
+          },
+          {
+            "byte_size": 83914,
             "height": 300,
-            "sha256": "sha256:088bcbd6f0a79813ef88ba26b6e1a0dcb4c7e3ebee5d72fdcf6bebe026400664",
-            "url": "media/088bcbd6f0a79813ef88ba26b6e1a0dcb4c7e3ebee5d72fdcf6bebe026400664.webp",
+            "sha256": "sha256:7fec65826faa8f9b059cf03aef9401973e0de76be7a9bf3140774566812ec2b3",
+            "url": "media/7fec65826faa8f9b059cf03aef9401973e0de76be7a9bf3140774566812ec2b3.webp",
             "width": 600
+          },
+          {
+            "byte_size": 199064,
+            "height": 600,
+            "sha256": "sha256:bb520045a28fb135c66a2dbc6a25dc6e62ebc9c0dee6fec3bcc9bb0fc44c94dc",
+            "url": "media/bb520045a28fb135c66a2dbc6a25dc6e62ebc9c0dee6fec3bcc9bb0fc44c94dc.webp",
+            "width": 1200
           }
-        ]
+        ],
+        "screenshots": []
       },
       "name": {
-        "en": "Yinks Hardware Covers",
-        "zh-CN": "Yinks 主机硬件封面"
+        "en": "Hardware Covers",
+        "zh-CN": "主机硬件封面"
       },
       "prerelease": true,
-      "published_at": "2026-11-15T12:00:00Z",
-      "publisher": "Continue",
+      "presentation": {
+        "inscription": "official-keep-playing",
+        "label": "presentation/label.webp",
+        "shell": "#B59BDE",
+        "shell_model": "CONTINUE-CART-012",
+        "shell_resource": "org.continue.content.cart-shells"
+      },
+      "published_at": "2026-12-14T08:51:51.619324Z",
+      "publisher": "Yinks",
       "resource_types": [
         "theme"
       ],
       "summary": {
-        "en": "47 platform cover images; independent media Theme pack.",
-        "zh-CN": "47 个平台的主机硬件封面，16:9；上传归属 yinks-001。"
+        "en": "Hardware photos for 47 platforms across console lists and your library.",
+        "zh-CN": "为主机列表和游戏库补全 47 个平台的主机硬件实拍封面。"
       },
       "tags": [
         "theme",
         "platform",
         "hardware-covers"
       ],
-      "updated_at": "2026-11-15T12:00:00Z"
+      "updated_at": "2026-12-14T08:57:00.142676Z"
     },
     {
       "author": "Dan Patrick；Yinks 整理",
@@ -47,32 +71,32 @@
       "collection": null,
       "default_locale": "zh-CN",
       "detail": {
-        "url": "carts/org.continue.platform-media.logo-covers.3477972d80a5bb7f2254fde7f7e1adfd9ff3b5ffc04ee35cbca1ccb9344d8b65.json",
-        "sha256": "sha256:3477972d80a5bb7f2254fde7f7e1adfd9ff3b5ffc04ee35cbca1ccb9344d8b65",
-        "byte_size": 12934
+        "url": "carts/org.continue.platform-media.logo-covers.f3672ebc6e72cd76e894ddc6c3c097a8aa04eff51442cc20fee18d7650f01bc1.json",
+        "sha256": "sha256:f3672ebc6e72cd76e894ddc6c3c097a8aa04eff51442cc20fee18d7650f01bc1",
+        "byte_size": 21544
       },
-      "latest_version": "0.1.0-preview.5",
+      "latest_version": "0.1.0-preview.6",
       "media": {
         "cover": [
           {
-            "byte_size": 37948,
+            "byte_size": 15844,
             "height": 150,
-            "sha256": "sha256:a8eb2fc305d13314f5b5081a76ce3760c5d221365d777f9158bf169a41bd9e65",
-            "url": "media/a8eb2fc305d13314f5b5081a76ce3760c5d221365d777f9158bf169a41bd9e65.webp",
+            "sha256": "sha256:c7f30b8a2b2aff6d508a9b92ba6aeaf70a1cabdcca272e8c6e4882740365b8a9",
+            "url": "media/c7f30b8a2b2aff6d508a9b92ba6aeaf70a1cabdcca272e8c6e4882740365b8a9.webp",
             "width": 300
           },
           {
-            "byte_size": 100258,
+            "byte_size": 45270,
             "height": 300,
-            "sha256": "sha256:4c318405de5abc860c37936e53730eeac3379b21baf70d39f1dff04ec7c12ebc",
-            "url": "media/4c318405de5abc860c37936e53730eeac3379b21baf70d39f1dff04ec7c12ebc.webp",
+            "sha256": "sha256:d30ab09aeda627094f2df5a93b33307555f8cf6ca555df8fa0f7179e8a73c6a2",
+            "url": "media/d30ab09aeda627094f2df5a93b33307555f8cf6ca555df8fa0f7179e8a73c6a2.webp",
             "width": 600
           },
           {
-            "byte_size": 194980,
+            "byte_size": 120370,
             "height": 600,
-            "sha256": "sha256:fea3fa1588d343425e17687d966d448dde5252740c5a3590f784c2bebb6915f6",
-            "url": "media/fea3fa1588d343425e17687d966d448dde5252740c5a3590f784c2bebb6915f6.webp",
+            "sha256": "sha256:f58a765e825c720d9c5499638d42390c49e946c958d941662432220959d5fa8f",
+            "url": "media/f58a765e825c720d9c5499638d42390c49e946c958d941662432220959d5fa8f.webp",
             "width": 1200
           }
         ],
@@ -144,150 +168,227 @@
         ]
       },
       "name": {
-        "en": "Platform Logo Collection",
-        "zh-CN": "主机 Logo 图集"
+        "en": "Platform Logo Covers",
+        "zh-CN": "主机标志图集"
       },
       "prerelease": true,
-      "presentation": {},
-      "published_at": "2026-12-06T17:26:43.980011Z",
+      "presentation": {
+        "inscription": "official-keep-playing",
+        "label": "presentation/label.webp",
+        "shell": "#B59BDE",
+        "shell_model": "CONTINUE-CART-012",
+        "shell_resource": "org.continue.content.cart-shells"
+      },
+      "published_at": "2026-12-14T08:53:34.440237Z",
       "publisher": "Yinks",
       "resource_types": [
         "theme"
       ],
       "summary": {
-        "en": "Transparent platform logos and matching covers for console lists, display signs and game libraries.",
-        "zh-CN": "为主机列表、标牌和游戏库提供 50 组透明平台标识及配套封面，可按界面分别选用。"
-      },
-      "tags": [
-        "platform-logos",
-        "platform-covers",
-        "transparent",
-        "artwork"
-      ],
-      "updated_at": "2026-12-06T17:26:50.651182Z"
-    },
-    {
-      "cart_id": "org.continue.platform-media.curated-photos",
-      "default_locale": "zh-CN",
-      "detail": {
-        "byte_size": 2963,
-        "sha256": "sha256:9c22b2d7b361f4f3ae28916ffe9a8b5adb8d9cb5bb8b8d6b86acd407b2d0c897",
-        "url": "carts/org.continue.platform-media.curated-photos.9c22b2d7b361f4f3ae28916ffe9a8b5adb8d9cb5bb8b8d6b86acd407b2d0c897.json"
-      },
-      "latest_version": "0.1.0-preview.3",
-      "media": {
-        "cover": [
-          {
-            "byte_size": 5946,
-            "height": 300,
-            "sha256": "sha256:d4d9b34396d0d42ac112ae6e0f61eb86a36c69f68db6bcf240aca3355c34f81d",
-            "url": "media/d4d9b34396d0d42ac112ae6e0f61eb86a36c69f68db6bcf240aca3355c34f81d.webp",
-            "width": 600
-          }
-        ]
-      },
-      "name": {
-        "en": "Yinks Curated Platform Covers",
-        "zh-CN": "Yinks 平台实拍封面 · HTML"
-      },
-      "prerelease": true,
-      "published_at": "2026-11-15T15:57:25Z",
-      "publisher": "Continue",
-      "resource_types": [
-        "theme"
-      ],
-      "summary": {
-        "en": "Independent 16:9 media Theme pack, uploaded by yinks-001.",
-        "zh-CN": "16 个平台的 16:9 封面，18 条候选；上传归属 yinks-001。"
+        "en": "Transparent platform logos and matching covers for 47 platforms.",
+        "zh-CN": "为主机列表、标牌和游戏库提供 47 个平台的透明标识与配套封面。"
       },
       "tags": [
         "theme",
         "platform",
-        "platform-curated"
+        "logo-covers"
       ],
-      "updated_at": "2026-11-15T15:57:25Z"
+      "updated_at": "2026-12-14T08:57:00.171295Z"
     },
     {
+      "author": "Continue",
+      "cart_id": "org.continue.platform-media.curated-photos",
+      "collection": null,
+      "default_locale": "zh-CN",
+      "detail": {
+        "url": "carts/org.continue.platform-media.curated-photos.c1ee20d8bd073d18246469d6c0ab451b056a628f10da7f8de82ba849a29ba4a5.json",
+        "sha256": "sha256:c1ee20d8bd073d18246469d6c0ab451b056a628f10da7f8de82ba849a29ba4a5",
+        "byte_size": 7920
+      },
+      "latest_version": "0.1.0-preview.4",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 45752,
+            "height": 150,
+            "sha256": "sha256:929c20088d5a81cb10b6bca04b48ae1538bbdb070f71b3cee142bbd2754f87ec",
+            "url": "media/929c20088d5a81cb10b6bca04b48ae1538bbdb070f71b3cee142bbd2754f87ec.webp",
+            "width": 300
+          },
+          {
+            "byte_size": 139122,
+            "height": 300,
+            "sha256": "sha256:455002497d9ce3acc78fd2df0a6fe0ddbbad357e9bb3e3d6798674e52018e24b",
+            "url": "media/455002497d9ce3acc78fd2df0a6fe0ddbbad357e9bb3e3d6798674e52018e24b.webp",
+            "width": 600
+          },
+          {
+            "byte_size": 352752,
+            "height": 600,
+            "sha256": "sha256:36cd314d8ee69247f6f9d61db4dbc8fac15c652913cd81b82c5d765ed3f22a0c",
+            "url": "media/36cd314d8ee69247f6f9d61db4dbc8fac15c652913cd81b82c5d765ed3f22a0c.webp",
+            "width": 1200
+          }
+        ],
+        "screenshots": []
+      },
+      "name": {
+        "en": "Curated Platform Photos",
+        "zh-CN": "平台实拍封面"
+      },
+      "prerelease": true,
+      "presentation": {
+        "inscription": "official-keep-playing",
+        "label": "presentation/label.webp",
+        "shell": "#B59BDE",
+        "shell_model": "CONTINUE-CART-012",
+        "shell_resource": "org.continue.content.cart-shells"
+      },
+      "published_at": "2026-12-14T08:55:11.302248Z",
+      "publisher": "Yinks",
+      "resource_types": [
+        "theme"
+      ],
+      "summary": {
+        "en": "Curated photographic covers for 16 platforms.",
+        "zh-CN": "为 16 个平台准备实拍风格封面，用于主机列表和游戏库。"
+      },
+      "tags": [
+        "theme",
+        "platform",
+        "curated-photos"
+      ],
+      "updated_at": "2026-12-14T08:57:00.19675Z"
+    },
+    {
+      "author": "Continue",
       "cart_id": "org.continue.genre-media.curated-art",
+      "collection": null,
       "default_locale": "zh-CN",
       "detail": {
-        "byte_size": 2948,
-        "sha256": "sha256:d8782c0062408ff6919410e09ca7441cff26111de6d458b76c503e575be47083",
-        "url": "carts/org.continue.genre-media.curated-art.d8782c0062408ff6919410e09ca7441cff26111de6d458b76c503e575be47083.json"
+        "url": "carts/org.continue.genre-media.curated-art.8d05fb65796916d22992350020b780c0f9f932ec9540afe591cc98e660b3a4d2.json",
+        "sha256": "sha256:8d05fb65796916d22992350020b780c0f9f932ec9540afe591cc98e660b3a4d2",
+        "byte_size": 7772
       },
-      "latest_version": "0.1.0-preview.3",
+      "latest_version": "0.1.0-preview.4",
       "media": {
         "cover": [
           {
-            "byte_size": 41820,
+            "byte_size": 52544,
+            "height": 150,
+            "sha256": "sha256:678e6d01dd9fbb2c2e108c12b88380d6d5dcdf6f69a497f091fdf6f08366a5a9",
+            "url": "media/678e6d01dd9fbb2c2e108c12b88380d6d5dcdf6f69a497f091fdf6f08366a5a9.webp",
+            "width": 300
+          },
+          {
+            "byte_size": 173094,
             "height": 300,
-            "sha256": "sha256:339d5436078489bbb22e322fb26be57797b35f161095e0a841bf8f7570185e9e",
-            "url": "media/339d5436078489bbb22e322fb26be57797b35f161095e0a841bf8f7570185e9e.webp",
+            "sha256": "sha256:d408f8cc020816433b6cd956b7d8f37df9976efef09efe879709b0d842033ddf",
+            "url": "media/d408f8cc020816433b6cd956b7d8f37df9976efef09efe879709b0d842033ddf.webp",
             "width": 600
+          },
+          {
+            "byte_size": 535752,
+            "height": 600,
+            "sha256": "sha256:4d8ae12fd8c6887107e31d50a11e1577cbb0b2af921bd9bd3e72c427a81c4dbd",
+            "url": "media/4d8ae12fd8c6887107e31d50a11e1577cbb0b2af921bd9bd3e72c427a81c4dbd.webp",
+            "width": 1200
           }
-        ]
+        ],
+        "screenshots": []
       },
       "name": {
-        "en": "Yinks Original Genre Covers",
-        "zh-CN": "Yinks 类型封面 · 图集原图"
+        "en": "Original Genre Artwork",
+        "zh-CN": "类型图集原图"
       },
       "prerelease": true,
-      "published_at": "2026-11-15T15:57:25Z",
-      "publisher": "Continue",
+      "presentation": {
+        "inscription": "official-keep-playing",
+        "label": "presentation/label.webp",
+        "shell": "#B59BDE",
+        "shell_model": "CONTINUE-CART-012",
+        "shell_resource": "org.continue.content.cart-shells"
+      },
+      "published_at": "2026-12-14T08:56:06.074357Z",
+      "publisher": "Yinks",
       "resource_types": [
         "theme"
       ],
       "summary": {
-        "en": "Independent 16:9 media Theme pack, uploaded by yinks-001.",
-        "zh-CN": "15 个类型的 16:9 封面，33 条候选；上传归属 yinks-001。"
+        "en": "Original artwork covers for 15 game genres.",
+        "zh-CN": "为 15 个游戏类型准备原画封面图集。"
       },
       "tags": [
         "theme",
         "genre",
-        "genre-original"
+        "curated-art"
       ],
-      "updated_at": "2026-11-15T15:57:25Z"
+      "updated_at": "2026-12-14T08:57:00.244212Z"
     },
     {
+      "author": "Continue",
       "cart_id": "org.continue.genre-media.uniform-art",
+      "collection": null,
       "default_locale": "zh-CN",
       "detail": {
-        "byte_size": 2949,
-        "sha256": "sha256:f993101f112126eb347816099c5390e0d5116658ac1fa7bb132e37d28498838b",
-        "url": "carts/org.continue.genre-media.uniform-art.f993101f112126eb347816099c5390e0d5116658ac1fa7bb132e37d28498838b.json"
+        "url": "carts/org.continue.genre-media.uniform-art.7f4f3ba3a5757e62dda4baf7d02f03dbd72b9285147c376c260fac4262c113e2.json",
+        "sha256": "sha256:7f4f3ba3a5757e62dda4baf7d02f03dbd72b9285147c376c260fac4262c113e2",
+        "byte_size": 7812
       },
-      "latest_version": "0.1.0-preview.3",
+      "latest_version": "0.1.0-preview.4",
       "media": {
         "cover": [
           {
-            "byte_size": 56288,
+            "byte_size": 62772,
+            "height": 150,
+            "sha256": "sha256:17a3ba9b9b93ef8ca59e33a00dca11be2bd95e6271154d9f9464019928d731c4",
+            "url": "media/17a3ba9b9b93ef8ca59e33a00dca11be2bd95e6271154d9f9464019928d731c4.webp",
+            "width": 300
+          },
+          {
+            "byte_size": 201412,
             "height": 300,
-            "sha256": "sha256:6fa6fc261f2dea456308c010a4421c781819c09536c7b659d24b10e4f00faa15",
-            "url": "media/6fa6fc261f2dea456308c010a4421c781819c09536c7b659d24b10e4f00faa15.webp",
+            "sha256": "sha256:cef5330bab539a740d20b3881b8c62dc67938bfc466366a474c2de8cda2692c2",
+            "url": "media/cef5330bab539a740d20b3881b8c62dc67938bfc466366a474c2de8cda2692c2.webp",
             "width": 600
+          },
+          {
+            "byte_size": 605178,
+            "height": 600,
+            "sha256": "sha256:ca4297bb69c140a08ad7cecf36b85c4aafd40089418eeb61147288a06362ff75",
+            "url": "media/ca4297bb69c140a08ad7cecf36b85c4aafd40089418eeb61147288a06362ff75.webp",
+            "width": 1200
           }
-        ]
+        ],
+        "screenshots": []
       },
       "name": {
-        "en": "Yinks Illustrated Genre Covers",
-        "zh-CN": "Yinks 类型封面 · 统一绘制"
+        "en": "Illustrated Genre Covers",
+        "zh-CN": "类型统一插画"
       },
       "prerelease": true,
-      "published_at": "2026-11-15T15:57:25Z",
-      "publisher": "Continue",
+      "presentation": {
+        "inscription": "official-keep-playing",
+        "label": "presentation/label.webp",
+        "shell": "#B59BDE",
+        "shell_model": "CONTINUE-CART-012",
+        "shell_resource": "org.continue.content.cart-shells"
+      },
+      "published_at": "2026-12-14T08:55:32.630658Z",
+      "publisher": "Yinks",
       "resource_types": [
         "theme"
       ],
       "summary": {
-        "en": "Independent 16:9 media Theme pack, uploaded by yinks-001.",
-        "zh-CN": "15 个类型的 16:9 封面，15 条候选；上传归属 yinks-001。"
+        "en": "Illustrated covers for 15 game genres.",
+        "zh-CN": "为 15 个游戏类型准备同一套画风的插画封面。"
       },
       "tags": [
         "theme",
         "genre",
-        "genre-uniform"
+        "uniform-art"
       ],
-      "updated_at": "2026-11-15T15:57:25Z"
+      "updated_at": "2026-12-14T08:57:00.22066Z"
     },
     {
       "cart_id": "org.continue.platform-media.trimui-icons",
@@ -1232,6 +1333,72 @@
         "catalog"
       ],
       "updated_at": "2026-11-30T07:33:58.829707Z"
+    },
+    {
+      "author": "Continue",
+      "cart_id": "org.continue.genre-media.wood-figurines",
+      "collection": null,
+      "default_locale": "zh-CN",
+      "detail": {
+        "byte_size": 6860,
+        "sha256": "sha256:000ec42713b5edd73a0ed0c07362437cb894ae455505d03ec2255e682e3a418a",
+        "url": "carts/org.continue.genre-media.wood-figurines.000ec42713b5edd73a0ed0c07362437cb894ae455505d03ec2255e682e3a418a.json"
+      },
+      "latest_version": "0.1.0-preview.1",
+      "media": {
+        "cover": [
+          {
+            "byte_size": 30082,
+            "height": 150,
+            "sha256": "sha256:e6f96b840af9cc3ecfa60960ad0b3c2e094e6ff76ccd4268bb983e16c7809117",
+            "url": "media/e6f96b840af9cc3ecfa60960ad0b3c2e094e6ff76ccd4268bb983e16c7809117.webp",
+            "width": 300
+          },
+          {
+            "byte_size": 79234,
+            "height": 300,
+            "sha256": "sha256:1f3460a515d9a882cf16e5f3d5b0848bb1a3386dd0eeb426af12098311b511eb",
+            "url": "media/1f3460a515d9a882cf16e5f3d5b0848bb1a3386dd0eeb426af12098311b511eb.webp",
+            "width": 600
+          },
+          {
+            "byte_size": 189322,
+            "height": 600,
+            "sha256": "sha256:589eaa12b9ad3d473b1df444ab751e3a74b6e499f7881343b81364a11dbb8fe3",
+            "url": "media/589eaa12b9ad3d473b1df444ab751e3a74b6e499f7881343b81364a11dbb8fe3.webp",
+            "width": 1200
+          }
+        ],
+        "screenshots": []
+      },
+      "name": {
+        "en": "Genre Wood Figurines",
+        "zh-CN": "类型木雕摆件"
+      },
+      "prerelease": true,
+      "presentation": {
+        "inscription": "official-keep-playing",
+        "label": "presentation/label.webp",
+        "shell": "#B59BDE",
+        "shell_model": "CONTINUE-CART-012",
+        "shell_resource": "org.continue.content.cart-shells"
+      },
+      "published_at": "2026-12-14T08:56:53.381093Z",
+      "publisher": "Yinks",
+      "resource_types": [
+        "theme"
+      ],
+      "summary": {
+        "en": "Carved wood figurines for each game genre, placed beside consoles in the 3D lobby.",
+        "zh-CN": "给每个游戏类型一座小木雕，大屏大厅里摆在主机旁。"
+      },
+      "tags": [
+        "wood-figurines",
+        "genre-models",
+        "lobby-3d",
+        "wood-carving"
+      ],
+      "updated_at": "2026-12-14T08:57:00.267431Z"
     }
   ],
   "curation": {
@@ -1267,5 +1434,5 @@
       }
     ]
   },
-  "revision": "f24f6a3dca274c6719199d7929a23dc5870df106396b328265ed076d93824337"
+  "revision": "84aa2f5007ab82eb6ec1f4a273ee1e4dcffd220d8c7d2262c779b2462dfc9c23"
 }
